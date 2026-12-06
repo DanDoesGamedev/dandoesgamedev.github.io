@@ -8,7 +8,7 @@
     <path d="M60 844v-70l26-26h50"/><path d="M330 844v-60l-30-30h-40"/>
     <path d="M195 844v-40"/><path d="M0 700h30l20-20"/><path d="M390 720h-36l-18 18"/>
   </g>
-  <g fill="#070b18" stroke="#2a3f7f" stroke-width="1.4">
+  <g fill="#04060f" stroke="#2a3f7f" stroke-width="1.4">
     <circle cx="160" cy="150" r="4"/><circle cx="234" cy="116" r="4"/>
     <circle cx="104" cy="276" r="4"/><circle cx="274" cy="350" r="4"/>
     <circle cx="50" cy="80" r="3"/><circle cx="336" cy="64" r="3"/>

@@ -5,7 +5,7 @@
 @import url("tokens.css");
 
 html {
-  color-scheme: dark;        /* dark only */
+  color-scheme: dark;        /* dark by default; light only when chosen (html[data-theme=light]) */
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
 }
@@ -138,3 +138,9 @@ body.circuit-bg::before { position: fixed; }
   overflow: hidden; clip: rect(0 0 0 0);
   white-space: nowrap; border: 0;
 }
+
+html[data-theme="light"] { color-scheme: light; }
+/* Circuit texture is drawn for dark: soften it on light */
+html[data-theme="light"] body.circuit-bg::before,
+html[data-theme="light"] .deck-card::after { filter: invert(1) hue-rotate(180deg); opacity: 0.35; }
+html[data-theme="light"] ::selection { background: rgba(10, 115, 137, 0.2); }

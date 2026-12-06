@@ -1,4 +1,4 @@
-/* Theme tokens: DESIGN.md §4–§7. Dark only; no light mode.
+/* Theme tokens: DESIGN.md §4–§7. Dark by default; muted light theme is opt-in (data-theme="light").
    Every page imports this (directly or via base.css / shell.css).
    Rebuilt pages also import base.css for element defaults. */
 
@@ -33,19 +33,14 @@
   src: url("/assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
   font-weight: 500; font-style: normal; font-display: swap;
 }
-@font-face {
-  font-family: "Michroma";
-  src: url("/assets/fonts/michroma-latin-400-normal.woff2") format("woff2");
-  font-weight: 400; font-style: normal; font-display: swap;
-}
 
 /* :where() = zero specificity, so a page's own :root palette always wins
    (e.g. Event Sales Kit loads shell.css after its own tokens). */
 :where(:root) {
   /* ---------- Colour (DESIGN.md §4) ---------- */
-  --bg: #070b18;
-  --bg-2: #0c1330;
-  --surface: rgba(12, 19, 48, 0.6);
+  --bg: #04060f;
+  --bg-2: #090e24;
+  --surface: rgba(9, 14, 36, 0.6);
   --line: #1b2a5c;
   --line-strong: #2a3f7f;
   --text: #eef2ff;
@@ -56,17 +51,21 @@
   --cyan-soft: rgba(34, 211, 238, 0.12);
   --blue: #3b82f6;           /* gradient midpoint only */
   --violet: #8b5cf6;         /* rare emphasis: one per view */
-  --scrim: rgba(7, 11, 24, 0.6);
+  --scrim: rgba(4, 6, 15, 0.6);
+  --bg-rgb: 4, 6, 15;          /* for rgba(var(--bg-rgb), a) */
+  --bg-2-rgb: 9, 14, 36;
+  --line-rgb: 27, 42, 92;
+  --shadow-rgb: 0, 0, 0;
 
   /* Signature gradient: ONE element per view (focused card ring, QR ring) */
   --gradient-signature: linear-gradient(135deg, var(--cyan), var(--blue) 55%, var(--violet));
   /* Glow: focused/active element only; alpha ≤ .25, spread ≤ 40px */
-  --glow: 0 0 28px rgba(34, 211, 238, 0.25);
-  --glow-violet: 0 0 36px rgba(139, 92, 246, 0.18);
+  --glow: 0 0 28px rgba(34, 211, 238, 0.12);
+  --glow-violet: 0 0 36px rgba(139, 92, 246, 0.1);
 
   /* ---------- Type (DESIGN.md §5) ---------- */
   --font-display: "Chakra Petch", "IBM Plex Sans", system-ui, sans-serif;
-  --font-wordmark: "Michroma", "Chakra Petch", system-ui, sans-serif; /* ≤ 3 words, uppercase */
+  --font-wordmark: var(--font-display); /* name/logo only; Michroma rejected (#46) */
   --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
@@ -120,7 +119,7 @@
   --color-accent: var(--cyan);
   --color-accent-hover: var(--cyan-hover);
   --color-accent-muted: var(--cyan-soft);
-  --color-overlay-scrim: rgba(7, 11, 24, 0.85);
+  --color-overlay-scrim: rgba(4, 6, 15, 0.85);
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -138,6 +137,34 @@
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.28);
   --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.35);
   --shadow-focus: 0 0 0 3px rgba(34, 211, 238, 0.25);
+}
+
+/* ---------- Light theme (opt-in only, DESIGN.md §2): muted, never forced ----------
+   Applied by shell.js via <html data-theme="light"> (footer dropdown: System / Light / Dark; default Dark). */
+:where(:root[data-theme="light"]) {
+  --bg: #e4e8f0;
+  --bg-2: #d8deea;
+  --surface: rgba(255, 255, 255, 0.5);
+  --line: #c0c9dc;
+  --line-strong: #98a6c4;
+  --text: #141b33;
+  --muted: #45507a;
+  --faint: #66719a;
+  --cyan: #0a7389;
+  --cyan-hover: #07586a;
+  --cyan-soft: rgba(10, 115, 137, 0.12);
+  --blue: #2f5fc4;
+  --violet: #6d4fc2;
+  --scrim: rgba(228, 232, 240, 0.7);
+  --bg-rgb: 228, 232, 240;
+  --bg-2-rgb: 216, 222, 234;
+  --line-rgb: 192, 201, 220;
+  --shadow-rgb: 40, 52, 90;
+  --glow: 0 0 24px rgba(10, 115, 137, 0.1);
+  --glow-violet: 0 0 30px rgba(109, 79, 194, 0.08);
+  --color-border-subtle: rgba(20, 27, 51, 0.1);
+  --color-overlay-scrim: rgba(228, 232, 240, 0.85);
+  --shadow-focus: 0 0 0 3px rgba(10, 115, 137, 0.25);
 }
 
 /* Reduced motion: zero the motion tokens + kill stray animations */
