@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T21:13:29.895Z",
- "total": 299,
+ "updated": "2026-12-06T02:50:50.320Z",
+ "total": 300,
  "games": [
   {
    "name": "Building Blocks",
@@ -1343,6 +1343,27 @@
       "addition"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cookies.io/blob/main/specs/design.md) (§2 rules)\n\n## Goal\nThe jokes target dark patterns, not disabled players.\n\n## Do\n- Every trap has a keyboard path and visible focus\n- Screen reader labels are honest, even when the visual is lying\n- Respect `prefers-reduced-motion` (fleeing button teleports instead of sliding)\n\n## Done when\n- [ ] Full run completable keyboard-only\n- [ ] Lighthouse accessibility ≥ 90"
+    }
+   ],
+   "status": "Active",
+   "itch": false
+  },
+  {
+   "name": "Debugger",
+   "repo": "debugger.io",
+   "home": "repo",
+   "epic": null,
+   "issues": [
+    {
+     "n": 1,
+     "title": "[Epic] Debugger",
+     "url": "https://github.com/DanDoesGamedev/debugger.io/issues/1",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-06T02:49:51Z",
+     "repo": "debugger.io",
+     "labels": [],
+     "body": "> **Pitch:** Place conditions on a grid, run the deterministic bug simulation, find the failure, fix it.\n\n| Status | Size | Players | Stack |\n|---|---|---|---|\n| Active | weekend | solo | Godot 4.6, GDScript |\n\n**Design:** [`specs/mvp-plan.md`](../blob/main/specs/mvp-plan.md)\n\n## MVP\n- [x] Sim core, solver, minimal view, 10 levels (P0-P4)\n- [ ] Responsive / phone layout\n- [ ] Win-state frames for the carousel\n\n## Feature issues\n- [ ] #\n\n## Kill if\nPlaytesters can't solve level 3 without hints."
     }
    ],
    "status": "Active",
