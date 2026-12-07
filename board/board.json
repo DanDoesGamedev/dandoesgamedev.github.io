@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T03:17:57.311Z",
- "total": 301,
+ "updated": "2026-12-07T05:17:17.584Z",
+ "total": 300,
  "games": [
   {
    "name": "Building Blocks",
@@ -8,11 +8,11 @@
    "home": "repo",
    "epic": {
     "n": 12,
-    "title": "[Epic] Tier 11 — Content backlog",
+    "title": "[Epic] Building Blocks: Tier 11, Content backlog",
     "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/12",
     "status": null,
     "epic": true,
-    "updated": "2026-12-04T20:23:43Z",
+    "updated": "2026-12-07T05:01:18Z",
     "repo": "buildingblocks.io",
     "labels": [
      "Epic"
@@ -35,11 +35,11 @@
     },
     {
      "n": 2,
-     "title": "[Epic] Tier 1 — MVP: core loop",
+     "title": "[Epic] Building Blocks: Tier 1, MVP: core loop",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/2",
      "status": null,
      "epic": true,
-     "updated": "2026-12-05T14:24:48Z",
+     "updated": "2026-12-07T05:01:26Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic",
@@ -49,11 +49,11 @@
     },
     {
      "n": 3,
-     "title": "[Epic] Tier 2 — Depth: lifecycle and living tiles",
+     "title": "[Epic] Building Blocks: Tier 2, Depth: lifecycle and living tiles",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/3",
      "status": null,
      "epic": true,
-     "updated": "2026-12-05T13:20:32Z",
+     "updated": "2026-12-07T05:01:25Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -62,11 +62,11 @@
     },
     {
      "n": 4,
-     "title": "[Epic] Tier 3 — Environment: light, weather, fire",
+     "title": "[Epic] Building Blocks: Tier 3, Environment: light, weather, fire",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/4",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:21Z",
+     "updated": "2026-12-07T05:01:25Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -75,11 +75,11 @@
     },
     {
      "n": 5,
-     "title": "[Epic] Tier 4 — Plants: fungi, trees, produce",
+     "title": "[Epic] Building Blocks: Tier 4, Plants: fungi, trees, produce",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/5",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:23Z",
+     "updated": "2026-12-07T05:01:24Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -88,11 +88,11 @@
     },
     {
      "n": 6,
-     "title": "[Epic] Tier 5 — Creatures I: helpers",
+     "title": "[Epic] Building Blocks: Tier 5, Creatures I: helpers",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/6",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:26Z",
+     "updated": "2026-12-07T05:01:23Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -101,11 +101,11 @@
     },
     {
      "n": 7,
-     "title": "[Epic] Tier 6 — Creatures II: ecosystem balance",
+     "title": "[Epic] Building Blocks: Tier 6, Creatures II: ecosystem balance",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/7",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:29Z",
+     "updated": "2026-12-07T05:01:22Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -114,11 +114,11 @@
     },
     {
      "n": 8,
-     "title": "[Epic] Tier 7 — Tree catalogue",
+     "title": "[Epic] Building Blocks: Tier 7, Tree catalogue",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/8",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:32Z",
+     "updated": "2026-12-07T05:01:21Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -127,11 +127,11 @@
     },
     {
      "n": 9,
-     "title": "[Epic] Tier 8 — Tile catalogue",
+     "title": "[Epic] Building Blocks: Tier 8, Tile catalogue",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/9",
      "status": null,
      "epic": true,
-     "updated": "2026-12-04T20:23:35Z",
+     "updated": "2026-12-07T05:01:20Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -140,11 +140,11 @@
     },
     {
      "n": 10,
-     "title": "[Epic] Tier 9 — Polish and tools",
+     "title": "[Epic] Building Blocks: Tier 9, Polish and tools",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/10",
      "status": null,
      "epic": true,
-     "updated": "2026-12-05T14:24:50Z",
+     "updated": "2026-12-07T05:01:19Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -153,11 +153,11 @@
     },
     {
      "n": 11,
-     "title": "[Epic] Tier 10 — World structure and modes",
+     "title": "[Epic] Building Blocks: Tier 10, World structure and modes",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/11",
      "status": null,
      "epic": true,
-     "updated": "2026-12-05T14:00:27Z",
+     "updated": "2026-12-07T05:01:18Z",
      "repo": "buildingblocks.io",
      "labels": [
       "Epic"
@@ -166,11 +166,11 @@
     },
     {
      "n": 31,
-     "title": "BB: Playtest 1 and tuning pass",
+     "title": "Building Blocks: Playtest 1 and tuning pass (Tier 1 MVP · meta · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/31",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:29Z",
+     "updated": "2026-12-07T05:01:00Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -182,11 +182,11 @@
     },
     {
      "n": 44,
-     "title": "BB: Light stages",
+     "title": "Building Blocks: Light stages (Tier 3 Environment · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/44",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:16Z",
+     "updated": "2026-12-07T05:00:49Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -197,11 +197,11 @@
     },
     {
      "n": 45,
-     "title": "BB: Rain weather event",
+     "title": "Building Blocks: Rain weather event (Tier 3 Environment · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/45",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:19Z",
+     "updated": "2026-12-07T05:00:48Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -212,11 +212,11 @@
     },
     {
      "n": 46,
-     "title": "BB: Water source block",
+     "title": "Building Blocks: Water source block (rain-fed) (Tier 3 Environment · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/46",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:22Z",
+     "updated": "2026-12-07T05:00:47Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -227,11 +227,11 @@
     },
     {
      "n": 47,
-     "title": "BB: Evaporation and drying",
+     "title": "Building Blocks: Evaporation and drying (Tier 3 Environment · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/47",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:25Z",
+     "updated": "2026-12-07T05:00:46Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -242,11 +242,11 @@
     },
     {
      "n": 48,
-     "title": "BB: Stone block",
+     "title": "Building Blocks: Stone block (stacked stones are impassable) (Tier 3 Environment · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/48",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:29Z",
+     "updated": "2026-12-07T05:00:45Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -257,11 +257,11 @@
     },
     {
      "n": 49,
-     "title": "BB: Sand tile",
+     "title": "Building Blocks: Sand tile (fast drain, fast heat/cool) (Tier 3 Environment · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/49",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:32Z",
+     "updated": "2026-12-07T05:00:44Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -272,11 +272,11 @@
     },
     {
      "n": 50,
-     "title": "BB: Fire: flammability, ignition and spread",
+     "title": "Building Blocks: Fire: flammability, ignition and spread (Tier 3 Environment · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/50",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:35Z",
+     "updated": "2026-12-07T05:00:43Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -287,11 +287,11 @@
     },
     {
      "n": 51,
-     "title": "BB: Ash tile",
+     "title": "Building Blocks: Ash tile (left by fire, loses nutrients) (Tier 3 Environment · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/51",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:39Z",
+     "updated": "2026-12-07T05:00:42Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -302,11 +302,11 @@
     },
     {
      "n": 52,
-     "title": "BB: Fungi block",
+     "title": "Building Blocks: Fungi block (shade-loving decomposer) (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/52",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:41Z",
+     "updated": "2026-12-07T05:00:42Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -317,11 +317,11 @@
     },
     {
      "n": 53,
-     "title": "BB: Tree: seed, sapling, trunk",
+     "title": "Building Blocks: Tree: seed, sapling, trunk (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/53",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:44Z",
+     "updated": "2026-12-07T05:00:41Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -332,11 +332,11 @@
     },
     {
      "n": 54,
-     "title": "BB: Tree: branches",
+     "title": "Building Blocks: Tree: branches (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/54",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:47Z",
+     "updated": "2026-12-07T05:00:40Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -347,11 +347,11 @@
     },
     {
      "n": 55,
-     "title": "BB: Tree: leaves",
+     "title": "Building Blocks: Tree: leaves (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/55",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:50Z",
+     "updated": "2026-12-07T05:00:39Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -362,11 +362,11 @@
     },
     {
      "n": 56,
-     "title": "BB: Z-layer and shade",
+     "title": "Building Blocks: Z-layer and shade (Tier 4 Plants · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/56",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:53Z",
+     "updated": "2026-12-07T05:00:38Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -377,11 +377,11 @@
     },
     {
      "n": 57,
-     "title": "BB: Root networks",
+     "title": "Building Blocks: Root networks (water/food links) (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/57",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:56Z",
+     "updated": "2026-12-07T05:00:37Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -392,11 +392,11 @@
     },
     {
      "n": 58,
-     "title": "BB: Flowers and fruit",
+     "title": "Building Blocks: Flowers and fruit blocks (Tier 4 Plants · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/58",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:20:59Z",
+     "updated": "2026-12-07T05:00:36Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -407,11 +407,11 @@
     },
     {
      "n": 59,
-     "title": "BB: Pollination requirement flag",
+     "title": "Building Blocks: Pollination requirement flag (Tier 4 Plants · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/59",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:02Z",
+     "updated": "2026-12-07T05:00:35Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -422,11 +422,11 @@
     },
     {
      "n": 60,
-     "title": "BB: Nectar Bee",
+     "title": "Building Blocks: Nectar Bee creature (diurnal pollinator) (Tier 5 Creatures I · creatures · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/60",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:05Z",
+     "updated": "2026-12-07T05:00:35Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -437,11 +437,11 @@
     },
     {
      "n": 61,
-     "title": "BB: Manglow",
+     "title": "Building Blocks: Manglow creature (nocturnal firefly) (Tier 5 Creatures I · creatures · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/61",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:09Z",
+     "updated": "2026-12-07T05:00:34Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -452,11 +452,11 @@
     },
     {
      "n": 62,
-     "title": "BB: Lemon Ant and Grape Ant",
+     "title": "Building Blocks: Lemon Ant and Grape Ant creatures (day/night hives) (Tier 6 Creatures II · creatures · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/62",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:12Z",
+     "updated": "2026-12-07T05:00:33Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -467,11 +467,11 @@
     },
     {
      "n": 63,
-     "title": "BB: Cherrin",
+     "title": "Building Blocks: Cherrin creature (bird that moves seeds) (Tier 6 Creatures II · creatures · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/63",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:14Z",
+     "updated": "2026-12-07T05:00:32Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -482,11 +482,11 @@
     },
     {
      "n": 64,
-     "title": "BB: Melog and log block",
+     "title": "Building Blocks: Melog creature and log block (nocturnal frog) (Tier 6 Creatures II · creatures · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/64",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:17Z",
+     "updated": "2026-12-07T05:00:31Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -497,11 +497,11 @@
     },
     {
      "n": 65,
-     "title": "BB: Fighart",
+     "title": "Building Blocks: Fighart creature (grazer that migrates food) (Tier 6 Creatures II · creatures · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/65",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:21Z",
+     "updated": "2026-12-07T05:00:30Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -512,11 +512,11 @@
     },
     {
      "n": 66,
-     "title": "BB: Cranwulf and stone den",
+     "title": "Building Blocks: Cranwulf creature and stone den (predator) (Tier 6 Creatures II · creatures · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/66",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:24Z",
+     "updated": "2026-12-07T05:00:30Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -527,11 +527,11 @@
     },
     {
      "n": 67,
-     "title": "BB: Plumhog",
+     "title": "Building Blocks: Plumhog creature (nocturnal stone digger) (Tier 6 Creatures II · creatures · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/67",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:27Z",
+     "updated": "2026-12-07T05:00:29Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -542,11 +542,11 @@
     },
     {
      "n": 68,
-     "title": "BB: Overpopulation fail state",
+     "title": "Building Blocks: Overpopulation fail state (Tier 6 Creatures II · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/68",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:30Z",
+     "updated": "2026-12-07T05:00:28Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -557,11 +557,11 @@
     },
     {
      "n": 69,
-     "title": "BB: Oakpine (Wall Tree)",
+     "title": "Building Blocks: Oakpine wall tree (damage-resistant, deters creatures) (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/69",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:33Z",
+     "updated": "2026-12-07T05:00:27Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -572,11 +572,11 @@
     },
     {
      "n": 70,
-     "title": "BB: Willowpalm (Drinking Tree)",
+     "title": "Building Blocks: Willowpalm drinking tree (fast growth near water) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/70",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:36Z",
+     "updated": "2026-12-07T05:00:26Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -587,11 +587,11 @@
     },
     {
      "n": 71,
-     "title": "BB: Birchcedar (Resin Tree)",
+     "title": "Building Blocks: Birchcedar resin tree (grows on burned ground) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/71",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:39Z",
+     "updated": "2026-12-07T05:00:25Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -602,11 +602,11 @@
     },
     {
      "n": 72,
-     "title": "BB: Mangrovemaple (Lagoon Tree)",
+     "title": "Building Blocks: Mangrovemaple lagoon tree (thrives waterlogged) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/72",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:42Z",
+     "updated": "2026-12-07T05:00:24Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -617,11 +617,11 @@
     },
     {
      "n": 73,
-     "title": "BB: Ironbamboo (Iron Tree)",
+     "title": "Building Blocks: Ironbamboo iron tree (decays into ironwood) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/73",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:45Z",
+     "updated": "2026-12-07T05:00:24Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -632,11 +632,11 @@
     },
     {
      "n": 74,
-     "title": "BB: Ashcypress (Ashgrave Tree)",
+     "title": "Building Blocks: Ashcypress ashgrave tree (can start fires) (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/74",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:48Z",
+     "updated": "2026-12-07T05:00:23Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -647,11 +647,11 @@
     },
     {
      "n": 75,
-     "title": "BB: Cherryfir (Renewal Tree)",
+     "title": "Building Blocks: Cherryfir renewal tree (turns ash back to soil) (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/75",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:51Z",
+     "updated": "2026-12-07T05:00:22Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -662,11 +662,11 @@
     },
     {
      "n": 76,
-     "title": "BB: Sequoiabaobab (Bulb Tree)",
+     "title": "Building Blocks: Sequoiabaobab bulb tree (slow-refilling water source) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/76",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:54Z",
+     "updated": "2026-12-07T05:00:21Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -677,11 +677,11 @@
     },
     {
      "n": 77,
-     "title": "BB: Eucalyptree (Spider Tree)",
+     "title": "Building Blocks: Eucalyptree spider tree (lures and ensnares creatures) (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/77",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:21:57Z",
+     "updated": "2026-12-07T05:00:20Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -692,11 +692,11 @@
     },
     {
      "n": 78,
-     "title": "BB: Elmvine (Root Tree)",
+     "title": "Building Blocks: Elmvine root tree (auto-builds root paths) (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/78",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:00Z",
+     "updated": "2026-12-07T05:00:19Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -707,11 +707,11 @@
     },
     {
      "n": 79,
-     "title": "BB: Moon Tree",
+     "title": "Building Blocks: Moon Tree (night-growing, design missing) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/79",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:04Z",
+     "updated": "2026-12-07T05:00:18Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -722,11 +722,11 @@
     },
     {
      "n": 80,
-     "title": "BB: Light Fungi",
+     "title": "Building Blocks: Light Fungi (glowing fungi) (Tier 7 Trees · plants · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/80",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:06Z",
+     "updated": "2026-12-07T05:00:17Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -737,11 +737,11 @@
     },
     {
      "n": 81,
-     "title": "BB: Reed and Pad (aquatic)",
+     "title": "Building Blocks: Reed and Pad aquatic plants (Tier 7 Trees · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/81",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:10Z",
+     "updated": "2026-12-07T05:00:17Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -752,11 +752,11 @@
     },
     {
      "n": 82,
-     "title": "BB: Moss tile",
+     "title": "Building Blocks: Moss tile (holds moisture, reverts in light) (Tier 8 Tiles · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/82",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:12Z",
+     "updated": "2026-12-07T05:00:16Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -767,11 +767,11 @@
     },
     {
      "n": 83,
-     "title": "BB: Clay tile and waterlogging",
+     "title": "Building Blocks: Clay tile and waterlogging (Tier 8 Tiles · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/83",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:16Z",
+     "updated": "2026-12-07T05:00:15Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -782,11 +782,11 @@
     },
     {
      "n": 84,
-     "title": "BB: Rock tile",
+     "title": "Building Blocks: Rock tile (creature barrier, broken to sand) (Tier 8 Tiles · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/84",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:19Z",
+     "updated": "2026-12-07T05:00:14Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -797,11 +797,11 @@
     },
     {
      "n": 85,
-     "title": "BB: Snow tile",
+     "title": "Building Blocks: Snow tile (retains cold) (Tier 8 Tiles · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/85",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:22Z",
+     "updated": "2026-12-07T05:00:13Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -812,11 +812,11 @@
     },
     {
      "n": 86,
-     "title": "BB: Lava tile",
+     "title": "Building Blocks: Lava tile (generates heat) (Tier 8 Tiles · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/86",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:25Z",
+     "updated": "2026-12-07T05:00:12Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -827,11 +827,11 @@
     },
     {
      "n": 87,
-     "title": "BB: Select panel",
+     "title": "Building Blocks: Select panel (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/87",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:28Z",
+     "updated": "2026-12-07T05:00:11Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -842,11 +842,11 @@
     },
     {
      "n": 88,
-     "title": "BB: Activity animation and particles",
+     "title": "Building Blocks: Activity animation and particles (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/88",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:30Z",
+     "updated": "2026-12-07T05:00:10Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -857,11 +857,11 @@
     },
     {
      "n": 89,
-     "title": "BB: Fake wind",
+     "title": "Building Blocks: Fake wind (per-tile sway animation) (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/89",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:31Z",
+     "updated": "2026-12-07T05:00:10Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -872,11 +872,11 @@
     },
     {
      "n": 90,
-     "title": "BB: Sound and music",
+     "title": "Building Blocks: Sound and music (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/90",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:37Z",
+     "updated": "2026-12-07T05:00:09Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -887,11 +887,11 @@
     },
     {
      "n": 91,
-     "title": "BB: Group select, move and delete",
+     "title": "Building Blocks: Group select, move and delete (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/91",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:40Z",
+     "updated": "2026-12-07T05:00:08Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -902,11 +902,11 @@
     },
     {
      "n": 93,
-     "title": "BB: Rotatable 2.5D view (parked)",
+     "title": "Building Blocks: Rotatable 2.5D view (parked) (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/93",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:46Z",
+     "updated": "2026-12-07T05:00:06Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -917,11 +917,11 @@
     },
     {
      "n": 94,
-     "title": "BB: Seasons",
+     "title": "Building Blocks: Seasons (Tier 10 World · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/94",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:48Z",
+     "updated": "2026-12-07T05:00:05Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -932,11 +932,11 @@
     },
     {
      "n": 95,
-     "title": "BB: Gameplay events",
+     "title": "Building Blocks: Gameplay events (Tier 10 World · world · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/95",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:51Z",
+     "updated": "2026-12-07T05:00:04Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -947,11 +947,11 @@
     },
     {
      "n": 96,
-     "title": "BB: Biomes",
+     "title": "Building Blocks: Biomes (Tier 10 World · world · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/96",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:54Z",
+     "updated": "2026-12-07T05:00:03Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -962,11 +962,11 @@
     },
     {
      "n": 97,
-     "title": "BB: Mode: revive a barren world",
+     "title": "Building Blocks: Mode: revive a barren world (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/97",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:22:57Z",
+     "updated": "2026-12-07T05:00:03Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -977,11 +977,11 @@
     },
     {
      "n": 98,
-     "title": "BB: Mode: competing ecosystems",
+     "title": "Building Blocks: Mode: competing ecosystems (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/98",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:23:00Z",
+     "updated": "2026-12-07T05:00:02Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -992,11 +992,11 @@
     },
     {
      "n": 99,
-     "title": "BB: Production chains: resin and ironwood",
+     "title": "Building Blocks: Production chains: resin and ironwood (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/99",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:23:03Z",
+     "updated": "2026-12-07T05:00:01Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1007,11 +1007,11 @@
     },
     {
      "n": 100,
-     "title": "BB: Tutorial",
+     "title": "Building Blocks: Tutorial (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/100",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:29Z",
+     "updated": "2026-12-07T05:00:00Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1022,11 +1022,11 @@
     },
     {
      "n": 101,
-     "title": "BB: Settings and accessibility",
+     "title": "Building Blocks: Settings and accessibility (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/101",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:23:09Z",
+     "updated": "2026-12-07T04:59:59Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1037,11 +1037,11 @@
     },
     {
      "n": 102,
-     "title": "BB: Extra creature roster",
+     "title": "Building Blocks: Extra creature roster (ideas needing roles first) (Tier 11 Backlog · creatures · data-only)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/102",
      "status": null,
      "epic": false,
-     "updated": "2026-12-04T20:23:12Z",
+     "updated": "2026-12-07T04:59:58Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1052,11 +1052,11 @@
     },
     {
      "n": 103,
-     "title": "BB: Balance pass: make soil quality a decision",
+     "title": "Building Blocks: Balance pass: make soil quality a decision (Tier 1 MVP · plants · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/103",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:17Z",
+     "updated": "2026-12-07T04:59:57Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1068,11 +1068,11 @@
     },
     {
      "n": 104,
-     "title": "BB: Soil quality view and cross-view critical alerts",
+     "title": "Building Blocks: Soil quality view and cross-view critical alerts (Tier 1 MVP · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/104",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:23Z",
+     "updated": "2026-12-07T04:59:57Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1084,11 +1084,11 @@
     },
     {
      "n": 105,
-     "title": "BB: More layer views",
+     "title": "Building Blocks: More layer views (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/105",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:24Z",
+     "updated": "2026-12-07T04:59:56Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1099,11 +1099,11 @@
     },
     {
      "n": 106,
-     "title": "BB: Tutorialisation and gardener suggestions",
+     "title": "Building Blocks: Tutorialisation and gardener suggestions (Tier 10 World · meta · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/106",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:20Z",
+     "updated": "2026-12-07T04:59:55Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1114,11 +1114,11 @@
     },
     {
      "n": 107,
-     "title": "BB: Ambient effects, art and particle pass",
+     "title": "Building Blocks: Ambient effects, art and particle pass (Tier 9 Polish · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/107",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:00:22Z",
+     "updated": "2026-12-07T04:59:54Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1129,11 +1129,11 @@
     },
     {
      "n": 108,
-     "title": "BB: Mobile support: touch controls and responsive layout",
+     "title": "Building Blocks: Mobile support: touch controls and responsive layout (Tier 1 MVP · ui · needs code)",
      "url": "https://github.com/DanDoesGamedev/buildingblocks.io/issues/108",
      "status": null,
      "epic": false,
-     "updated": "2026-12-05T14:24:46Z",
+     "updated": "2026-12-07T04:59:53Z",
      "repo": "buildingblocks.io",
      "labels": [
       "addition",
@@ -1155,11 +1155,11 @@
    "issues": [
     {
      "n": 1,
-     "title": "mode differences from Hidden in Plain Sight",
+     "title": "Bullet In The Dark: Record how our modes differ from Hidden in Plain Sight (design reference)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/1",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:06Z",
+     "updated": "2026-12-07T05:01:27Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "documentation"
@@ -1168,11 +1168,11 @@
     },
     {
      "n": 2,
-     "title": "proposed game modes (symmetric + asymmetric)",
+     "title": "Bullet In The Dark: Proposed new game modes: symmetric and asymmetric (design proposal)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/2",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:14Z",
+     "updated": "2026-12-07T05:01:28Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "addition"
@@ -1181,11 +1181,11 @@
     },
     {
      "n": 3,
-     "title": "Mode: Ninbushi (samurai vs ninja)",
+     "title": "Bullet In The Dark: Ninbushi mode: samurai protector vs ninja (asymmetric, new mode)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/3",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:21Z",
+     "updated": "2026-12-07T05:01:29Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "addition"
@@ -1194,11 +1194,11 @@
     },
     {
      "n": 4,
-     "title": "Mode: Vampyr Imposter",
+     "title": "Bullet In The Dark: Vampyr Imposter mode: one secret vampire among humans (new mode)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/4",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:23Z",
+     "updated": "2026-12-07T05:01:30Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "addition"
@@ -1207,11 +1207,11 @@
     },
     {
      "n": 5,
-     "title": "Mode: Pandora Agency (spies vs mercs)",
+     "title": "Bullet In The Dark: Pandora Agency mode: spies vs mercs with vents and fog (new mode)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/5",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:25Z",
+     "updated": "2026-12-07T05:01:31Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "addition"
@@ -1220,11 +1220,11 @@
     },
     {
      "n": 6,
-     "title": "Hunt mode needs rethinking",
+     "title": "Bullet In The Dark: Rethink or replace Hunt mode (gameplay design)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/6",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:27Z",
+     "updated": "2026-12-07T05:01:32Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "enhancement"
@@ -1233,11 +1233,11 @@
     },
     {
      "n": 7,
-     "title": "Mobile controls",
+     "title": "Bullet In The Dark: Mobile controls: touch joystick to move, double-tap to shoot (bug: unplayable on phones)",
      "url": "https://github.com/DanDoesGamedev/bulletinthedark.io/issues/7",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:29Z",
+     "updated": "2026-12-07T05:01:33Z",
      "repo": "bulletinthedark.io",
      "labels": [
       "bug"
@@ -2126,22 +2126,22 @@
     },
     {
      "n": 9,
-     "title": "Mage Pool: spell timing and seeing the opponent's shot",
+     "title": "Mage Pool: Balance spell timing and visibility of the opponent's shot (playtest feedback)",
      "url": "https://github.com/DanDoesGamedev/magepool.io/issues/9",
      "status": "Pending",
      "epic": false,
-     "updated": "2026-12-05T14:16:29Z",
+     "updated": "2026-12-07T05:01:38Z",
      "repo": "magepool.io",
      "labels": [],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/magepool.io/blob/main/specs/design.md) (§2 spell timing) · **Decisions:** 2026-12-05 turn order\n\n## Problem (Dan, playtest)\nBalance needs work around **spell delay** and **seeing the opponent's shot**.\n\n## Evidence\n- **Seeing the aim:** the non-shooter picks after seeing the locked aim, so their spell is a read and the shooter's is a blind guess. The reactor always has the advantage.\n- **Fixed delay:** `spell_delay` is a flat 0.4 s. A hard shot hits the object ball in under 0.3 s, so the shooter's own spell often lands after the important collision. In the headless lane test a 30% shot made contact at about 0.28 s.\n- The Hard CPU reacting to a known aim is the strongest part of its play. Its search uses the aim directly.\n\n## Options (pick one or more)\n| Option | Effect | Cost |\n|---|---|---|\n| **A. Hide the …"
     },
     {
      "n": 10,
-     "title": "Mage Pool: rework weak spells; add shot enchantments that act on the strike",
+     "title": "Mage Pool: Rework the weakest spells and add shot enchantments that act on the strike (balance)",
      "url": "https://github.com/DanDoesGamedev/magepool.io/issues/10",
      "status": "Pending",
      "epic": false,
-     "updated": "2026-12-05T14:16:30Z",
+     "updated": "2026-12-07T05:01:38Z",
      "repo": "magepool.io",
      "labels": [
       "addition"
@@ -2276,11 +2276,11 @@
     },
     {
      "n": 12,
-     "title": "Qicotta: Peasant/Noble starting pool",
+     "title": "Qicotta: Peasant/Noble alternate starting pool (carried over from Pawnbuilder)",
      "url": "https://github.com/DanDoesGamedev/qicotta.io/issues/12",
      "status": "Not planned",
      "epic": false,
-     "updated": "2026-12-04T04:23:21Z",
+     "updated": "2026-12-07T05:01:37Z",
      "repo": "qicotta.io",
      "labels": [
       "addition"
@@ -2289,11 +2289,11 @@
     },
     {
      "n": 13,
-     "title": "Rework: Into the Breach meets Shotgun King (feedback on v0.2)",
+     "title": "Qicotta: Rework toward Into the Breach / Shotgun King: readable visuals, predictable enemies (v0.2 playtest feedback)",
      "url": "https://github.com/DanDoesGamedev/qicotta.io/issues/13",
      "status": "Active",
      "epic": false,
-     "updated": "2026-12-05T14:15:29Z",
+     "updated": "2026-12-07T05:01:36Z",
      "repo": "qicotta.io",
      "labels": [
       "enhancement"
@@ -2312,11 +2312,11 @@
    "issues": [
     {
      "n": 1,
-     "title": "Mobile controls are view-restricted",
+     "title": "Tumbits: Mobile controls clipped by the restricted view (bug on phones)",
      "url": "https://github.com/DanDoesGamedev/tumbits.io/issues/1",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:32Z",
+     "updated": "2026-12-07T05:01:33Z",
      "repo": "tumbits.io",
      "labels": [
       "bug"
@@ -2325,11 +2325,11 @@
     },
     {
      "n": 2,
-     "title": "Mode: Competing Lemmings (2p shared level)",
+     "title": "Tumbits: Competing Lemmings mode: two teams share one level (2p, new mode)",
      "url": "https://github.com/DanDoesGamedev/tumbits.io/issues/2",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:34Z",
+     "updated": "2026-12-07T05:01:34Z",
      "repo": "tumbits.io",
      "labels": [
       "addition"
@@ -2338,11 +2338,11 @@
     },
     {
      "n": 3,
-     "title": "Share terrain mask code with Mooks",
+     "title": "Tumbits: Extract destructible terrain mask as a shared module for Mooks (refactor)",
      "url": "https://github.com/DanDoesGamedev/tumbits.io/issues/3",
      "status": null,
      "epic": false,
-     "updated": "2026-12-03T23:23:36Z",
+     "updated": "2026-12-07T05:01:35Z",
      "repo": "tumbits.io",
      "labels": [
       "enhancement"
@@ -3475,20 +3475,6 @@
       "Hub"
      ],
      "body": "Keyboard navigation from the carousel doesn't go up to HOME.\n\nSource: brain/Gamedev GH.io Working Doc.md\n\n---\n_Generated by [Claude Code](https://claude.ai/code) from the web-games shortlists (3 Dec 2026) and brain `projects/gamedev/_agentic_dev_analysis/web_games/`._\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
-    },
-    {
-     "n": 179,
-     "title": "Check Debugger (Godot 4.6) web export on Pages",
-     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/179",
-     "status": "Meta",
-     "epic": false,
-     "updated": "2026-12-04T21:13:19Z",
-     "repo": "dandoesgamedev.github.io",
-     "labels": [
-      "addition",
-      "Hub"
-     ],
-     "body": "Debugger is built (61 tests, 10 levels, no repo yet). Create a repo from DDGD.io and check the web export runs on Pages.\n\nSource: web games shortlist PDFs ('Already built or live')\n\n---\n_Generated by [Claude Code](https://claude.ai/code) from the web-games shortlists (3 Dec 2026) and brain `projects/gamedev/_agentic_dev_analysis/web_games/`._\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 180,
