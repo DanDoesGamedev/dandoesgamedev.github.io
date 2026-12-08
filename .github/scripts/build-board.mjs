@@ -49,6 +49,7 @@ async function repos() {
 
 async function manifest(repo) {
   const file = await api(`/repos/${ORG}/${repo}/contents/ddgd.json`);
+  if (!file) return null; // no ddgd.json = not a game repo yet: its issues stay hub-style (not orange)
   try { return JSON.parse(Buffer.from(file.content, 'base64').toString('utf8')); } catch { return { title: repo }; }
 }
 
