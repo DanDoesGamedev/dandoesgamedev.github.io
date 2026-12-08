@@ -152,8 +152,9 @@ body.no-circuit::before { display: none; }
 .deck-keys { display: none; }
 
 /* ---------- Carousel (JS) ---------- */
+/* Height comes from content: every card shares one grid cell, so the deck is as tall as the
+   tallest card + info, and the key hints flow below it (never overlap the support icons). */
 .js .deck {
-  height: calc(var(--ch) + var(--s-3) + 5.5rem + 2.25rem + var(--s-3));
   overflow-x: clip;
   touch-action: pan-y;               /* vertical page scroll stays native; horizontal = carousel */
   -webkit-user-select: none;
@@ -162,9 +163,10 @@ body.no-circuit::before { display: none; }
 .js .deck.is-dragging { cursor: grabbing; }
 
 .js .deck-list {
-  display: block;
-  position: relative;
-  height: 100%;
+  display: grid;
+  grid-template-columns: var(--cw);
+  justify-content: center;
+  gap: 0;
   max-width: none;
   padding: 0;
 }
@@ -173,11 +175,8 @@ body.no-circuit::before { display: none; }
    the nth-child values are the resting layout before index.js runs. */
 .js .deck-item {
   --o: 0; --d: 0; --a: 1;
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: var(--cw);
-  margin-left: calc(var(--cw) / -2);
+  grid-area: 1 / 1;                  /* all cards stack in one cell; transform spreads them */
+  position: relative;
   gap: var(--s-3);
   opacity: var(--a);
   transform: translateX(calc(var(--o) * var(--step))) scale(calc(1 - var(--d) * 0.08));
@@ -250,11 +249,7 @@ body.no-circuit::before { display: none; }
 /* Key hints (keyboard users) */
 .js .deck-keys {
   display: block;
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  margin: 0;
+  margin: var(--s-3) 0 0;
   text-align: center;
   font-family: var(--font-mono);
   font-size: 0.7rem;
