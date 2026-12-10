@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:42:07.462Z",
+ "updated": "2026-12-10T00:42:35.400Z",
  "total": 403,
  "games": [
   {
@@ -3869,13 +3869,13 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/188",
     "status": "Planned",
     "epic": true,
-    "updated": "2026-12-05T13:23:51Z",
+    "updated": "2026-12-10T00:42:04Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic",
      "Remake"
     ],
-    "body": "## Pitch\nRemake of the classic negotiation board game, reflavoured: seven rival courts bargain by letter, then every order resolves at once each season. Play-by-post.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week | online async, up to 7 | Diplomacy (board game), reflavoured |\n\n## Call\n- Working title Backchannel (decided 5 Dec 2026). No original name, map or art.\n- Your 4 Dec note: remakes get a git issue form and a user login.\n- Old repo newwby/diplomacy_web (Python, 2020): the territory map and adjacency data are the reusable part.\n\n## MVP\n- [ ] Reflavoured map + adjacency data\n- [ ] Order entry and simultaneous resolution\n- [ ] Logins + one stored match per Durable Object\n- [ ] Turn deadline and notifications (proposed)\n\n**Stack:** Godot 4 GDScript web export + Cloudflare Workers / Durable Objects (logins, match state)\n\n## Feature issues\n- [ ] _none …"
+    "body": "## Pitch\nRemake of the classic negotiation board game, reflavoured: seven rival courts bargain by letter, then every order resolves at once each season. Play-by-post.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week (≈8–12 weekends) | online async, up to 7 | Diplomacy (board game), reflavoured |\n\n## Call\n- Working title Backchannel (decided 5 Dec 2026). No original name, map or art.\n- Your 4 Dec note: remakes get a git issue form and a user login.\n- **Correction (10 Dec 2026):** old repo newwby/diplomacy_web has no usable map data: 75 placeholder territories (1 named), no adjacency, plus a committed venv. Start fresh; treat it as reference only.\n- **Reflavour source:** your Interregnum setting (Drive, 2014): Southsands, Islands of Midnight, Onyx Continent, a central canal, and 8 major guilds to pick 7 courts from.\n- **Proposed:** build the rules engine …"
    },
    "issues": [
     {
