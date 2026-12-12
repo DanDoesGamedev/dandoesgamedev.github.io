@@ -1,5 +1,27 @@
 [
   {
+    "title": "The Snowmen",
+    "tag": "Tower defence · JollyJam",
+    "detail": "Three generations defend one homestead from covetous snowmen across past, present and future. Towers can't fight on the move.",
+    "version": "1.0",
+    "url": "https://dandoesathing.itch.io/thesnowmen",
+    "order": 40,
+    "support": {
+      "mobile": {
+        "status": "partial",
+        "note": "Not tested on mobile. May run in some mobile browsers via itch.io."
+      },
+      "browser": {
+        "status": "yes",
+        "note": "Playable in your browser on itch.io."
+      },
+      "download": {
+        "status": "no",
+        "note": "No download. Browser only."
+      }
+    }
+  },
+  {
     "title": "Masquercarde",
     "tag": "Card game · OGAM jam",
     "detail": "Triple Triad-style card battle at a noble ball. Charm, deceive and intimidate to control the party.",
