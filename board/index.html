@@ -55,6 +55,7 @@
     .tag.do { color: var(--cyan); border-color: var(--cyan); }
     .epic a { color: var(--cyan); }
     .empty { color: var(--faint); font-size: var(--text-sm); padding: var(--s-1) 0; }
+    .none { color: var(--faint); font-size: var(--text-sm); padding: var(--s-1) 0; list-style: none; }
     .board-note { margin-top: var(--s-4); color: var(--faint); font-size: var(--text-xs); font-family: var(--font-mono); }
 
 
@@ -126,7 +127,7 @@ function render() {
     const games = data.games.filter(g => g.status === status && (!ownOnly || g.home === 'repo')).map(g => {
       const all = [g.epic, ...g.issues].filter(Boolean);
       const hit = !q || g.name.toLowerCase().includes(q) ? all : all.filter(i => i.title.toLowerCase().includes(q));
-      if (!hit.length) return '';
+      if (!hit.length && (q || all.length)) return '';
       const key = keyOf(g); byKey.set(key, g);
       const open = q || openKeys.has(key) ? ' open' : '';
       const cls = (g.home === 'repo' ? ' repo' : '') + (g.itch ? ' itch' : '');
@@ -134,7 +135,7 @@ function render() {
       const sub = ownOnly ? `<a class="g-where" href="https://github.com/${ORG}/${esc(g.repo)}">${esc(g.repo)}</a>` : '';
       return `<li><details class="game${cls}" data-key="${esc(key)}"${open}>
         <summary${g.home === 'repo' ? ` title="${esc(g.repo)}"` : ''}><span class="g-name">${esc(g.name)}</span><span class="g-count">${hit.length}</span>${sub}</summary>
-        <ul>${hit.map(i => issueRow(i, g.status)).join('')}</ul></details></li>`;
+        <ul>${hit.length ? hit.map(i => issueRow(i, g.status)).join('') : '<li class="none">No open issues</li>'}</ul></details></li>`;
     }).filter(Boolean);
     return `<section class="col" data-status="${status}" aria-label="${status}">
       <h2><span>${status}</span><span>${games.length}</span></h2>

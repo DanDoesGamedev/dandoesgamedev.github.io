@@ -109,6 +109,12 @@ const out = [...games.values()].map(g => {
   return { ...g, status, itch: Boolean(staticKeys.get(norm(g.name))), issues: g.issues.sort((a, b) => a.n - b.n) };
 }).sort((a, b) => (a.home === b.home ? 0 : a.home === 'repo' ? -1 : 1) || a.name.localeCompare(b.name));
 
+// itch.io releases with no open issues still belong on the board (Active = in the carousel).
+const have = new Set(out.map(g => norm(g.name)));
+for (const g of statics) if (!have.has(norm(g.title)) && (g.status || 'live') !== 'wip')
+  out.push({ name: g.title, repo: HUB, home: 'hub', epic: null, issues: [], status: 'Active', itch: true });
+out.sort((a, b) => (a.home === b.home ? 0 : a.home === 'repo' ? -1 : 1) || a.name.localeCompare(b.name));
+
 mkdirSync('board', { recursive: true });
 const total = out.reduce((n, g) => n + g.issues.length + (g.epic ? 1 : 0), 0);
 writeFileSync('board/board.json', JSON.stringify({ updated: new Date().toISOString(), total, games: out }, null, 1) + '\n');
