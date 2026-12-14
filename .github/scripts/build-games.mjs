@@ -40,14 +40,21 @@ async function manifest(repo) {
 const site = url => new URL(url).hostname.split('.').slice(-2).join('.'); // dandoesathing.itch.io -> itch.io
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+// Every shown game needs a version like "1.0" or "0.2.1" (same rule as DDGD.io's validate-manifest.mjs).
+const hasVersion = m => typeof m.version === 'string' && /^\d+\.\d+(\.\d+)?$/.test(m.version);
+
 const games = [];
 for (const r of await listRepos()) {
   if (r.archived || r.is_template || r.name.toLowerCase() === SITE) continue;
   const m = await manifest(r.name);
   if (!m || m.status === 'hidden' || !m.title) continue;
+  if (!hasVersion(m)) console.log(`::warning::${r.name}: ddgd.json has no valid "version" (e.g. "1.0"). Every game needs one.`);
+  else if (m.status === 'live' && parseInt(m.version, 10) < 1) console.log(`::warning::${r.name} is live at v${m.version}. Live games must be 1.0 or above.`);
   games.push({ ...m, href: m.url || `/${r.name}/`, where: m.url ? site(m.url) : `/${r.name}/` });
 }
 for (const m of JSON.parse(readFileSync('games.static.json', 'utf8'))) {
+  if (!hasVersion(m)) throw new Error(`games.static.json: "${m.title}" has no valid "version" (e.g. "1.0"). Every game needs one.`);
+  if ((m.status || 'live') === 'live' && parseInt(m.version, 10) < 1) throw new Error(`games.static.json: "${m.title}" is live at v${m.version}. Live games must be 1.0 or above.`);
   games.push({ ...m, status: m.status || 'live', href: m.url, where: site(m.url) });
 }
 games.sort((a, b) => (a.order ?? 100) - (b.order ?? 100) || a.title.localeCompare(b.title));
