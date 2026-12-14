@@ -54,7 +54,7 @@ for (const r of await listRepos()) {
 }
 for (const m of JSON.parse(readFileSync('games.static.json', 'utf8'))) {
   if (!hasVersion(m)) throw new Error(`games.static.json: "${m.title}" has no valid "version" (e.g. "1.0"). Every game needs one.`);
-  if (parseInt(m.version, 10) < 1) throw new Error(`games.static.json: "${m.title}" is live at v${m.version}. Live games must be 1.0 or above.`);
+  if ((m.status || 'live') === 'live' && parseInt(m.version, 10) < 1) throw new Error(`games.static.json: "${m.title}" is live at v${m.version}. Live games must be 1.0 or above.`);
   games.push({ ...m, status: m.status || 'live', href: m.url, where: site(m.url) });
 }
 games.sort((a, b) => (a.order ?? 100) - (b.order ?? 100) || a.title.localeCompare(b.title));
