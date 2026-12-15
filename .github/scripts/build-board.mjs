@@ -102,6 +102,10 @@ for (const r of await repos()) {
   }
 }
 
+// itch.io / static games with no open issues still belong on the board (they're in the carousel).
+const have = new Set([...games.values()].map(g => norm(g.name)));
+for (const s of statics) if (!have.has(norm(s.title))) game(`static:${s.title}`, { name: s.title, repo: HUB, home: 'hub' });
+
 const out = [...games.values()].map(g => {
   const labelled = g.epic?.status || g.issues.find(i => i.status)?.status || DEFAULT_STATUS;
   const inCarousel = (g.home === 'repo' && liveRepos.has(g.repo)) || staticKeys.has(norm(g.name));

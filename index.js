@@ -2,14 +2,85 @@
    injected, cards are only positioned. Layout comes from index.css (html.js, set by shell.js).
    Keys (§8.2): ←/→ switch instantly, Enter opens the focused card. They stand down while the
    nav menu is open or the search box has text, so they never fight shell.js. */
+/* Game filters: one shared state for the carousel and the games menu.
+   Cards carry data-genre and data-caps (platforms marked "yes"); build-games.mjs writes them.
+   Each `mount(el)` fills el with a bar; every bar and listener follows the one state. */
+(() => {
+  const all = [...document.querySelectorAll('.deck-item')];
+  if (!all.length) return;
+  const state = { genre: '', caps: new Set() };
+  const CAPS = [['browser', 'Browser'], ['mobile', 'Mobile'], ['download', 'Download']];
+  const genres = [...new Map(all.map(it => it.dataset.genre).filter(Boolean).map(g => [g.toLowerCase(), g])).values()]
+    .sort((a, b) => a.localeCompare(b));
+  const match = it => (!state.genre || (it.dataset.genre || '').toLowerCase() === state.genre.toLowerCase())
+    && [...state.caps].every(c => (it.dataset.caps || '').split(' ').includes(c));
+  const bars = [];
+  const count = () => all.filter(match).length;
+  const sync = () => {
+    const n = count();
+    for (const b of bars) {
+      b.sel.value = state.genre;
+      b.chips.forEach(([c, btn]) => btn.setAttribute('aria-pressed', String(state.caps.has(c))));
+      b.out.textContent = `${n} of ${all.length}`;
+      b.clear.hidden = !state.genre && !state.caps.size;
+    }
+    document.dispatchEvent(new CustomEvent('ddgd-filter'));
+  };
+  function mount(host) {
+    const el = document.createElement('div');
+    el.className = 'gd-filters';
+    el.setAttribute('role', 'group');
+    el.setAttribute('aria-label', 'Filter games');
+    const sel = document.createElement('select');
+    sel.className = 'gd-filter-genre';
+    sel.setAttribute('aria-label', 'Genre');
+    sel.append(new Option('All genres', ''), ...genres.map(g => new Option(g, g)));
+    sel.addEventListener('change', () => { state.genre = sel.value; sync(); });
+    el.append(sel);
+    const chips = CAPS.map(([c, label]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'gd-chip';
+      btn.textContent = label;
+      btn.addEventListener('click', () => { state.caps.has(c) ? state.caps.delete(c) : state.caps.add(c); sync(); });
+      el.append(btn);
+      return [c, btn];
+    });
+    const clear = document.createElement('button');
+    clear.type = 'button';
+    clear.className = 'gd-chip gd-chip-clear';
+    clear.textContent = 'Clear';
+    clear.addEventListener('click', () => { state.genre = ''; state.caps.clear(); sync(); });
+    const out = document.createElement('span');
+    out.className = 'gd-filter-count';
+    out.setAttribute('aria-live', 'polite');
+    el.append(clear, out);
+    host.append(el);
+    bars.push({ sel, chips, clear, out });
+    sync();
+  }
+  window.ddgdFilter = { match, mount };
+})();
+
 (() => {
   const deck = document.querySelector('.deck');
   if (!deck) return;
+  if (window.ddgdFilter) {
+    const host = document.createElement('div');
+    host.className = 'deck-filters';
+    deck.before(host);
+    window.ddgdFilter.mount(host);
+    const none = document.createElement('p');
+    none.className = 'deck-none';
+    none.textContent = 'No games match these filters.';
+    deck.append(none);
+  }
 
   const root = document.documentElement;
-  const items = [...deck.querySelectorAll('.deck-item')];
-  const cards = items.map(it => it.querySelector('.deck-card'));
-  const N = items.length;
+  const allItems = [...deck.querySelectorAll('.deck-item')];
+  let items = allItems;        // the cards passing the filter (index.js filter module); all by default
+  let cards = items.map(it => it.querySelector('.deck-card'));
+  let N = items.length;
   const autoBox = deck.querySelector('.deck-auto input');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const STEP_RATIO = 1.1;      // = --step / --cw in index.css
@@ -40,10 +111,12 @@
   const searching = () => root.classList.contains('shell-searching');
 
   function measure() {
+    if (!N) return;
     step = cards[0].offsetWidth * STEP_RATIO || 1;
   }
 
   function render() {
+    if (!N) return;
     items.forEach((it, i) => {
       const o = wrap(i - pos);
       const d = Math.abs(o);
@@ -64,9 +137,10 @@
      current frame fades in. Cards with several frames crossfade every SHOT_MS while focused. */
   const SHOT_MS = 4500;
   const backdrop = document.querySelector('.backdrop');
-  const arts = items.map(it => [...it.querySelectorAll('.deck-art')]);
-  const layers = items.map((it, i) => {
-    const srcs = arts[i].map(a => a.getAttribute('src'));
+  const allArts = allItems.map(it => [...it.querySelectorAll('.deck-art')]);
+  let arts = allArts;
+  const allLayers = allItems.map((it, i) => {
+    const srcs = allArts[i].map(a => a.getAttribute('src'));
     const bgs = srcs.length ? srcs.map(src => `url("${src}")`)
       : [`linear-gradient(135deg, hsl(${(i * 67 + 200) % 360} 55% 28%), var(--bg-2))`];
     return bgs.map(bg => {
@@ -77,6 +151,7 @@
       return el;
     });
   });
+  let layers = allLayers;
   let shot = 0, shotTimer = 0;
   function showShot(f, k) {
     shot = k;
@@ -281,6 +356,7 @@
   function autoSpeed() {
     if (!autoBox || !autoBox.checked || !cursor || drag || reduce.matches || navOpen() || searching()) return 0;
     const r = deck.getBoundingClientRect();
+    if (!N) return 0;
     const top = r.top + items[0].offsetTop + cards[0].offsetTop; // card band (layout, not transformed)
     if (cursor.y < top || cursor.y > top + cards[0].offsetHeight) return 0;
     const w = window.innerWidth;
@@ -319,7 +395,7 @@
     if (e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
     const vert = e.key === 'ArrowUp' || e.key === 'ArrowDown';
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' && e.key !== 'Enter' && !vert) return;
-    if (navOpen() || searching()) return;
+    if (navOpen() || searching() || !N) return;
     // ↑ from the carousel goes to the HOME button; ↓ from it comes back to the focused card
     if (vert) {
       const home = document.querySelector('.gd-home');
@@ -356,6 +432,27 @@
 
   window.addEventListener('resize', () => { measure(); render(); });
 
+  // Filter: keep the matching cards, hide the rest, stay on the focused card if it still matches
+  function applyFilter() {
+    const cur = cards[focus] && cards[focus].getAttribute('href');
+    items = allItems.filter(window.ddgdFilter.match);
+    cards = items.map(it => it.querySelector('.deck-card'));
+    N = items.length;
+    arts = items.map(it => allArts[allItems.indexOf(it)]);
+    layers = items.map(it => allLayers[allItems.indexOf(it)]);
+    allItems.forEach(it => it.classList.toggle('is-filtered', !items.includes(it)));
+    deck.classList.toggle('is-empty', !N);
+    stop();
+    clearInterval(shotTimer);
+    focus = -1;
+    allLayers.forEach(ls => ls.forEach(l => l.classList.remove('on')));
+    if (!N) return;
+    pos = target = Math.max(0, cards.findIndex(c => c.getAttribute('href') === cur));
+    measure();
+    render();
+  }
+  document.addEventListener('ddgd-filter', applyFilter);
+
   // Back on the hub: start on the card you last looked at (or launched from the menu)
   const saved = cards.findIndex(c => c.getAttribute('href') === store.get());
   if (saved > 0) pos = target = saved;
@@ -372,6 +469,14 @@
   const grid = nav && nav.querySelector('.gd-drop-grid');
   if (!grid) return;
   const summary = nav.querySelector('summary');
+  const empty = document.createElement('p');
+  empty.className = 'gd-empty';
+  empty.textContent = 'No games match these filters.';
+  empty.hidden = true;
+  if (window.ddgdFilter) {
+    window.ddgdFilter.mount(grid.parentNode.insertBefore(document.createElement('div'), grid));
+    grid.after(empty);
+  }
 
   for (const item of document.querySelectorAll('.deck .deck-item')) {
     const card = item.querySelector('.deck-card');
@@ -410,8 +515,16 @@
       try { localStorage.setItem('ddgd-hub-card', a.getAttribute('href')); } catch (_) { /* ignore */ }
     });
     li.append(a);
+    li._item = item;
     grid.append(li);
   }
+  const showMatches = () => {
+    let n = 0;
+    for (const li of grid.children) { li.hidden = !window.ddgdFilter.match(li._item); if (!li.hidden) n++; }
+    empty.hidden = n > 0;
+    grid.hidden = n === 0;
+  };
+  if (window.ddgdFilter) document.addEventListener('ddgd-filter', showMatches);
 
   const close = refocus => {
     nav.open = false;
