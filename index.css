@@ -351,3 +351,9 @@ body.no-circuit::before { display: none; }
 }
 .sup-tip.on { opacity: 1; visibility: visible; }
 @media (prefers-reduced-motion: reduce) { .sup-tip { transition: none; } }
+
+/* Filter bar above the carousel; empty message when nothing matches (index.js) */
+.deck-filters { display: flex; justify-content: center; padding: 0 var(--gutter) var(--s-3); }
+.deck-none { display: none; margin: 0; padding: var(--s-5) var(--gutter); color: var(--muted); text-align: center; }
+.deck.is-empty .deck-none { display: block; }
+@media (max-width: 600px) { .deck-filters .gd-filter-count { margin-left: 0; } }

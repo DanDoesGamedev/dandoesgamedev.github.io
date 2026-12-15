@@ -170,3 +170,21 @@ body > * { flex-shrink: 0; }
 .js .deck-item:nth-child(3) { --o: 2; --d: 2; --a: 0; }
 .js .deck-item:nth-child(4) { --o: -2; --d: 2; --a: 0; }
 .js .deck-item:nth-child(5) { --o: -1; --d: 1; --a: 0.55; }
+
+/* Game filters (genre + platform): shared by the carousel and the games menu (index.js) */
+.gd-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.gd-filter-genre, .gd-chip {
+  min-height: 44px; padding: 0 12px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: rgba(7, 11, 24, 0.6); color: var(--muted);
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+}
+.gd-filter-genre { max-width: 100%; }
+.gd-chip:hover, .gd-filter-genre:hover { color: var(--cyan); }
+.gd-chip[aria-pressed="true"] { color: var(--cyan); border-color: var(--cyan); background: rgba(34, 211, 238, 0.12); }
+.gd-chip:focus-visible, .gd-filter-genre:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.gd-filter-count { margin-left: auto; color: var(--muted); font-family: var(--font-mono); font-size: 0.75rem; }
+.gd-drop > .gd-filters-host, .gd-drop > div:not(.gd-drop-head) { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.gd-empty { margin: 0; padding: 24px 14px; color: var(--muted); text-align: center; }
+.is-filtered { display: none !important; }
