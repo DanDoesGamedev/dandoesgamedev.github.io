@@ -57,7 +57,8 @@ for (const m of JSON.parse(readFileSync('games.static.json', 'utf8'))) {
   if ((m.status || 'live') === 'live' && parseInt(m.version, 10) < 1) throw new Error(`games.static.json: "${m.title}" is live at v${m.version}. Live games must be 1.0 or above.`);
   games.push({ ...m, status: m.status || 'live', href: m.url, where: site(m.url) });
 }
-games.sort((a, b) => (a.order ?? 100) - (b.order ?? 100) || a.title.localeCompare(b.title));
+// Alphabetical (numbers sort naturally, so Gobz 1 comes before Gobz 2). The carousel, the ☰ games menu and the In development strip all follow this order; `order` in ddgd.json is no longer used.
+games.sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true, sensitivity: 'base' }));
 
 // Gameplay frames from capture_shots.py (assets/games/<slug>-1.jpg ...), else the single legacy image.
 const shotsFor = g => {
