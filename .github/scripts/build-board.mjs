@@ -107,7 +107,7 @@ const out = [...games.values()].map(g => {
   const inCarousel = (g.home === 'repo' && liveRepos.has(g.repo)) || staticKeys.has(norm(g.name));
   const status = inCarousel ? 'Active' : labelled === 'Active' ? 'Planned' : labelled;
   return { ...g, status, itch: Boolean(staticKeys.get(norm(g.name))), issues: g.issues.sort((a, b) => a.n - b.n) };
-}).sort((a, b) => (a.home === b.home ? 0 : a.home === 'repo' ? -1 : 1) || a.name.localeCompare(b.name));
+}).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' })); // alphabetical
 
 mkdirSync('board', { recursive: true });
 const total = out.reduce((n, g) => n + g.issues.length + (g.epic ? 1 : 0), 0);
