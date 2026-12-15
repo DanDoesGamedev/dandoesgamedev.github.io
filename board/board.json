@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:05:45.007Z",
+ "updated": "2026-12-15T01:08:15.030Z",
  "total": 438,
  "games": [
   {
@@ -2775,6 +2775,15 @@
    "itch": false
   },
   {
+   "name": "Gobz 1",
+   "repo": "dandoesgamedev.github.io",
+   "home": "hub",
+   "epic": null,
+   "issues": [],
+   "status": "Active",
+   "itch": true
+  },
+  {
    "name": "Gobz 2",
    "repo": "gobz-2",
    "home": "repo",
@@ -5347,6 +5356,15 @@
    "itch": false
   },
   {
+   "name": "Masquercarde",
+   "repo": "dandoesgamedev.github.io",
+   "home": "hub",
+   "epic": null,
+   "issues": [],
+   "status": "Active",
+   "itch": true
+  },
+  {
    "name": "MechaWar",
    "repo": "dandoesgamedev.github.io",
    "home": "hub",
@@ -6070,6 +6088,15 @@
    ],
    "status": "Pending",
    "itch": false
+  },
+  {
+   "name": "The Snowmen",
+   "repo": "dandoesgamedev.github.io",
+   "home": "hub",
+   "epic": null,
+   "issues": [],
+   "status": "Active",
+   "itch": true
   },
   {
    "name": "The Tunnels",
