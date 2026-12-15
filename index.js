@@ -254,14 +254,16 @@
     }
   }, true);
 
-  /* ---------- Touchpad: horizontal wheel = controlled scroll ---------- */
+  /* ---------- Wheel / touchpad = controlled scroll ---------- */
   let wheelTimer = 0;
   let wheelV = 0;
   let wheelT = 0;
   deck.addEventListener('wheel', e => {
-    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; // vertical: leave to the page
+    // Mouse wheel (vertical) and touchpad (horizontal) both scroll the carousel
+    const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (!d) return;
     e.preventDefault(); // also stops browser back/forward swipe
-    const px = e.deltaMode === 1 ? e.deltaX * 16 : e.deltaX;
+    const px = e.deltaMode === 1 ? d * 16 : d;
     const dc = px / step;
     const dt = (e.timeStamp - wheelT) / 1000;
     wheelV = dt > 0 && dt < 0.1 ? dc / dt : 0;
