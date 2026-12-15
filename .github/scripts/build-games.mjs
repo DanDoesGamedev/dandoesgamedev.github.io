@@ -57,7 +57,8 @@ for (const m of JSON.parse(readFileSync('games.static.json', 'utf8'))) {
   if ((m.status || 'live') === 'live' && parseInt(m.version, 10) < 1) throw new Error(`games.static.json: "${m.title}" is live at v${m.version}. Live games must be 1.0 or above.`);
   games.push({ ...m, status: m.status || 'live', href: m.url, where: site(m.url) });
 }
-games.sort((a, b) => (a.order ?? 100) - (b.order ?? 100) || a.title.localeCompare(b.title));
+// Alphabetical (numbers sort naturally, so Gobz 1 comes before Gobz 2). The carousel, the ☰ games menu and the In development strip all follow this order; `order` in ddgd.json is no longer used.
+games.sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true, sensitivity: 'base' }));
 
 // Gameplay frames from capture_shots.py (assets/games/<slug>-1.jpg ...), else the single legacy image.
 const shotsFor = g => {
@@ -88,11 +89,18 @@ const DEFAULTS = hosted => ({
   download: { status: 'no', note: 'No download.' },
 });
 const STATES = { yes: 'supported', partial: 'partly supported', no: 'not supported' };
+const entry = (g, k, def) => {
+  const e = { ...def[k], ...(g.support && g.support[k]) };
+  if (!STATES[e.status]) e.status = def[k].status;
+  return e;
+};
+// Filter data on each card (index.js): genre = first part of the tag; caps = supported ("yes") platforms.
+const genreOf = g => String(g.tag || '').split('·')[0].trim();
+const capsOf = g => { const def = DEFAULTS(!/^https?:/.test(g.href)); return KINDS.filter(([k]) => entry(g, k, def).status === 'yes').map(([k]) => k).join(' '); };
 const supportList = g => {
   const def = DEFAULTS(!/^https?:/.test(g.href));
   const items = KINDS.map(([k, label]) => {
-    const e = { ...def[k], ...(g.support && g.support[k]) };
-    if (!STATES[e.status]) e.status = def[k].status;
+    const e = entry(g, k, def);
     const tip = `${label}: ${e.note}`, aria = `${label} ${STATES[e.status]}. ${e.note}`;
     const mark = e.status === 'no' ? '<path d="M18.3 18.3l3.4 3.4M21.7 18.3l-3.4 3.4" class="sup-x"/>' : e.status === 'partial' ? '<text x="20" y="22.7" class="sup-q" text-anchor="middle">?</text>' : '';
     return `<li><button type="button" class="sup" data-s="${e.status}" data-tip="${esc(tip)}" aria-label="${esc(aria)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sup-ic">${ICONS[k]}</g>${e.status === 'yes' ? '' : '<circle cx="20" cy="20" r="4.6" class="sup-dot"/>'}${mark}</svg></button></li>`;
@@ -106,7 +114,7 @@ const cards = live.map((g, i) => {
   const art = shots.map((src, k) => `\n          <img class="deck-art${k ? ' is-alt' : ''}" src="${esc(src)}" alt="" loading="lazy" draggable="false">`).join('');
   const out = ext ? `\n          <span class="deck-ext" title="Opens on ${esc(g.where)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">Opens on ${esc(g.where)}</span></span>` : '';
   const tag = g.tag;
-  return `      <li class="deck-item">
+  return `      <li class="deck-item" data-genre="${esc(genreOf(g))}" data-caps="${capsOf(g)}">
         <a class="deck-card card${ext ? ' is-ext' : ''}" href="${esc(g.href)}" draggable="false">${art}${out}
           <h2 class="deck-title">${esc(g.title)}</h2>
         </a>
