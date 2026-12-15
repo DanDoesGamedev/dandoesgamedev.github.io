@@ -95,7 +95,10 @@ const entry = (g, k, def) => {
   return e;
 };
 // Filter data on each card (index.js): genre = first part of the tag; caps = supported ("yes") platforms.
-const genreOf = g => String(g.tag || '').split('·')[0].trim();
+// Genre (filtered) vs subgenre (the first part of the tag, shown on the card, not filtered).
+// genres.json maps subgenre -> genre; a "genre" in a game's own ddgd.json wins; unmapped = "Other".
+const GENRES = existsSync('genres.json') ? JSON.parse(readFileSync('genres.json', 'utf8')) : {};
+const genreOf = g => g.genre || GENRES[String(g.tag || '').split('·')[0].trim().toLowerCase()] || 'Other';
 const capsOf = g => { const def = DEFAULTS(!/^https?:/.test(g.href)); return KINDS.filter(([k]) => entry(g, k, def).status === 'yes').map(([k]) => k).join(' '); };
 const supportList = g => {
   const def = DEFAULTS(!/^https?:/.test(g.href));
