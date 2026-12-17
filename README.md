@@ -30,6 +30,7 @@ The old `/bullet-in-the-dark/` and `/tumbits/` paths redirect to the new ones.
 |---|---|
 | `.github/workflows/sync-games.yml` | Hourly (and on demand): rebuilds the cards in `index.html` |
 | `.github/scripts/build-games.mjs` | Lists public, non-archived, non-template DanDoesGamedev repos and reads each one's `ddgd.json` |
+| `genres.json` | Maps each game's subgenre (first part of its `tag`) to a genre. The hub filters by genre only. A `"genre"` in a game's `ddgd.json` overrides it; unmapped = Other |
 | `games.static.json` | Games hosted elsewhere (itch.io). Each entry needs `title`, `tag`, `detail`, `url` and `version` |
 
 Cards sit between `<!-- games:start -->` and `<!-- games:end -->` in `index.html`; don't hand-edit inside those markers. `ddgd.json` with `"status": "hidden"` keeps a repo off the page.

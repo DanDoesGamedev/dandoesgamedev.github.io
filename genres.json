@@ -1,0 +1,15 @@
+{
+  "online party game": "Party",
+  "asymmetric party": "Party",
+  "ui puzzle": "Puzzle",
+  "logic puzzle": "Puzzle",
+  "horror puzzle": "Puzzle",
+  "walker puzzle": "Puzzle",
+  "pac-man roguelike": "Roguelike",
+  "card game": "Strategy",
+  "tower defence": "Strategy",
+  "spell pool": "Strategy",
+  "reverse platformer": "Action",
+  "collect-a-thon": "Action",
+  "throwing launcher": "Action"
+}
