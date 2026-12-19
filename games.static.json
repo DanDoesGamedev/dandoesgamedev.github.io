@@ -86,28 +86,5 @@
         "note": "Downloadable. Windows only."
       }
     }
-  },
-  {
-    "title": "Puppy Time Police",
-    "tag": "Top-down shooter · OGAM jam",
-    "genre": "Action",
-    "detail": "A Puppy Time Cadet shoots mean snakes in a desert. Pre-alpha prototype from the first One Game a Month jam.",
-    "version": "1.0",
-    "url": "https://dandoesathing.itch.io/puppy-time-police",
-    "order": 80,
-    "support": {
-      "mobile": {
-        "status": "no",
-        "note": "No mobile support."
-      },
-      "browser": {
-        "status": "no",
-        "note": "Not playable in the browser."
-      },
-      "download": {
-        "status": "yes",
-        "note": "Download only. Windows only."
-      }
-    }
   }
 ]
