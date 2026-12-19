@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:01:03.062Z",
+ "updated": "2026-12-19T03:01:33.879Z",
  "total": 430,
  "games": [
   {
@@ -6210,11 +6210,11 @@
    "issues": [
     {
      "n": 239,
-     "title": "Underhand: Event deck from JSON (40 events)",
+     "title": "Underhand: Event deck from JSON (40 events) trading relics/infamy/wealth/food",
      "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/239",
      "status": null,
      "epic": false,
-     "updated": "2026-12-19T02:26:19Z",
+     "updated": "2026-12-19T03:00:51Z",
      "repo": "dandoesgamedev.github.io",
      "labels": [
       "addition"
