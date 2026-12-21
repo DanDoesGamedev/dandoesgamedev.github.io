@@ -236,16 +236,16 @@
   },
   {
    "name": "Backchannel",
-   "repo": "backchannel",
+   "repo": "backchannel.io",
    "home": "repo",
    "epic": {
     "n": 1,
     "title": "[Epic] Backchannel",
-    "url": "https://github.com/DanDoesGamedev/backchannel/issues/1",
+    "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/1",
     "status": "Planned",
     "epic": true,
     "updated": "2026-12-15T00:52:21Z",
-    "repo": "backchannel",
+    "repo": "backchannel.io",
     "labels": [
      "Epic",
      "Remake"
@@ -256,11 +256,11 @@
     {
      "n": 3,
      "title": "Classic powers and 1901 start",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/3",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/3",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:52:50Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -269,11 +269,11 @@
     {
      "n": 12,
      "title": "Match store (Worker + Durable Object)",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/12",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/12",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:01Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -282,11 +282,11 @@
     {
      "n": 13,
      "title": "Hidden orders and season deadline",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/13",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/13",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:02Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -295,11 +295,11 @@
     {
      "n": 14,
      "title": "Letters between powers",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/14",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/14",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:03Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -308,11 +308,11 @@
     {
      "n": 15,
      "title": "Turn notifications",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/15",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/15",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:04Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -321,11 +321,11 @@
     {
      "n": 16,
      "title": "First seven-player playtest",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/16",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/16",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:05Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -334,11 +334,11 @@
     {
      "n": 17,
      "title": "Pick the power names",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/17",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/17",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:06Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -347,11 +347,11 @@
     {
      "n": 18,
      "title": "Commander cast and voice bible",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/18",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/18",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:08Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -360,11 +360,11 @@
     {
      "n": 19,
      "title": "Commander portraits",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/19",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/19",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:09Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -373,11 +373,11 @@
     {
      "n": 20,
      "title": "Commander pop-ups and resolution banter",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/20",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/20",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:10Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -386,11 +386,11 @@
     {
      "n": 21,
      "title": "Tutorial with the Permanent Secretary",
-     "url": "https://github.com/DanDoesGamedev/backchannel/issues/21",
+     "url": "https://github.com/DanDoesGamedev/backchannel.io/issues/21",
      "status": "Planned",
      "epic": false,
      "updated": "2026-12-15T00:53:11Z",
-     "repo": "backchannel",
+     "repo": "backchannel.io",
      "labels": [
       "addition"
      ],
@@ -4110,16 +4110,16 @@
   },
   {
    "name": "Gobz 2",
-   "repo": "gobz-2",
+   "repo": "gobz2.io",
    "home": "repo",
    "epic": {
     "n": 1,
     "title": "[Epic] Gobz",
-    "url": "https://github.com/DanDoesGamedev/gobz-2/issues/1",
+    "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/1",
     "status": "Active",
     "epic": true,
     "updated": "2026-12-14T01:46:25Z",
-    "repo": "gobz-2",
+    "repo": "gobz2.io",
     "labels": [
      "Epic"
     ],
@@ -4129,99 +4129,99 @@
     {
      "n": 62,
      "title": "GOBZ: new characters: jump, minion and chain-ball",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/62",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/62",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:10Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "From the design doc, not yet built. Add as data rows in data/characters.json where possible.\n- Jump character: hop over walls/enemies on a button\n- Minion character: spawns helpers that follow you\n- Chain-ball character: swings a ball on a chain as its main weapon\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 63,
      "title": "GOBZ: more enemy body types (Spectre, Balloon, Snake...)",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/63",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/63",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:11Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Only Spiky, Charger, Blinker and Splitter exist. Add more body abilities as data rows in data/bodies.json, each with a drawBodyFx graphic and a library card.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 64,
      "title": "GOBZ: boss enemies",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/64",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/64",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:12Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "From the design doc. Boss fights at depth milestones with unique behaviours and a library card.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 65,
      "title": "GOBZ: more mutators (Showtime, Nostalgia and other filters)",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/65",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/65",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:12Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Add more mutators in data/mutators.json, including visual filters like Showtime and Nostalgia from the doc.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 66,
      "title": "GOBZ: mutator toggles",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/66",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/66",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:13Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Let the player disable or pick mutators per run (menu option), saved in localStorage.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 67,
      "title": "GOBZ: exit / win condition mode",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/67",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/67",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:14Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Endless is the default. Add an optional mode with a level exit or win condition from the design doc.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 68,
      "title": "GOBZ: time-based spawning",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/68",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/68",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:15Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Enemies spawn over time as well as per chunk, so standing still is punished. Needs tunables for spawn rate.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 69,
      "title": "GOBZ: audio check and tuning",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/69",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/69",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:16Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Music and SFX are generated in the browser and have not been listened to by the builder. Playtest and tune volume, tempo and layers per biome in js/audio.js and data/biomes.json.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 72,
      "title": "GOBZ: biome layout variance: 2-wide corridors, rare pathways, big open rooms",
-     "url": "https://github.com/DanDoesGamedev/gobz-2/issues/72",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/72",
      "status": null,
      "epic": false,
      "updated": "2026-12-15T00:58:47Z",
-     "repo": "gobz-2",
+     "repo": "gobz2.io",
      "labels": [],
      "body": "Biome feature for level variance:\n- Some biomes have 2-wide corridors\n- Rare pathways (uncommon shortcuts or secret routes)\n- Rooms with open 2x2, 3x3, 4x4 or 5x5 sections, chosen per biome\n\nNotes: rooms are 5x5 templates in data/rooms.json with doors at mid-edges, so wider corridors and big open areas need new templates or a per-biome layout rule. Keep the world connected (scripts/test-world.mjs must pass) and make weights/biome rules data, not code.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
@@ -7539,16 +7539,16 @@
   },
   {
    "name": "The Tunnels",
-   "repo": "thetunnels",
+   "repo": "thetunnels.io",
    "home": "repo",
    "epic": {
     "n": 1,
     "title": "[Epic] The Tunnels",
-    "url": "https://github.com/DanDoesGamedev/thetunnels/issues/1",
+    "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/1",
     "status": null,
     "epic": true,
     "updated": "2026-12-14T12:12:57Z",
-    "repo": "thetunnels",
+    "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
@@ -7558,220 +7558,220 @@
     {
      "n": 2,
      "title": "The Tunnels: Creature combos (non-conflicting traits)",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/2",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/2",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T01:27:54Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1 (The Tunnels). Migrated from dandoesgamedev.github.io (#160-#163).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\nSource: the_tunnels.md (2023)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 3,
      "title": "The Tunnels: Sprint/push/throw",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/3",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/3",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T01:27:54Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1 (The Tunnels). Migrated from dandoesgamedev.github.io (#160-#163).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\nSource: the_tunnels.md (2023)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 4,
      "title": "The Tunnels: Noise trails",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/4",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/4",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T01:27:55Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1 (The Tunnels). Migrated from dandoesgamedev.github.io (#160-#163).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\nSource: the_tunnels.md (2023)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 5,
      "title": "The Tunnels: Procedural corridors",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/5",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/5",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T01:27:56Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1 (The Tunnels). Migrated from dandoesgamedev.github.io (#160-#163).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\nSource: the_tunnels.md (2023)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 14,
      "title": "Replace synthesised audio with recorded audio files (for Dan)",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/14",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/14",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T01:51:05Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Phase 1 ships synthesised sound. This issue is for supplying/recording real audio files (music, footsteps, breaths, monster calls) and swapping them in via a data manifest. Not started: needs your files.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 31,
      "title": "Healing: bandage pickup and wound recovery",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/31",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/31",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:42Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Wounds currently only reset on a new level. Decide and build a way to recover (bandage pickup that closes the wound and stops dripping blood?). Needs Dan's call on how scarce.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 32,
      "title": "Damage visuals: distinct limb loss on the player",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/32",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/32",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:43Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Only a lost arm is drawn differently. Add distinct visuals for lost leg (limp/dragging) and chunk (gash), plus a flying limb effect when hit.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 33,
      "title": "Monster calls: hunting monsters alert others",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/33",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/33",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:46:45Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Monsters already emit a noise event when they detect you (only noise-hearers react). Extend: which monsters answer a call, call range per creature (data), and a visible/audible cue. Dan's original line was cut off after 'and ---': confirm intent.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 34,
      "title": "Touch: aim the torch independently",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/34",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/34",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:45Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. On touch the torch only points where you move. Add an aim control (second stick or tap/drag to aim) and note the desktop/mobile difference in decisions.md.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 35,
      "title": "Automated playtest bot and level solvability check",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/35",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/35",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:45Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. A headless bot that plays each level (walk S to E, take swims, avoid hazards) to catch unwinnable or trivially easy levels. Static checks exist or are in progress (#28, #30); this is the dynamic one.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 36,
      "title": "Library completeness: every monster's diary page reachable",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/36",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/36",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:46Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Check each creature has a diary page placed in a level at or before its first appearance, and that the library can reach 100 percent without grinding.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 37,
      "title": "Generator: dress levels for the monsters they contain",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/37",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/37",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:47Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Turn the ad-hoc level generator into a documented, data-driven rule table (monster -> environs: Mothrit -> wall lights, Bloodgill -> water, Wick/Gloom -> alcoves, etc.) and ship it in scripts/ so levels can be regenerated.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 38,
      "title": "Results screen with stats and Share",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/38",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/38",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:48Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. From the DDGD template epic: finish screen with time, pages found, deaths, hits taken, plus a Share button.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 39,
      "title": "How to play from data/help.json",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/39",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/39",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:48Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. From the DDGD template epic: move the help text into data/help.json and show it from the title and pause screens.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 40,
      "title": "Difficulty presets as tunables overrides",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/40",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/40",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:49Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. From the DDGD template epic: Easy/Normal/Hard as overrides of data/tunables.json (monster speed, battery drain, noise range).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 41,
      "title": "Save and continue: remember the furthest level",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/41",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/41",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:12:50Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Part of #1. Persist the furthest level reached in localStorage and offer Continue on the title screen.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 47,
      "title": "Playtest by ear and hand: audio, breathing, balance",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/47",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/47",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:46:43Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Never verified by a human: synthesised audio (music, breathing sync to panic, footsteps, monster voices), full playthrough balance of all 7 levels, Mothrit wall-light orbiting feel. Play with sound on; log tweaks as tunables changes. Part of #1.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 48,
      "title": "Confirm hub carousel and board picked up The Tunnels",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/48",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/48",
      "status": null,
      "epic": false,
      "updated": "2026-12-14T12:46:44Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "sync-games / sync-board workflows were dispatched on the hub repo but completion was never confirmed. Check ddgd.io shows the game as live 1.1 with gameplay shots (`shots` block in ddgd.json). Part of #1.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 51,
      "title": "Levels: rooms joined by 2x2 / 2x3 / 3x4 tunnels, not square rooms",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/51",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/51",
      "status": null,
      "epic": false,
      "updated": "2026-12-15T00:04:46Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Playtest: rooms are square blocks side by side. Make irregular rooms linked by short tunnels (2x2, 2x3, 3x4). Keep the 2-wide squeeze rule (scripts/check-levels.mjs). Hand-authored in data/levels.json.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 52,
      "title": "Tutorial and progression: one new mechanic per level, no straight run to the exit",
-     "url": "https://github.com/DanDoesGamedev/thetunnels/issues/52",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/52",
      "status": null,
      "epic": false,
      "updated": "2026-12-15T00:04:46Z",
-     "repo": "thetunnels",
+     "repo": "thetunnels.io",
      "labels": [],
      "body": "Playtest: you can just run right. Level 0 teaches move + torch + Weeper only, with the route gated (door/pickup) so it is not a straight line. Each later level introduces one floor/hazard/monster with an on-screen hint. Content stays in data/*.json.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
