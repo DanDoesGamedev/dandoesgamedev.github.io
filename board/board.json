@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:47:13.052Z",
- "total": 533,
+ "updated": "2026-12-21T21:47:47.559Z",
+ "total": 532,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -1743,27 +1743,6 @@
   },
   {
    "name": "Cairnhex",
-   "repo": "dandoesgamedev.github.io",
-   "home": "hub",
-   "epic": {
-    "n": 124,
-    "title": "[Epic] Cairnhex",
-    "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/124",
-    "status": "Planned",
-    "epic": true,
-    "updated": "2026-12-21T21:46:56Z",
-    "repo": "dandoesgamedev.github.io",
-    "labels": [
-     "Epic"
-    ],
-    "body": "## Pitch\nSwipe and the hex board slides under your hero. Blocked slides become attacks, new hexes bring enemies and loot, and you keep one item when you die.\n\n> Existing repo: `DanDoesGamedev/Cairnhex`. Check it before starting.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | weekend | solo | Relics of the Fallen, 2048, Halls of Torment |\n\n## Call\nThe 2026 note asks 200 questions; the MVP answer is slide + bump only. Existing repo: DanDoesGamedev/Cairnhex.\n\n## MVP\n- [ ] Hex grid, 6 slide directions, hero centred\n- [ ] Bump combat, 3 enemy types\n- [ ] Visible incoming hex queue\n- [ ] Death screen: keep 1 item\n\n**Stack:** Godot 4 **GDScript only** (decided 5 Dec 2026). The repo is C# (Godot 4.6 Mono), which cannot export to web; port the grid + movement code (~337 lines) and drop the empty C# scaffolds. See #125.\n\n## Merged in\n- Rune the Day (#130): its card-upgrade …"
-   },
-   "issues": [],
-   "status": "Planned",
-   "itch": false
-  },
-  {
-   "name": "Cairnhex",
    "repo": "cairnhex.io",
    "home": "repo",
    "epic": {
@@ -1772,7 +1751,7 @@
     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/1",
     "status": null,
     "epic": true,
-    "updated": "2026-12-21T03:02:28Z",
+    "updated": "2026-12-21T21:47:27Z",
     "repo": "cairnhex.io",
     "labels": [
      "Epic"
@@ -2856,12 +2835,12 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/190",
     "status": "Pending",
     "epic": true,
-    "updated": "2026-12-19T03:00:33Z",
+    "updated": "2026-12-21T21:47:31Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic"
     ],
-    "body": "## Pitch\nFirst-person, grid-based, turn-based dungeon crawler where movement is built into the cards (Daggerfall feel, deckbuilder rules).\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Pending | multi-week | solo | Daggerfall, deckbuilders |\n\n## Call\n- Existing repo Card-Crawler (Godot 4.4, ~896 lines): card framework (Card, CardData, CardNode, CardPool, CardManager, CardViewContainer, CardEngine, CardUtility) with JSON cards + schema.\n- Code is ahead of the Notion framework page (runtime and JSON loading exist). Not found: CardTarget, CardEffect.\n- Notion names the game Kingstower.\n\n## MVP\n- [ ] Grid corridor, first-person view\n- [ ] Hand of movement + attack cards\n- [ ] One enemy type, one floor\n\n**Stack:** Godot 4 GDScript, web export\n\n> Existing repo: `DanDoesGamedev/Card-Crawler`.\n\n## Feature issues\n- [ ] _none yet_\n\n## Kill if\n_(proposed)_ Moving by card feels slower …"
+    "body": "## Pitch\nFirst-person, grid-based, turn-based dungeon crawler where movement is built into the cards (Daggerfall feel, deckbuilder rules).\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Pending | multi-week | solo | Daggerfall, deckbuilders |\n\n## Merged in\n- Cardbuilder (body parts or modules decide your cards; locational damage damages cards or swaps in curses)\n- RPG Deckbuilder Equipment (mini-decks per major equipment slot, 1 to 3 cards per minor slot)\n\n## Call\n- Existing repo Card-Crawler (Godot 4.4, ~896 lines): card framework (Card, CardData, CardNode, CardPool, CardManager, CardViewContainer, CardEngine, CardUtility) with JSON cards + schema.\n- Code is ahead of the Notion framework page (runtime and JSON loading exist). Not found: CardTarget, CardEffect.\n- Notion names the game Kingstower.\n\n## MVP\n- [ ] Grid corridor, first-person view\n- [ ] Hand of movement + attack …"
    },
    "issues": [],
    "status": "Pending",
@@ -3210,12 +3189,12 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/267",
     "status": "Planned",
     "epic": true,
-    "updated": "2026-12-21T13:36:19Z",
+    "updated": "2026-12-21T21:47:30Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic"
     ],
-    "body": "## Pitch\nRoguelite deckbuilder: wandering mages of different nations delve a haunted gold mine to break a curse. Elemental cards burn on use until you rest.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week | solo | Avatar TLA/LoK, Fights in Tight Spaces, Onimusha 2, Bushido Blade |\n\n## Merged in\n- Bushido Deck-builder\n\n## Call\n- Bushido Deck-builder merged in (daily 2026-12-15).\n- Phone note (20 Mar 2021): Bushido Blade meets Fights in Tight Spaces; Widow of Hydrfal-style point-and-click map.\n\n## MVP\n- [ ] Grid combat with positioning (Fights in Tight Spaces)\n- [ ] Elemental cards burn until rest\n- [ ] One nation deck\n- [ ] Mine floors and rests\n- [ ] Run end\n\n**Stack:** Vanilla JS\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ Positioning never matters.\n\n## Sources\n- daimyo_deck.md (6 KB)\n- daily 2026-12-15 (Bushido Deck-builder)\n- 2021 phone …"
+    "body": "## Pitch\nRoguelite deckbuilder: wandering mages of different nations delve a haunted gold mine to break a curse. Elemental cards burn on use until you rest.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week | solo | Avatar TLA/LoK, Fights in Tight Spaces, Onimusha 2, Bushido Blade |\n\n## Merged in\n- Bushido Deck-builder\n- Avatar/Mosaic Art Deckbuilder (2023 five-energy version, `avatar_mosiac_art_deckbuilder.md`)\n- Elemental/Qi Deckbuilder (18 generator relics, ambient qi, `elemental_qi_deckbuilder.md`)\n- Unique Character Deckbuilder (class rule-twists such as Stacker, Librarian; usable as extra characters, `unique_character_deckbuilder.md`)\n\n## Call\n- Bushido Deck-builder merged in (daily 2026-12-15).\n- Phone note (20 Mar 2021): Bushido Blade meets Fights in Tight Spaces; Widow of Hydrfal-style point-and-click map.\n\n## Open decision (Dan)\nTwo elemental …"
    },
    "issues": [],
    "status": "Planned",
@@ -3387,12 +3366,12 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/285",
     "status": "Not planned",
     "epic": true,
-    "updated": "2026-12-21T13:36:41Z",
+    "updated": "2026-12-21T21:47:32Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic"
     ],
-    "body": "## Pitch\nUI-driven space combat: Battleships meets FTL with a CK2 vibe; concussive, energy and missile weapon classes against ship systems.\n\n> Existing repo: `DanDoesGamedev/outerdark-alpha`. Check it before starting.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Not planned | multi-week | solo | Battleships, FTL |\n\n## Merged in\n- Outerdark\n- OTO / Battlestarships\n\n## Call\n- Outerdark repo (2023) is an early faux-deckbuilder take. OTO / Battlestarships (ship-AI, noise stealth) folded in.\n\n## MVP\n- [ ] Two ships, system panels\n- [ ] Three weapon classes\n- [ ] Turn resolution\n- [ ] Win/lose\n\n**Stack:** TBD\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ —\n\n## Sources\n- deepdark_commander_1.md\n- deepdark_commander_notes_novdec21.md\n- Notion Outerdark\n- repo DanDoesGamedev/outerdark-alpha\n- Drive [OTO] On the Outer\n- deepdark_oto_battlestarships.md\n\n---\n_Generated by …"
+    "body": "## Pitch\nUI-driven space combat: Battleships meets FTL with a CK2 vibe; concussive, energy and missile weapon classes against ship systems.\n\n> Existing repo: `DanDoesGamedev/outerdark-alpha`. Check it before starting.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Not planned | multi-week | solo | Battleships, FTL |\n\n## Merged in\n- Outerdark\n- OTO / Battlestarships\n- Deepdark Kings Expanse (2026 notes: sensor ranges, missiles versus point defence, faction intrigue)\n\n## Call\n- Outerdark repo (2023) is an early faux-deckbuilder take. OTO / Battlestarships (ship-AI, noise stealth) folded in.\n\n## MVP\n- [ ] Two ships, system panels\n- [ ] Three weapon classes\n- [ ] Turn resolution\n- [ ] Win/lose\n\n**Stack:** TBD\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ —\n\n## Sources\n- deepdark_kings_expanse_notes.md (added 21 Dec 2026)\n- deepdark_commander_1.md\n- …"
    },
    "issues": [],
    "status": "Not planned",
@@ -3839,12 +3818,12 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/255",
     "status": "Planned",
     "epic": true,
-    "updated": "2026-12-21T13:36:04Z",
+    "updated": "2026-12-21T21:47:33Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic"
     ],
-    "body": "## Pitch\nSci-fi fleet battler: your fleet is lines of face-down ship cards; an initiative bar runs 9 to 1 and policy cards decide who strikes first.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week | 1v1 or 2-4 | Own 2015 card game |\n\n## Merged in\n- Rum Islands / Rum Hexes\n- Fleetdrive: Empires\n\n## Call\n- 2015 card game has complete rules and print-ready cards (4 faction decks of 64).\n- Digital version as a deckbuilder: each card is a ship; duplicate draws stack autochess-style.\n- Rum Hexes (hex pirate adaptation) and Fleetdrive: Empires kept as variants.\n\n## MVP\n- [ ] Fleet lines, initiative bar, battle resolution from the 2015 rules\n- [ ] Six ship classes with their abilities\n- [ ] One faction deck in JSON\n- [ ] Policy cards each round\n- [ ] AI opponent\n\n**Stack:** Vanilla JS, DOM cards\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ Battles are …"
+    "body": "## Pitch\nSci-fi fleet battler: your fleet is lines of face-down ship cards; an initiative bar runs 9 to 1 and policy cards decide who strikes first.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Planned | multi-week | 1v1 or 2-4 | Own 2015 card game |\n\n## Merged in\n- Rum Islands / Rum Hexes\n- Fleetdrive: Empires\n\n## Call\n- 2015 card game has complete rules and print-ready cards (4 faction decks of 64).\n- 2023 deckbuilder note (`fleetdrive_deckbuilder.md`) adds: fleet size equals the ship cards in your deck, and losing a ship damages one of that class's cards, which carries a penalty until repaired.\n- Digital version as a deckbuilder: each card is a ship; duplicate draws stack autochess-style.\n- Rum Hexes (hex pirate adaptation) and Fleetdrive: Empires kept as variants.\n\n## MVP\n- [ ] Fleet lines, initiative bar, battle resolution from the 2015 rules\n- [ ] Six ship classes …"
    },
    "issues": [],
    "status": "Planned",
@@ -7903,12 +7882,12 @@
     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/284",
     "status": "Not planned",
     "epic": true,
-    "updated": "2026-12-21T13:36:39Z",
+    "updated": "2026-12-21T21:47:33Z",
     "repo": "dandoesgamedev.github.io",
     "labels": [
      "Epic"
     ],
-    "body": "## Pitch\nRTS built from your favourites. Probably several games; first job is a reusable RTS template, like Dynasty Engine is for grand strategy.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Not planned | multi-week | solo / 2 | Empire Earth, C&C, Age of Empires, Earth 2150, Anno |\n\n## Call\n- Set to Not planned (21 Dec 2026).\n- Feeds from Clockwork RTS, King's Doctrine, Perpetual Energy RTS, Mutation RTS, Citadels and Heroes, Age of Antiquity, Rimhold Agetorio.\n\n## MVP\n- [ ] Pick the template scope (units, gather, build)\n- [ ] Unit selection and orders\n- [ ] One resource + one building\n- [ ] Skirmish vs basic AI\n\n**Stack:** TBD\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ The template doesn't speed up a second RTS.\n\n## Sources\n- daily 2026-12-15 (RTS game based on favourites)\n- clockwork_rts.md\n- perpetual_energy_rts.md\n- mutation_rts.md\n- survival_rts_game.md\n- …"
+    "body": "## Pitch\nRTS built from your favourites. Probably several games; first job is a reusable RTS template, like Dynasty Engine is for grand strategy.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Not planned | multi-week | solo / 2 | Empire Earth, C&C, Age of Empires, Earth 2150, Anno |\n\n## Call\n- Set to Not planned (21 Dec 2026).\n- Feeds from Clockwork RTS, Clockwork War (dieselpunk RTS with a supply-line strategic layer), King's Doctrine, Perpetual Energy RTS, Mutation RTS, Citadels and Heroes, Age of Antiquity, Rimhold Agetorio.\n\n## MVP\n- [ ] Pick the template scope (units, gather, build)\n- [ ] Unit selection and orders\n- [ ] One resource + one building\n- [ ] Skirmish vs basic AI\n\n**Stack:** TBD\n\n## Feature issues\n_none yet_\n\n## Kill if\n_(proposed)_ The template doesn't speed up a second RTS.\n\n## Sources\n- daily 2026-12-15 (RTS game based on favourites)\n- clockwork_rts.md\n- …"
    },
    "issues": [],
    "status": "Not planned",
