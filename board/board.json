@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:01:42.799Z",
- "total": 534,
+ "updated": "2026-12-21T22:02:27.116Z",
+ "total": 537,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -2911,6 +2911,29 @@
    "itch": false
   },
   {
+   "name": "Chonkybird",
+   "repo": "dandoesgamedev.github.io",
+   "home": "hub",
+   "epic": null,
+   "issues": [
+    {
+     "n": 296,
+     "title": "Chonkybird: convert to DDGD.io (web export)",
+     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/296",
+     "status": "Planned",
+     "epic": false,
+     "updated": "2026-12-21T22:01:54Z",
+     "repo": "dandoesgamedev.github.io",
+     "labels": [
+      "addition"
+     ],
+     "body": "## Goal\nPlayable in the browser on the DDGD.io template, link only.\n\n**Repo:** https://github.com/DanDoesGamedev/24hr20_chonkybird\n\n## Difficulty: Easy\n\n| Check | Finding |\n|---|---|\n| Engine | Godot 3 |\n| Code | ~400 lines GDScript |\n| Controls | One button (mouse click), so tap should work |\n| Screen | 640x360 landscape |\n| Assets | Small (repo ~7 MB) |\n\n## First\n- [ ] Make the repo public (owner, in repo Settings)\n\n## Do\n- [ ] Open in Godot 3.6, fix any load errors\n- [ ] Add an HTML5 export preset (threads off, so GitHub Pages works as is)\n- [ ] Commit the web export and have Pages deploy it (simplest; no Godot in CI)\n- [ ] Add DDGD.io files: `ddgd.json` (`\"status\": \"hidden\"`, `\"version\": \"0.1\"`), `deploy.yml`, Quit button, version badge\n- [ ] Check tap works on a phone\n- [ ] Keep audio credit (`prototype/audio/accreditation.txt`)\n\n## Done when\n- [ ] Plays at …"
+    }
+   ],
+   "status": "Planned",
+   "itch": false
+  },
+  {
    "name": "Chymist",
    "repo": "dandoesgamedev.github.io",
    "home": "hub",
@@ -4631,10 +4654,10 @@
      "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/174",
      "status": "Meta",
      "epic": false,
-     "updated": "2026-12-21T21:47:35Z",
+     "updated": "2026-12-21T22:01:52Z",
      "repo": "dandoesgamedev.github.io",
      "labels": [],
-     "body": "Kept so they are not lost. Reopen one as an epic when it gets a twist or a smaller scope.\n\n| Idea | Why parked |\n|---|---|\n| Carnivale Six / Masque and Dagger | Strongest 2026 concept, wrong size for Pages (squad stealth, hand-authored maps). Keep for a real project. |\n| Slashing Upwards / Megamount | Each weapon is its own physics project. Repo DanDoesGamedev/Upwards- exists; revisit after Spidooder. |\n| Nidhogg variation | Title only; feel is the whole game. Draft Chess covers 2p. |\n| Sawmill Simulator | Joke with a loop and no win condition. |\n| Viewport | Two lines, no loop yet. Worth a spec, not a build. |\n| Survivor-likes (Lizards vs Wizard, Vector Survival...) | Crowded genre; Vector Survival is the most original if ever. |\n| Hide and Seek | 3D Prop Hunt; a top-down vision-cone version loses the parkour. |\n| Dueling Magicians | Not your idea; gesture tracking. |\n\n## Added 21 Dec …"
+     "body": "Kept so they are not lost. Reopen one as an epic when it gets a twist or a smaller scope.\n\n| Idea | Why parked | Source |\n|---|---|---|\n| Carnivale Six / Masque and Dagger | Strongest 2026 concept, wrong size for Pages (squad stealth, hand-authored maps). Keep for a real project. | [Carnivale Six](https://github.com/newwby/brain/blob/main/PROJECTS/gamedev/_agentic_dev_analysis/web_games/carnivale_six_masque_and_dagger.md) · [Masque and Dagger](https://github.com/newwby/brain/blob/main/PROJECTS/gamedev/_agentic_dev_analysis/web_games/carnivale_six_masque_and_dagger.md) |\n| Slashing Upwards / Megamount | Each weapon is its own physics project. Repo DanDoesGamedev/Upwards- exists; revisit after Spidooder. | [Slashing Upwards](https://github.com/newwby/brain/blob/main/PROJECTS/gamedev/slashing_upwards.md) · [repo](https://github.com/DanDoesGamedev/Upwards-) |\n| Nidhogg variation | Title …"
     }
    ],
    "status": "Meta",
@@ -6862,6 +6885,29 @@
    "itch": false
   },
   {
+   "name": "Pizzaman Escapes the Milkshire",
+   "repo": "dandoesgamedev.github.io",
+   "home": "hub",
+   "epic": null,
+   "issues": [
+    {
+     "n": 298,
+     "title": "Pizzaman Escapes the Milkshire: convert to DDGD.io (web export)",
+     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/298",
+     "status": "Planned",
+     "epic": false,
+     "updated": "2026-12-21T22:01:55Z",
+     "repo": "dandoesgamedev.github.io",
+     "labels": [
+      "addition"
+     ],
+     "body": "## Goal\nPlayable in the browser on the DDGD.io template, link only.\n\n**Repo:** https://github.com/DanDoesGamedev/godot_pizzaman_escapes_the_milkshire\n\n## Difficulty: Moderate to hard\n\n| Check | Finding |\n|---|---|\n| Engine | Godot 3 |\n| Source branch | `1.5-beta` (not the default `master`) |\n| Code | ~6,200 lines GDScript, 56 scenes |\n| Controls | Keyboard only; no touch |\n| Weight | Imported assets ~130 MB, so expect a long first load |\n| Licences | Third-party art includes Craftpix and GameArt2D packs, plus zips of packs |\n\n## First\n- [ ] Decide where the source lives. Those licences generally allow art inside a built game but not sharing the files themselves. Option: keep this repo private, publish only the web export from a new public repo\n\n## Do\n- [ ] Open in Godot 3.6, fix any load errors\n- [ ] Add an HTML5 export preset (threads off, so GitHub Pages works as is)\n- [ ] Commit the …"
+    }
+   ],
+   "status": "Planned",
+   "itch": false
+  },
+  {
    "name": "Puppy Time Police",
    "repo": "dandoesgamedev.github.io",
    "home": "hub",
@@ -8078,7 +8124,21 @@
     ],
     "body": "## Pitch\n48-hour game jam entry (2021). Kept on the board for reference, **not** in the carousel.\n\n| Status | Size | Players | Based on |\n|---|---|---|---|\n| Not planned (shipped jam game) | Jam | ? | Original |\n\n## Play\n- Link: _TBC (not on the dandoesathing itch.io profile)_\n\n## Call\nJam game only. Board entry with a link; no carousel card.\n\n## Repos\n- DanDoesGamedev/48hr21_chonkyvswonky\n\n## Sources\n- GitHub repo above\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
    },
-   "issues": [],
+   "issues": [
+    {
+     "n": 297,
+     "title": "Wonky vs Chonky: convert to DDGD.io (web export)",
+     "url": "https://github.com/DanDoesGamedev/dandoesgamedev.github.io/issues/297",
+     "status": "Planned",
+     "epic": false,
+     "updated": "2026-12-21T22:01:55Z",
+     "repo": "dandoesgamedev.github.io",
+     "labels": [
+      "addition"
+     ],
+     "body": "## Goal\nPlayable in the browser on the DDGD.io template, link only.\n\n**Repo:** https://github.com/DanDoesGamedev/48hr21_chonkyvswonky\n\n## Difficulty: Moderate\n\n| Check | Finding |\n|---|---|\n| Engine | Godot 3 |\n| Code | ~670 lines GDScript |\n| Controls | **Two players on one keyboard** |\n| Screen | 1920x1080 |\n| Assets | Small (~3 MB) |\n\nEpic: #252\n\n## First\n- [ ] Make the repo public (owner, in repo Settings)\n- [ ] Decide mobile: desktop only (easy) or two-player touch controls (the hard part)\n\n## Do\n- [ ] Open in Godot 3.6, fix any load errors\n- [ ] Add an HTML5 export preset (threads off, so GitHub Pages works as is)\n- [ ] Commit the web export and have Pages deploy it (simplest; no Godot in CI)\n- [ ] Add DDGD.io files: `ddgd.json` (`\"status\": \"hidden\"`, `\"version\": \"0.1\"`), `deploy.yml`, Quit button, version badge\n- [ ] Scale the canvas to fit the window\n- [ ] Show the key bindings …"
+    }
+   ],
    "status": "Not planned",
    "itch": false
   },
