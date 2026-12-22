@@ -104,7 +104,7 @@ def capture(browser, repo, m, url):
     cfg = m["shots"]
     page = browser.new_page(viewport=VIEW)
     page.goto(url, wait_until="networkidle")
-    page.add_style_tag(content="#ddgd-version{display:none!important}")  # keep the version badge out of carousel art
+    page.add_style_tag(content="#ddgd-version,#ddgd-menu-btn{display:none!important}")  # keep the version badge out of carousel art
     page.wait_for_timeout(800)
     run_steps(page, cfg.get("steps"))
     base, n = slug(m["title"]), int(cfg.get("count", 3))
