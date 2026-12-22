@@ -53,6 +53,10 @@ Three small icons under the focused card: **Mobile**, **Playable in browser**, *
 
 `ddgd-version.js` draws tiny `Title v1.0` text bottom-right on every game page, from the game's own `ddgd.json` `version`. Games load it with `<script src="/ddgd-version.js" defer></script>` (in the DDGD.io template). Capture-shots hides it so it never lands in carousel art. Options for games: DDGD.io README, "Version badge".
 
+## Pause menu (standard for web games)
+
+`ddgd-menu.js`: games load `<script src="/ddgd-menu.js"></script>` and call `DDGDMenu.setup({ playing })`. ☰ (or Esc) during play opens Resume / Settings / Return to title / Quit game, and freezes the frame loop and audio. Title screens carry `<a class="ddgd-quit" href="/">Quit game</a>`. Options are listed at the top of the file.
+
 ## Carousel and screenshots
 
 - **Carousel:** games with `"status": "live"` (plus `games.static.json`). `wip` games appear in the scrolling **In development** strip at the foot of the page; `hidden` games appear nowhere.

@@ -7,3 +7,4 @@
 - **Gameplay screenshots:** `capture-shots.yml` uses each live game's `ddgd.json` `shots` block. If a live game has no gameplay frames, fix its `shots` block in the game repo (format: DDGD.io README).
 - **Test every visual change on mobile as well as desktop** before pushing: a phone viewport (390×844, touch) and a desktop one (1440×900). Check the page doesn't scroll sideways (`document.documentElement.scrollWidth` equals the viewport width), the carousel and board render at full size, and nothing overlaps. Respect `prefers-reduced-motion`.
 - Workflows that commit (sync-games, sync-board, capture-shots) can run at the same time: when they push, rebuild on the newest `main` and retry rather than rebasing generated files.
+- **Web game template:** every web game uses `/ddgd-menu.js` (this repo): ☰ during play opens Resume / Settings / Return to title / Quit game; the title screen carries its own Quit game link; nothing else floats over gameplay.
