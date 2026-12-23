@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T15:03:48.267Z",
- "total": 408,
+ "updated": "2026-12-23T20:41:50.452Z",
+ "total": 414,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -1681,12 +1681,12 @@
     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/1",
     "status": null,
     "epic": true,
-    "updated": "2026-12-23T01:15:24Z",
+    "updated": "2026-12-23T19:24:10Z",
     "repo": "cairnhex.io",
     "labels": [
      "Epic"
     ],
-    "body": "> **Pitch:** shift a hex dungeon around your hero, bump enemies, chain tile combos, loot Diablo-style gear, die, keep one item in a shared stash, and go deeper. A successor in spirit to Relics of the Fallen, meeting Halls of Torment's stash meta.\n\n| Status | Size | Players | Stack |\n|---|---|---|---|\n| Active | multi-month | solo | Godot 4.6 · **GDScript** (no Mono) · Web export (Compatibility, single-threaded) · **web only, mobile portrait first** |\n\n**Design:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md) · **Visual reference:** [`.dev/reference/`](https://github.com/DanDoesGamedev/cairnhex.io/tree/main/.dev/reference)\n**Supersedes:** DanDoesGamedev/Cairnhex-original#10 (Mono can't export to WebAssembly → GDScript)\n\n## How …"
+    "body": "> **Pitch:** shift a hex dungeon around your hero, bump enemies, chain tile combos, loot Diablo-style gear, die, let the reaper leave you one heirloom, and send your descendant deeper. A successor in spirit to Relics of the Fallen, meeting Halls of Torment's stash meta.\n\n| Status | Size | Players | Stack |\n|---|---|---|---|\n| Active | multi-month | solo | Godot 4.6 · **GDScript** (no Mono) · Web export (Compatibility, single-threaded) · **web only, mobile portrait first** |\n\n**Design:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md) · **Visual reference:** [`.dev/reference/`](https://github.com/DanDoesGamedev/cairnhex.io/tree/main/.dev/reference)\n**Supersedes:** DanDoesGamedev/Cairnhex-original#10 (Mono can't export to …"
    },
    "issues": [
     {
@@ -1724,13 +1724,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/8",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:43:11Z",
+     "updated": "2026-12-23T19:23:20Z",
      "repo": "cairnhex.io",
      "labels": [
       "decision",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 (answer before the stage named on each row) · **Size:** S (Dan's time: about 30 min) · **Depends on:** none\n\n## Goal\nDan picks an answer per row. Claude logs each one in `specs/decisions.md` and closes this issue.\n\n## Why\nThe sources in `Cairnhex-original` disagree. Building on the wrong one wastes a stage. Sources: `.github/agent/gdd/*.md` (original GDD), `.dev/rotf-llm-prototype-files-1.zip` (devprompts and devquestions), and the stage mockups.\n\n| # | Question | Original GDD says | Newer notes / mockups say | Needed by | Suggested default |\n|---|---|---|---|---|---|\n| 1 | Movement model | hero moves, line shifts | board slides, hero …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 (answer before the stage named on each row) · **Size:** S (Dan's time: about 30 min) · **Depends on:** none\n\n## Goal\nDan picks an answer per row. Claude logs each one in `specs/decisions.md` and closes this issue.\n\n## Why\nThe sources in `Cairnhex-original` disagree. Building on the wrong one wastes a stage. Sources: `.github/agent/gdd/*.md` (original GDD), `.dev/rotf-llm-prototype-files-1.zip` (devprompts and devquestions), and the stage mockups.\n\n### Still needs Dan\n\n| # | Question | Needed by | Suggested default |\n|---|---|---|---|\n| 5 | Chest \"gamba\": reroll a chest's loot, with 3 → 2 → 1 choices? | S4 (#44) | Yes, as a P2 drop …"
     },
     {
      "n": 14,
@@ -1804,137 +1804,6 @@
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #5, #6\n\n## Goal\nA dark dungeon-stone backdrop with a vignette, and a Godot `Theme` built at boot from `art/art.json`, so every panel and button has the mockups' dark panel + thin gold border + small-caps serif look.\n\n## Why\nEvery HUD issue in every stage uses the theme, so build it once. Building it from data means a palette tweak never touches scenes.\n\n## Do\n- Backdrop: a full-screen `ColorRect` with a `canvas_item` shader: two-octave value noise for stone texture + a radial vignette. Colours are shader uniforms filled from the palette. Keep it cheap (no loops > 4) for phones.\n- `src/art/theme_builder.gd` …"
     },
     {
-     "n": 20,
-     "title": "PLAYTEST + DECISION: movement model, directions, input sense, board size",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/20",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-23T02:48:21Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "decision",
-      "playtest",
-      "P0",
-      "approved"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 (**gate**: Stage 1 doesn't start until this closes) · **Size:** S dev / about 1 h of Dan's time · **Depends on:** #12, #13, #14, #15, #16\n\n## Goal\nPick, by playing, the movement rules everything else builds on, and log them in `specs/decisions.md`.\n\n## Why\nThis is the **kill-if** test for the whole game: *\"If neither model is fun to shift around for 5 minutes with no enemies or loot, stop or rethink.\"*\n\n## Do\nPlay the deployed build on a phone (and briefly on desktop) using the dev panel toggles. Spend about 5 minutes on each cell of the matrix that matters:\n\n| Variable | Options | Watch for |\n|---|---|---|\n| `movement_model` | …"
-    },
-    {
-     "n": 21,
-     "title": "S1 Collision: hero + enemy data rows and occupants on hexes",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/21",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:38Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "content",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #20\n\n## Goal\nEnemies exist as occupants on hexes, spawned by edge generation from `data/enemies.json`; the hero's stats come from `data/heroes.json`.\n\n## Why\nCombat comes from board logic, so enemies must be *board pieces* (occupants that slide with their hex), not free agents.\n\n## Do\n- `data/heroes.json`: `bladebound` → `hp 20, atk 4, armor 0, energy 3` (Stage 0 mockup numbers).\n- `data/enemies.json`, three starter rows from devprompt 2:\n  - `walker` (skeleton): hp 10, atk 2. Plain contact enemy.\n  - `brute`: hp 18, atk 4, armor 1. High HP and bump damage.\n  - `crawler`: hp 6, atk 1, `traits: …"
-    },
-    {
-     "n": 22,
-     "title": "S1 Collision: blocked move becomes a bump attack (both sides take damage)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/22",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:40Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #21, #25\n\n## Goal\nWhen a shift is blocked by an enemy, the board doesn't change; hero and enemy exchange damage instead (\"Blocked move → bump attack\").\n\n## Why\nThis is the core combat rule from every source: *\"If something can't move in, it bumps you or an enemy. That's an attack.\"*\n\n## Do\n- In both movement models, replace `blocked` with `bump` when the blocker is an enemy occupant:\n  `{type:\"bump\", attacker:\"hero\", target_uid, at, dmg_dealt, dmg_taken}`.\n- Order (tunable `bump_order`): `hero_first` (default): hero hits; if the enemy survives, it hits back. Alternative `simultaneous`.\n- Damage goes …"
-    },
-    {
-     "n": 23,
-     "title": "S1 Collision: Hold / Attack action (stand still and strike)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/23",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:42Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "ui",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #22\n\n## Goal\nThe player can **Hold**: skip shifting, attack one adjacent enemy (or none), and pass the turn, so they're never forced to shift into danger.\n\n## Why\nThe devprompt's \"Attack / Stand Still\" secondary action. It's also the escape valve that stops \"every move is bad\" deaths.\n\n## Do\n- Action `{type:\"hold\", target_dir: int or -1}`.\n  - Portrait: tap the big Hold button = hold with **auto-target** (the lowest-HP adjacent enemy; ties go clockwise from E). Long-press Hold → tap an adjacent enemy to choose.\n  - Desktop: Space = auto; Shift + direction = targeted.\n- No board shift and **no threat gain** …"
-    },
-    {
-     "n": 24,
-     "title": "S1 Collision: enemy turn + intent indicators",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/24",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:44Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "ui",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #22, #23\n\n## Goal\nAfter the player's action, every enemy adjacent to the hero attacks; enemies that *will* attack next turn show a red \"!\" intent.\n\n## Why\nWithout an enemy phase, standing next to enemies is free. Intents keep deaths readable (\"I knew that was coming\").\n\n## Do\n- Turn phases (`src/sim/turn.gd`): player action → resolve → **enemy phase** → end-of-turn ticks.\n- Enemy phase: for each enemy at distance 1 that didn't just take a bump this turn (tunable `bumped_enemies_skip`) → `{type:\"enemy_attack\", uid, dmg}`.\n- Intent: after the phase, mark enemies adjacent to the hero → `{type:\"intent\", uid, …"
-    },
-    {
-     "n": 25,
-     "title": "S1 Collision: HP, damage calculation and death state",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/25",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:46Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #21\n\n## Goal\nOne damage function and one death check that every source uses (bump, hold, enemy, modifiers, gear later).\n\n## Why\nOne place to read \"why did I take 7?\" Gear (Stage 4) and modifiers (Stage 2) hook into this function, not into its callers.\n\n## Do\n- `src/sim/combat.gd`: `damage(src: Dictionary, dst: Dictionary, base: int, tags: Array, ctx) -> Dictionary` returns `{amount, blocked, killed}`.\n  - Formula (from the original GDD, simplified): `max(1, round(base × mult) - armor)`; `mult` starts at 1.0. Gear and status hooks adjust it in later stages through a small `modifiers` list on the context, …"
-    },
-    {
-     "n": 26,
-     "title": "S1 UI: preview a move before committing (press-and-hold, hover)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/26",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:48Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "ui",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #24, #15\n\n## Goal\nBefore committing, the player can see what a direction will do: the ghost slide, the bump damage either way, and which enemies will attack after.\n\n## Why\ndevquestions: *\"Does the player see all consequences before committing to a slide?\"* On a phone a mis-swipe that kills you feels unfair. A preview turns death into the player's own mistake, which is the feeling the game is after.\n\n## Do\n- The sim runs on a **copy**: `Board.from_snapshot(board.snapshot())` with an RNG copy, so a preview never changes state. Show only deterministic parts; new edge hexes appear as \"?\" (until #32 adds the …"
-    },
-    {
-     "n": 27,
-     "title": "S1 Art: code-art enemy tokens, HP bars and hit feedback",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/27",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:50Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "art",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** L · **Depends on:** #17, #22\n\n## Goal\nEnemies drawn in code in the mockup style (dark silhouette on a red ring with a small HP bar), plus hit feedback: lunge, flash, floating damage number, small screen shake.\n\n## Why\nCombat readability: you must tell enemy from hero, and feel the hit, in a 48 px hex.\n\n## Do\n- `token_painter.gd` gains `draw_enemy(ci, size, row)`. A silhouette is chosen by `row.params.shape`:\n  - `skeleton`: a skull circle + 2 eye holes + rib lines + a bow/blade line.\n  - `brute`: a wide shoulders polygon + horns.\n  - `crawler`: a low oval body + 6 leg lines.\n  - Ring: `enemy_ring` red, the same fake glow as …"
-    },
-    {
-     "n": 28,
-     "title": "S1 UI: combat log + turn/threat counter",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/28",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:52Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "ui",
-      "P2"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** S · **Depends on:** #22, #11\n\n## Goal\nA short, readable log of what just happened (\"Skeleton bumps into you! You deal 4 damage. It deals 2.\") and a visible turn + threat counter.\n\n## Why\nIt explains outcomes without the player having to watch every animation. The tutorial (#59) reuses its strings.\n\n## Do\n- `src/ui/log_formatter.gd`: event → string, using templates in `data/strings.json`. This is the single place for player-facing text, which keeps localisation possible later.\n- Portrait: the event strip shows the **last line**; tap → bottom sheet with the last 30 lines.\n- Landscape: a panel with the last 5 lines.\n- Counter: …"
-    },
-    {
      "n": 29,
      "title": "S2 Modifiers: modifier data schema + the first 5 modifiers",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/29",
@@ -1969,13 +1838,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/31",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:43:58Z",
+     "updated": "2026-12-23T19:23:18Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #30\n\n## Goal\nHero and enemies can carry stacked statuses that tick at end of turn and show as small badges.\n\n## Do\n- `data/statuses.json`: `poison` (1 damage per stack per turn, -1 stack per turn, max 10), `burn` (2 damage, lasts 2 turns, doesn't stack).\n- Status ticks run in `on_turn_end` → a `{type:\"status_tick\", uid, status, dmg, stacks_left}` event.\n- View: a badge on the token (icon + stack count), max 2 badges visible, then \"+N\".\n\n## Done when\n- [ ] Tests: poison 3 → deals 3+2+1 over three turns; the cap holds at 10.\n- [ ] Badges readable at 390×844.\n\n## Data or code?\n- [x] Needs code once; statuses …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #30\n\n## Goal\nHero and enemies can carry stacked statuses that tick at end of turn and show as small badges.\n\n## Do\n- Extend the `data/conditions.json` rows that ship already (Webbed, Mending; they last a number of turns and change stats) with stacks and damage: `poison` (1 damage per stack per turn, -1 stack per turn, max 10), `burn` (2 damage, lasts 2 turns, doesn't stack).\n- Status ticks run in `on_turn_end` → a `{type:\"status_tick\", uid, status, dmg, stacks_left}` event.\n- View: a badge on the token (icon + stack count), max 2 badges visible, then \"+N\".\n\n## Done when\n- [ ] Tests: poison 3 → deals 3+2+1 …"
     },
     {
      "n": 32,
@@ -1991,20 +1860,6 @@
       "P1"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #30, #26\n\n## Goal\nThe player sees the hexes that will enter on each side **before** shifting: a ghosted row just outside the rim.\n\n## Why\nThe source notes list \"incoming hexes preview\" as a core UI need, and it turns random spawns into plannable information. That's the difference between a puzzle and a slot machine.\n\n## Do\n- Pre-roll the next edge row per direction: `Board.incoming[dir] = Array[Cell]`, generated from the `spawn` stream when the previous turn resolves. Shifting in `dir` consumes `incoming[dir]`, and new incoming rows are rolled for the next turn.\n- **Determinism:** pre-rolling keeps seeds …"
-    },
-    {
-     "n": 33,
-     "title": "S2 UI: inspect a tile (long-press bottom sheet, desktop hover)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/33",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:44:03Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "ui",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #29, #18\n\n## Goal\nLong-press any hex (or occupant) to see what it is and what it does; hover does the same on desktop.\n\n## Why\n\"The UI must explain every effect.\" On a phone there's no hover, so long-press must be reliable and must not trigger a swipe.\n\n## Do\n- Touch: hold ≥ 350 ms without moving past `swipe_min_px` → a bottom sheet (about 35% of the screen height) with the icon, name, desc (from data), stacks, and the occupant's HP/ATK/intent. Tap outside or swipe the sheet down to close.\n- Desktop: a hover tooltip panel next to the hex, styled like the mockups' \"POISON TILE\" box.\n- Content comes entirely …"
     },
     {
      "n": 34,
@@ -2111,13 +1966,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/41",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:19Z",
+     "updated": "2026-12-23T19:23:03Z",
      "repo": "cairnhex.io",
      "labels": [
       "content",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #8 (row 2: rarity)\n\n## Goal\nItems and affixes are data rows: 5 slots, 5 rarity tiers, prefix/suffix affixes, and **rule-changing hooks** as well as stat bonuses.\n\n## Why\ndevprompt 2: *\"Gear should alter systems, not just numbers.\"* The schema must allow `poison matches heal you` on day one, or gear will be dull +stat sticks.\n\n## Do\n- `data/items.json` (bases): `id, name, slot (weapon|helm|boots|ring|amulet), base{atk|armor|hp}, ilvl_min, art`. Start with 2 bases per slot (10).\n- `data/affixes.json`: `id, kind (prefix|suffix), slots[], tier, weight, roll{min,max}`, and **either** `stat` **or** `hook`:\n  - …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** none (rarity settled in #8 row 2)\n\n## Goal\nItems and affixes are data rows: 5 slots, plain / magic / rare, prefix/suffix affixes, and **rule-changing hooks** as well as stat bonuses.\n\n## Why\ndevprompt 2: *\"Gear should alter systems, not just numbers.\"* The schema must allow `poison matches heal you` on day one, or gear will be dull +stat sticks.\n\n## Do\n- `data/items.json` (bases): `id, name, slot (weapon|helm|boots|ring|amulet), base{any stat in data/stats.json, or a weapon id}, ilvl_min, art`. Start with 2 bases per slot (10).\n- `data/affixes.json`: `id, kind (prefix|suffix), slots[], tier, weight, …"
     },
     {
      "n": 42,
@@ -2125,13 +1980,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/42",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:21Z",
+     "updated": "2026-12-23T19:23:04Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #41\n\n## Goal\n`ItemGen.roll(source, threat, ctx) -> Dictionary` makes a random item: base → rarity → affixes (no duplicate affix, prefix/suffix limits) → rolled values, all from the `loot` RNG stream.\n\n## Do\n- Item level = `threat / 10` (tunable); bases and affixes filter by `ilvl_min`.\n- Rarity weights shift with threat (`rarity.json` → `weight_per_threat`).\n- Max 2 prefixes + 2 suffixes (as in Diablo 2); `affix_count` from rarity.\n- A name from parts: `[prefix name] Base [suffix name]`; legendaries can have fixed names later.\n- Tests: 10k rolls give a rarity distribution within ±2% of the weights; never a …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #41\n\n## Goal\n`ItemGen.roll(source, threat, ctx) -> Dictionary` makes a random item: base → rarity → affixes (no duplicate affix, prefix/suffix limits) → rolled values, all from the `loot` RNG stream.\n\n## Do\n- Item level = threat (about 1 to 20; tunable); bases and affixes filter by `ilvl_min`.\n- Found items are always magic or rare; the chance of more affixes rises with threat. Max 2 prefixes + 2 suffixes.\n- A name from parts: `[prefix name] Base [suffix name]`.\n- Record each affix met for the library.\n- Tests: 10k rolls give magic and rare within ±2% of the weights; never a duplicate affix; same seed → …"
     },
     {
      "n": 43,
@@ -2168,13 +2023,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/45",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:27Z",
+     "updated": "2026-12-23T19:23:05Z",
      "repo": "cairnhex.io",
      "labels": [
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #43, #18\n\n## Goal\nThe player can see equipped gear (5 slots), carry up to 8 items, and equip, swap or discard them, with one thumb on a phone.\n\n## Do\n- Model: `run.equipped: Dictionary[slot -> item]`, `run.bag: Array` (cap `bag_size = 8`).\n- Portrait: a \"bag\" button in the action bar → a bottom sheet (70% of the height): 5 equipment slots on top, an 8-cell grid below; tap an item → a detail card (affix list, hook text highlighted gold) + `Equip` / `Discard`.\n- Landscape: the right panel = an always-visible stacked item cards list, as in the mockups.\n- Equipping is free (no turn cost) but **not allowed …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #43, #18\n\n## Goal\nThe player can see equipped gear (5 slots), carry a few items in a **very small Diablo 2-style grid**, and equip, swap or discard them, with one thumb on a phone.\n\n## Do\n- Model: `run.equipped: Dictionary[slot -> item]`, `run.bag`: a small grid (tunable size); items take up cells by shape.\n- Portrait: a \"bag\" button in the action bar → a bottom sheet (70% of the height): 5 equipment slots on top, the grid below; tap an item → a detail card (affix list, hook text highlighted gold) + `Equip` / `Discard`.\n- Landscape: the right panel = an always-visible stacked item cards list, as in the …"
     },
     {
      "n": 46,
@@ -2196,28 +2051,28 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/47",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:31Z",
+     "updated": "2026-12-23T19:23:06Z",
      "repo": "cairnhex.io",
      "labels": [
       "art",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #34\n\n## Goal\nEach item slot has a code-drawn icon (sword, helm, boots, ring, amulet) and each rarity a frame colour and glow, matching the mockups' item tiles.\n\n## Do\n- `icon_painter.gd` gains: **sword** (blade polygon + crossguard + grip), **helm** (dome arc + face slit + cheek guards), **boots** (L-shape polygon + sole line), **ring** (thick circle outline + gem polygon), **amulet** (chain arc + pendant teardrop + gem).\n- Variant tint per base from data, so 2 swords don't look identical (blade colour, gem colour).\n- Rarity frame: a rounded square, 2 px border in the rarity colour (common #9aa0a8, …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #34\n\n## Goal\nEach item slot has a code-drawn icon (sword, helm, boots, ring, amulet) and plain, magic and rare a frame colour and glow, matching the mockups' item tiles.\n\n## Do\n- `icon_painter.gd` gains: **sword** (blade polygon + crossguard + grip), **helm** (dome arc + face slit + cheek guards), **boots** (L-shape polygon + sole line), **ring** (thick circle outline + gem polygon), **amulet** (chain arc + pendant teardrop + gem).\n- Variant tint per base from data, so 2 swords don't look identical (blade colour, gem colour).\n- Rarity frame: a rounded square, 2 px border (plain #9aa0a8, magic blue #4a8cff, …"
     },
     {
      "n": 48,
-     "title": "S5 Threat: breakpoints every 50 threat (data-driven)",
+     "title": "S5 Threat: breakpoints every 5 rounds (data-driven)",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/48",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:33Z",
+     "updated": "2026-12-23T19:23:07Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "content",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #11, #21\n\n## Goal\nThreat (+1 per new hex) crosses breakpoints every `threat_step` (50), and each breakpoint applies rows from `data/threat.json`.\n\n## Why\ndevprompt 2: *\"Difficulty only changes at breakpoints… readable and controllable.\"* The player sees it coming on the threat bar.\n\n## Do\n- `data/threat.json`:\n  - 50: enemies +20% HP and ATK\n  - 100: elites appear (an `elite` flag on spawn: +50% stats, a gold ring, better drops)\n  - 150: more hazards (modifier weight +30%, enemy weight +20%)\n  - 200: boss/event hexes (the boss row arrives in #57)\n- Each row: `at, label, effects[{op: …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #11, #21\n\n## Goal\nThreat (+1 per round, a round is 10 turns) crosses breakpoints every 5, and each breakpoint applies rows from `data/threat.json`.\n\n## Why\ndevprompt 2: *\"Difficulty only changes at breakpoints… readable and controllable.\"* The player sees it coming on the threat bar.\n\n## Do\n- `data/threat.json`:\n  - 5: a new enemy joins (today: levels +1 every 4 threat through `enemy_level_every`; move that into these rows)\n  - 10: elites appear (an `elite` flag on spawn: +50% stats, a gold ring, better drops)\n  - 15: more hazards (modifier weight +30%, enemy weight +20%)\n  - 20: boss/event hexes (the boss …"
     },
     {
      "n": 49,
@@ -2225,29 +2080,29 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/49",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:35Z",
+     "updated": "2026-12-23T19:23:08Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #25, #48\n\n## Goal\nOn death the board fades, \"Run finished, defeated at Threat N\" appears, then a run summary with the headline numbers and stats.\n\n## Do\n- `run_stats` collected from events (no extra tracking code): threat reached, turns, time, enemies defeated, damage dealt and taken, hexes matched, best combo, items found.\n- Screen: headline (threat · time · turns) + a stats list + \"Items found this run\" row → continues to Keep One (#50).\n- Portrait: one scroll column; landscape: as in the mockup.\n\n## Done when\n- [ ] All stats are correct against a scripted run (test on `run_stats` only).\n- [ ] Checked at …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #25, #48\n\n## Goal\nOn death the board fades, \"Run finished, defeated at Threat N\" appears, then a run summary with the headline numbers and stats.\n\n## Do\n- `run_stats` collected from events (no extra tracking code): threat reached, turns, time, enemies defeated, damage dealt and taken, hexes matched, best combo, items found.\n- Screen: headline (threat · time · turns) + a stats list + \"Items found this run\" row → continues to the reaper (#50).\n- Portrait: one scroll column; landscape: as in the mockup.\n\n## Done when\n- [ ] All stats are correct against a scripted run (test on `run_stats` only).\n- [ ] Checked …"
     },
     {
      "n": 50,
-     "title": "S5 Death: keep one item",
+     "title": "S5 Death: the reaper's blanket (keep one item, some gold, or nothing)",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/50",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:37Z",
+     "updated": "2026-12-23T19:23:08Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #49\n\n## Goal\nAfter the summary, choose **exactly one** item from everything you had (equipped + bag) to send to the shared stash. Everything else is lost.\n\n## Why\nThe Halls of Torment hook: the end-of-run choice gives loot weight beyond the current run.\n\n## Do\n- A grid of candidate items (equipped first); tap → select (gold frame) → `Confirm`.\n- If the stash is full: pick an item from the stash to replace, or skip.\n- Zero items found → skip straight to the loadout.\n- Writes to the save through #51.\n\n## Done when\n- [ ] Can't continue without choosing or explicitly skipping.\n- [ ] One-thumb usable at …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #49\n\n## Goal\nOn a black screen a grim reaper stands over your body and unfurls a purple blanket. Take **one item**, or **some gold**, or **nothing**. Everything else is lost.\n\n## Why\nThe Halls of Torment hook: the end-of-run choice gives loot weight beyond the current run.\n\n## Do\n- **Blanket:** a purple rug with eyes that open and shut and smouldering edges, all code-drawn.\n- **Items:** 3 random *worn* items, never ones already ancestral. Tip on hover or tap, details on double-click or long press. The one you take becomes **ancestral** and goes to the stash.\n- **Gold instead:** a random 25 to 50% of the …"
     },
     {
      "n": 51,
@@ -2255,14 +2110,14 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/51",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:39Z",
+     "updated": "2026-12-23T19:23:09Z",
      "repo": "cairnhex.io",
      "labels": [
       "infra",
       "sim",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #42\n\n## Goal\nThe stash, settings and meta stats survive reloads on web and desktop, with a versioned schema so updates never wipe saves.\n\n## Do\n- `src/core/save.gd` (autoload `Save`): `user://save.json` = `{version, stash:[...], settings:{...}, meta:{best_threat, runs, ...}}`.\n- Godot web maps `user://` to IndexedDB automatically (no `JavaScriptBridge` needed); write on every change. **Test on iOS Safari** (it evicts storage after 7 days without a visit; note it in `specs/decisions.md`).\n- Migration: `migrations[version] = func(d) -> d` run in order on load.\n- Items are saved as `{base, rarity, …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #42\n\n## Goal\nThe stash, settings and meta stats survive reloads on web and desktop, with a versioned schema so updates never wipe saves.\n\n## Do\n- `src/core/save.gd` (autoload `Save`): `user://save.json` = `{version, stash:[...], settings:{...}, meta:{best_threat, runs, gold, ether, ...}, library:{...}, lineage:[...]}`.\n- Godot web maps `user://` to IndexedDB automatically (no `JavaScriptBridge` needed); write on every change. **Test on iOS Safari** (it evicts storage after 7 days without a visit; note it in `specs/decisions.md`).\n- Migration: `migrations[version] = func(d) -> d` run in order on load.\n- …"
     },
     {
      "n": 52,
@@ -2270,13 +2125,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/52",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:41Z",
+     "updated": "2026-12-23T19:23:10Z",
      "repo": "cairnhex.io",
      "labels": [
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #51, #47\n\n## Goal\nA grid of stored items (capacity `stash_size`, 20 to start) with a filter by slot, sort, and an item detail card.\n\n## Do\n- Portrait: a full screen with a 5-column grid; a tap opens the detail card (reuses #45).\n- Filters: All / Weapon / Helm / Boots / Ring / Amulet (icon tabs).\n- Sort: recent / rarity / slot.\n- Capacity counter `18 / 20`; a `discard` (with confirm) to free space.\n\n## Done when\n- [ ] 40 items scroll smoothly on a phone.\n- [ ] Checked at 390×844 and on desktop.\n\n## Data or code?\n- [x] Needs code\n\n## Reference\n![shared …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #51, #47\n\n## Goal\nA grid of stored items (large but limited; bigger and with more tabs through town upgrades) with a filter by slot, sort, and an item detail card.\n\n## Do\n- Portrait: a full screen with a 5-column grid; a tap opens the detail card (reuses #45).\n- Filters: All / Weapon / Helm / Boots / Ring / Amulet (icon tabs).\n- Sort: recent / rarity / slot. Mark ancestral items.\n- Sell an item for gold (once the town exists).\n- Capacity counter `18 / 20`; a `discard` (with confirm) to free space.\n\n## Done when\n- [ ] 40 items scroll smoothly on a phone.\n- [ ] Checked at 390×844 and on desktop.\n\n## Data or …"
     },
     {
      "n": 53,
@@ -2284,14 +2139,14 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/53",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:44Z",
+     "updated": "2026-12-23T19:23:11Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #52, #48\n\n## Goal\nBefore a run, equip up to `loadout_slots` items from the stash; the run starts at a higher threat based on their power, so strong gear gets you to meaningful depth faster instead of trivialising the early game.\n\n## Why\ndevprompt: *\"Starting gear should increase initial threat… Stronger starts = deeper runs.\"* This keeps every run challenging and fixes slow restarts.\n\n## Do\n- `item_power(item)` = rarity weight + affix tiers (formula in `tunables.item_power`).\n- `start_threat = floor(sum(power) × threat_per_power)`, capped at `start_threat_max`; shown live while you equip (\"Starting threat: …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #52, #48\n\n## Goal\nBefore a run, equip up to `loadout_slots` items from the stash; the run starts at a higher threat based on their power, so strong gear gets you to meaningful depth faster instead of trivialising the early game.\n\n## Why\ndevprompt: *\"Starting gear should increase initial threat… Stronger starts = deeper runs.\"* This keeps every run challenging and fixes slow restarts.\n\n## Do\n- `item_power(item)` = rarity weight + affix tiers (formula in `tunables.item_power`; **needs #8 row 11**).\n- `start_threat = floor(sum(power) × threat_per_power)`, capped at `start_threat_max`; shown live while you …"
     },
     {
      "n": 54,
@@ -2299,13 +2154,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/54",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:46Z",
+     "updated": "2026-12-23T19:23:12Z",
      "repo": "cairnhex.io",
      "labels": [
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #50, #53\n\n## Goal\nThe full loop is playable with no reloads: Title → Loadout/Stash → Run → Summary → Keep One → Loadout…, plus a pause menu (resume, settings stub, abandon run).\n\n## Do\n- `src/ui/flow.gd` (autoload `Flow`): `goto(screen, params)`, a fade transition of 200 ms, and the **Android back button / browser back** handled (back = pause in a run, back = previous screen elsewhere).\n- Abandon run = a death with no keep (confirm dialog).\n- Title: a code-drawn \"CAIRNHEX\" wordmark (header font + gold gradient) + Play + Stash. Final title art comes at Release.\n- The Quit link (HTML, #4) stays visible on …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #50, #53\n\n## Goal\nThe full loop is playable with no reloads: Title → Loadout/Stash → Run → Summary → Reaper → Loadout… (the town replaces the loadout screen later), plus a pause menu (resume, settings stub, abandon run).\n\n## Do\n- `src/ui/flow.gd` (autoload `Flow`): `goto(screen, params)`, a fade transition of 200 ms, and the **Android back button / browser back** handled (back = pause in a run, back = previous screen elsewhere).\n- Abandon run = a death with no keep (confirm dialog).\n- Title: a code-drawn \"CAIRNHEX\" wordmark (header font + gold gradient) + Play + Stash. Final title art comes at Release.\n- …"
     },
     {
      "n": 55,
@@ -2324,11 +2179,11 @@
     },
     {
      "n": 56,
-     "title": "MVP: Bladebound hero, energy + skill bar with 4 skills",
+     "title": "MVP: class skills and energy (Bladebound first)",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/56",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:50Z",
+     "updated": "2026-12-23T19:23:13Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
@@ -2336,22 +2191,22 @@
       "content",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** L · **Depends on:** #55, #8 (rows 8–9)\n\n## Goal\nOne hero (Bladebound) with energy (3, max 6) and 4 active skills on a bottom skill bar; skills spend energy and **bend board rules** (puzzle tools, not just damage).\n\n## Why\nThe mockups show energy `3/6` + skill slots on every screen. Skills give the player an out when the board is bad, which is the source genre's answer to RNG deaths.\n\n## Do\n- `data/heroes.json` `bladebound`: `passive` (e.g. \"+1 energy when you bump\"), `skills: [...]`.\n- `data/skills.json` rows: `id, name, cost, target (none|hex|dir), effect ops`. Starter ideas (all use existing ops plus 2 new board ops):\n  - …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** L · **Depends on:** #55 (rows 8 and 9 of #8 are settled)\n\n## Goal\n**Each class starts with its own skills**, which perks change, improve or add to. **Energy pays for them, and each class earns it its own way**: when hurt, by bumping, or as turns or rounds pass. Bladebound comes first, with energy (3, max 6) and 4 active skills on a bottom skill bar; skills spend energy and **bend board rules** (puzzle tools, not just damage).\n\n## Why\nThe mockups show energy `3/6` + skill slots on every screen. Skills give the player an out when the board is bad, which is the source genre's answer to RNG deaths.\n\n## Do\n- `data/heroes.json` …"
     },
     {
      "n": 57,
-     "title": "MVP: depth goal + one boss at threat 200",
+     "title": "MVP: depth goal + one boss at threat 20",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/57",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:52Z",
+     "updated": "2026-12-23T19:23:14Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "content",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** L · **Depends on:** #48, #56\n\n## Goal\nA run has a goal: survive to threat 200, where a boss hex enters; beating it = **run won** (then optional endless). Run progress shows on the HUD.\n\n## Why\ndevquestions: *\"What is the MVP win condition?\"* A boss gives the 10-minute run a peak and an ending.\n\n## Do\n- The threat breakpoint at 200 (`data/threat.json`) has the op `spawn_boss: \"cairn_warden\"`.\n- The boss fills 1 hex (much simpler than a multi-hex boss) and uses phases instead:\n  - `data/enemies.json` row `cairn_warden`: hp 120, atk 6, `boss: true`, `phases: [{at_hp: 0.5, op: \"spawn_minions\", n: 2}, {at_hp: 0.25, op: …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** L · **Depends on:** #48, #56\n\n## Goal\nA run has a goal: survive to threat 20 (round 20), where a boss hex enters; beating it = **run won** (then optional endless). Run progress shows on the HUD.\n\n## Why\ndevquestions: *\"What is the MVP win condition?\"* A boss gives the 10-minute run a peak and an ending.\n\n## Do\n- The threat breakpoint at 20 (`data/threat.json`) has the op `spawn_boss: \"cairn_warden\"`.\n- The boss fills 1 hex (much simpler than a multi-hex boss) and uses phases instead:\n  - `data/enemies.json` row `cairn_warden`: stats as every unit, `boss: true` (health = 10 + Vitality × Level), `phases: [{at_hp: 0.5, op: …"
     },
     {
      "n": 58,
@@ -2359,13 +2214,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/58",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:54Z",
+     "updated": "2026-12-23T19:23:15Z",
      "repo": "cairnhex.io",
      "labels": [
       "content",
       "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #55, #57\n\n## Goal\nEnough content that 5 runs in a row feel different, added as **data rows only** (plus art rows).\n\n## Do\n- Enemies +3: `archer` (attacks at distance 2 in a straight line), `wolf` (rides the board +1 extra step, i.e. \"fast\"), `shaman` (each turn applies 1 poison to adjacent allies' hexes → new poison modifier). Each needs at most one trait op; if a trait needs code, split it into its own issue.\n- Modifiers +3: `ice` (frozen: an occupant skips its next attack), `void` (purple swirl: a match pulls every enemy 1 hex toward the matched group), `shrine` (enter: heal 5, then becomes floor).\n- …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #55, #57\n\n## Goal\nEnough content that 5 runs in a row feel different, added as **data rows only** (plus art rows).\n\n## Do\n- Enemies: 6 ship already (skeleton, crawler, spitter, glowgrub, bone archer, brute). Add `wolf` (rides the board +1 extra step, i.e. \"fast\"), `shaman` (each turn applies 1 poison to adjacent allies' hexes → new poison modifier). Each needs at most one trait op; if a trait needs code, split it into its own issue.\n- Modifiers +3: `ice` (frozen: an occupant skips its next attack), `void` (purple swirl: a match pulls every enemy 1 hex toward the matched group), `shrine` (enter: heal 5, …"
     },
     {
      "n": 59,
@@ -2373,13 +2228,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/59",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:56Z",
+     "updated": "2026-12-23T19:24:09Z",
      "repo": "cairnhex.io",
      "labels": [
       "ui",
       "P0"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #54, #28\n\n## Goal\nA new player understands within 30 seconds: **swipe shifts the board**, **blocked = bump attack**, **new hexes bring enemies**, **match 3 to trigger effects**.\n\n## Why\ndevquestions: *\"What should the first-time user understand within 30 seconds?\"* The tutorial mockup already names the 4 lessons.\n\n## Do\n- A fixed seed + a scripted board (`data/tutorial.json`: board layout + steps). Each step: a callout panel (mockup style), an arrow pointing to a hex or direction, and the allowed input(s); other inputs are disabled.\n- Steps: 1) swipe → board shifts; 2) swipe into a skeleton → bump; 3) note …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #54, #28\n\n## Goal\nA new player understands within 30 seconds: **swipe shifts the board**, **blocked = bump attack**, **new hexes bring enemies**, **hold or click to inspect**, **match 3 to trigger effects**.\n\n## Why\ndevquestions: *\"What should the first-time user understand within 30 seconds?\"* The tutorial mockup already names the 4 lessons.\n\n## Do\n- **The tutorial is your first two characters:** a set warrior, then a choice of two set heroes, a **ranger** or a **mage** (#68). Heirs start after that. For the MVP only the warrior is needed; the second choice arrives with #68 and #93.\n- A fixed seed + a …"
     },
     {
      "n": 60,
@@ -2487,29 +2342,29 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/67",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:45:12Z",
+     "updated": "2026-12-23T19:23:16Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "ui",
       "P2"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #66\n\n## Goal\nAn opt-in mode where each turn has a timer; when it runs out, the board auto-shifts in a forced direction (or the hero auto-holds), so the turn-based core becomes survivor-like pressure.\n\n## Why\nThe Halls of Torment half of the pitch, kept **optional** (per the planning answer), so the puzzle core stays intact.\n\n## Do\n- `tunables.timed`: `turn_seconds` (4.0), `on_timeout` (`hold` or `drift`: shift in a per-run \"drift\" direction shown as a wind arrow), `speedup_per_breakpoint` (-0.3 s).\n- A timer ring around the hero token (code art: an arc that shrinks).\n- Pauses when the app loses focus …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #66\n\n## Goal\nAn opt-in mode where each turn has a timer; when it runs out, the board auto-shifts in a forced direction, so the turn-based core becomes survivor-like pressure.\n\n## Why\nThe Halls of Torment half of the pitch, kept **optional** (per the planning answer), so the puzzle core stays intact.\n\n## Do\n- `tunables.timed`: `turn_seconds` (4.0), `on_timeout` (`drift`: shift in a per-run \"drift\" direction shown as a wind arrow), `speedup_per_breakpoint` (-0.3 s).\n- A timer ring around the hero token (code art: an arc that shrinks).\n- Pauses when the app loses focus (`NOTIFICATION_APPLICATION_FOCUS_OUT`). …"
     },
     {
      "n": 68,
-     "title": "Release: second hero (proves build variety)",
+     "title": "Release: ranger and mage classes",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/68",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:45:14Z",
+     "updated": "2026-12-23T19:24:07Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "content",
-      "P2"
+      "P1"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #56\n\n## Goal\nA second hero whose passive and skills change *how you read the board* (not just numbers), e.g. a **Cairn Seer** that sees all incoming edges and manipulates matches but has low HP.\n\n## Do\n- Data rows in `heroes.json` + `skills.json`; at most one new op (if more, split it).\n- Hero select on the loadout screen; the stash stays shared across heroes (as in Halls of Torment).\n- Code-art token variant (silhouette + ring colour from art rows).\n\n## Done when\n- [ ] Harness median threat within ±20% of Bladebound (#65).\n\n## Data or code?\n- [x] Data mostly\n\n---\n_Generated by [Claude …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #56\n\n## Goal\nTwo more classes, **ranger** (Perception, ranged weapons) and **mage** (Arcana, spells), whose skills and energy source change *how you read the board* (not just numbers). They are the two choices for the second tutorial character (#59), and join the class pool.\n\n## Do\n- Data rows in `heroes.json` + `skills.json`; at most one new op (if more, split it).\n- The stash stays shared across characters.\n- Code-art token variant (silhouette + ring colour from art rows).\n\n## Done when\n- [ ] Harness median threat within ±20% of Bladebound (#65).\n\n## Data or code?\n- [x] Data mostly\n\n---\n_Generated by …"
     },
     {
      "n": 69,
@@ -2559,14 +2414,14 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/72",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:45:22Z",
+     "updated": "2026-12-23T19:23:19Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "content",
       "P2"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #43, #8 (row 10)\n\n## Goal\nRelics: rare run-only pickups (3 slots, as in the mockups' \"Relics\" panel) that use the same hook engine as gear, but are lost at run end and can't be kept.\n\n## Why\nThey add in-run build spikes without inflating the stash. Only build this if #55 / #64 say runs lack mid-run excitement.\n\n## Do\n- `data/relics.json` = hook rows (same schema as affix hooks).\n- Source: boss/elite drops + treasure combos ≥ 4.\n- A left-panel (landscape) / top-bar chip (portrait) display; long-press for the description.\n\n## Done when\n- [ ] 6 relics as data; the hook-engine tests are reused.\n\n## Data or …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #43, #8 (row 10, still open)\n\n## Goal\nRelics: rare run-only pickups (3 slots, as in the mockups' \"Relics\" panel) that use the same hook engine as gear, but are lost at run end and can't be kept.\n\n## Why\nThey add in-run build spikes without inflating the stash. Only build this if #55 / #64 say runs lack mid-run excitement.\n\n## Do\n- `data/relics.json` = hook rows (same schema as affix hooks).\n- Source: boss/elite drops + treasure combos ≥ 4.\n- A left-panel (landscape) / top-bar chip (portrait) display; long-press for the description.\n\n## Done when\n- [ ] 6 relics as data; the hook-engine tests are reused.\n\n## …"
     },
     {
      "n": 73,
@@ -2609,9 +2464,249 @@
       "P2"
      ],
      "body": "Moved from hub #292. from Delverdeck (merged with Rune the Day, 21 Dec 2026).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\n- Each floor draws from an encounter deck instead of random spawns.\n- Cleared floors repopulate from the deck over time.\n\nSource: brain delverdeck.md; darkest_cardgeon.md\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 81,
+     "title": "S2 Rules: destroyed hexes, and lines that close the gap",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/81",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:46Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "P2"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #30\n\n## Goal\nSome effects destroy a hex and leave a hole. When the hex ahead of you is a hole, the line moves up to fill it instead of sliding past.\n\n## Why\nThe one exception to \"every move slides the line\".\n\n## Do\n- Effect op `destroy_hex`; the cell is empty until something fills it.\n- Moving towards a hole: the line behind closes the gap and one new hex enters.\n- Shots fly over holes. Whatever stands on a destroyed hex is lost with it.\n- Crumbling and closing are animated.\n\n## Done when\n- [ ] Tests: a hole ahead fills from the line; the board never keeps two cells on one hex.\n- [ ] Checked at 390×844 and …"
+    },
+    {
+     "n": 82,
+     "title": "S4 Loot: gold",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/82",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:47Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #44\n\n## Goal\nEnemies and treasure drop gold, shown in the HUD.\n\n## Why\nGold is one of the three things you can save from a run (#50), and pays for the town.\n\n## Do\n- `run.gold`, a `gold` drop in `data/drops.json`, a coin icon with a tip.\n- Gold rides its hex and shatters like any item.\n\n## Done when\n- [ ] Tests: amounts stay within the data row; gold shows in the run summary.\n\n## Data or code?\n- [x] Data mostly\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 83,
+     "title": "S4 Loot: enchantment shrines and travelling enchanters",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/83",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:48Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P2"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #43\n\n## Goal\nTwo events add an enchantment to an item you carry: a shrine on a hex, and a travelling enchanter you can meet.\n\n## Why\nA way to build around an item during a run, not only between runs.\n\n## Do\n- Shrine: step on it, choose an item with a free slot, get one of two offered affixes.\n- Enchanter: an NPC with the Pacifist trait; offers a choice for gold.\n- Both spawn from `data/spawn.json` weights.\n\n## Done when\n- [ ] Tests: never more than 2 prefixes and 2 suffixes.\n- [ ] Checked at 390×844 and on desktop.\n\n## Data or code?\n- [x] Needs code once; offers are data\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 84,
+     "title": "MVP: enemy abilities",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/84",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:49Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P2"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #56\n\n## Goal\nEnemies can use abilities too, from the same rows as hero skills.\n\n## Why\nTraits decide how an enemy attacks; abilities make each one a different problem.\n\n## Do\n- An `abilities` list on enemy rows with a cooldown or energy rule.\n- A warning before it happens, drawn like the ranged hatching.\n- The info panel lists them.\n\n## Done when\n- [ ] Every ability is warned about at least one turn ahead.\n- [ ] Tests on scripted boards.\n\n## Data or code?\n- [x] Needs code once; abilities are data\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 85,
+     "title": "MVP: spells and Arcana",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/85",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:50Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #56\n\n## Goal\nSpells deal damage equal to Arcana + spell power + spell modifiers. Arcana stops being greyed out for anyone who has one.\n\n## Why\nThe stat is on every info panel already and does nothing yet. The mage (#68) needs it.\n\n## Do\n- `data/spells.json`: `id, name, power, target, effect ops, art`.\n- `Stats.power(unit, \"spell\")`, and spell modifiers through conditions.\n\n## Done when\n- [ ] Tests: the formula, and `-` for anyone without a spell.\n\n## Data or code?\n- [x] Needs code once; spells are data\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 86,
+     "title": "MVP: the wyrd (story and tone)",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/86",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:51Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** none\n\n## Goal\nThe game tells you, briefly, where you are and who you are.\n\n## Why\n**Setting:** the wyrd, an endless, emergent dreamscape that looks like many forgotten lands and kingdoms at once. People keep to safehavens, where nothing changes within tight bounds. Outside, the world shifts as if alive, and horrors haunt the night. Each generation sends a new hero, the descendant of the last.\n\n## Do\n- An opening of three or four lines, skippable, shown once.\n- Names and descriptions of terrain, enemies and items that fit it, in the data rows.\n- The town is a safehaven; the sliding board is the wyrd itself. …"
+    },
+    {
+     "n": 87,
+     "title": "S6 Levels: experience and level up",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/87",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:52Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "ui",
+      "P0"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #48\n\n## Goal\nKills give experience; enough of it raises your level, and each level opens a perk choice.\n\n## Why\nThe hero has a level already, and health uses it (10 + Vitality × Level), but nothing raises it yet.\n\n## Do\n- Experience per enemy row and level; thresholds in a data table.\n- A bar under the portrait, with a tip.\n- Level up: max HP rises by Vitality; the perk flower opens (next issue).\n- Rebalance enemy levels against it (#65).\n\n## Done when\n- [ ] Tests: thresholds, and max HP after a level.\n- [ ] Checked at 390×844 and on desktop.\n\n## Data or code?\n- [x] Needs code; numbers are data\n\n--- …"
+    },
+    {
+     "n": 88,
+     "title": "S6 Perks: the hexflower",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/88",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:53Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "ui",
+      "art",
+      "P0"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #87\n\n## Goal\nLevelling up opens a neon-fantasy hexflower of 7 perks. Short paths of perks lead to specific builds.\n\n## Why\nNova Drift is the reference: few steps, each one changing how you play. Perks also change or unlock class skills (#56).\n\n## Do\n- `data/perks.json`: `id, name, path, needs[], effect or hook, class, art`; hooks reuse the gear engine (#43).\n- Offer perks whose needs are met, leaning towards paths already started.\n- The flower: glowing neon hexes, code-drawn; tips and popups on each.\n- Start with 3 paths of 3 perks.\n\n## Done when\n- [ ] Tests: never offers a perk without its needs.\n- [ ] …"
+    },
+    {
+     "n": 89,
+     "title": "S6 Perks: rerolls that shrink the flower",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/89",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:54Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "ui",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #88\n\n## Goal\nReroll the perks on offer, but each reroll shrinks the flower: 7, then 5, 3 and 1. The last one must be taken.\n\n## Why\nA gamble: a better perk now against fewer to choose from.\n\n## Do\n- On a reroll the hexes crumble, and new ones spiral out anticlockwise from the centre.\n- At 1 the reroll button goes.\n\n## Done when\n- [ ] Tests: sizes 7, 5, 3, 1; no repeats of the perks just turned down.\n\n## Data or code?\n- [x] Needs code\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 90,
+     "title": "S7 Town: the safehaven between runs",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/90",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:55Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "ui",
+      "art",
+      "P0"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #54\n\n## Goal\nAfter the reaper you return to a town: stash, smith, enchanter, library, upgrades, and the gate to the next run.\n\n## Why\nRogue Legacy meets Darkest Dungeon meets Halls of Torment: each run pays for something.\n\n## Do\n- One screen of places to tap; it replaces the loadout screen (#53, #54).\n- Shows gold and ether.\n- Buildings open as you unlock them.\n\n## Done when\n- [ ] Every place reachable with one thumb at 390×844; checked on desktop.\n\n## Data or code?\n- [x] Needs code; places are data\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 91,
+     "title": "S7 Town: the smith, and selling gear",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/91",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:57Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "ui",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #90, #82\n\n## Goal\nBuy cheap plain gear, and sell gear you no longer want.\n\n## Why\nA bad run still leaves you able to start the next one.\n\n## Do\n- Smith gear is plain and **not ancestral**. Take it into a run and choose it at the reaper (#50) to make it so.\n- Selling pays by affixes; ancestral items ask to confirm.\n\n## Done when\n- [ ] Tests: buying and selling never loses or copies an item.\n\n## Data or code?\n- [x] Data mostly\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 92,
+     "title": "S7 Town: the enchanter's lab and ether",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/92",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:58Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "ui",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #90, #42\n\n## Goal\nDisenchant gear to learn its enchantment and gain ether; spend gold and ether to put known enchantments on ancestral gear.\n\n## Why\nMakes unwanted loot useful, and lets an heirloom grow over generations.\n\n## Do\n- Disenchanting destroys the item, adds its affixes to the enchantment library, and gives **ether**.\n- Enchanting needs an **ancestral** item with a free slot, a known enchantment, gold and ether. At most 2 prefixes and 2 suffixes.\n- Ether also comes from town upgrades.\n\n## Done when\n- [ ] Tests: unknown enchantments, full items and non-ancestral items are refused.\n\n## Data or code? …"
+    },
+    {
+     "n": 93,
+     "title": "S7 Lineage: choose your heir",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/93",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:22:59Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "ui",
+      "art",
+      "P0"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** L · **Depends on:** #90, #68\n\n## Goal\nBack in town, choose your next hero from a few descendants of the last one.\n\n## Why\nYou play a family, not a character.\n\n## Do\n- Each heir: a random name, gender and look from the parents, with a rare mutation; a class from the unlocked pool; 0 to 2 drawbacks and 0 or 1 benefit.\n- The first two characters are the tutorial (#59).\n- The family tree is a library tab.\n\n## Done when\n- [ ] Same seed, same heirs (test).\n- [ ] Checked at 390×844 and on desktop.\n\n## Data or code?\n- [x] Needs code; names, looks and odds are data\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 94,
+     "title": "S7 Lineage: drawbacks and benefits",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/94",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:23:00Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #93\n\n## Goal\nInherited traits that change how a run plays in strange, dramatic ways, not by a few percent.\n\n## Why\nRogue Legacy's best idea: a drawback you remember.\n\n## Do\n- `data/heirlooms.json` rows using the hook engine, plus view effects.\n- First ideas, for Dan to pick from: sees the board upside down; hears enemies but can't see their health; walks two hexes at a time; the dead bump back.\n- Shown in the info panel beside traits.\n\n## Done when\n- [ ] Dan has picked the first 6.\n- [ ] Every one can be switched off by a town upgrade.\n\n## Data or code?\n- [x] Data mostly; view effects need code\n\n--- …"
+    },
+    {
+     "n": 95,
+     "title": "S7 Town: upgrades for gold",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/95",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:23:01Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "sim",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #90, #82\n\n## Goal\nSpend gold on permanent upgrades.\n\n## Why\nThe long goal that joins runs together.\n\n## Do\n- Passive gold. Ether.\n- Drawbacks: less likely, fewer, or switch one off. Benefits: more likely, more, or switch one off.\n- Unlock classes. More heirs to choose from. Random perks on new heirs.\n- Pick a perk when a run starts. Faster experience.\n- **Devil's deal:** start at a higher threat for power.\n- Keep more gold or gear on death. Bigger stash, more tabs.\n\n## Done when\n- [ ] Each upgrade is one data row with a price curve.\n\n## Data or code?\n- [x] Data mostly\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 96,
+     "title": "S7 Library: everything you have met, in tabs",
+     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/96",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T19:23:02Z",
+     "repo": "cairnhex.io",
+     "labels": [
+      "ui",
+      "content",
+      "P1"
+     ],
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #90, #51\n\n## Goal\nA menu of the game's contents that fills in as you meet them.\n\n## Why\nYou can look things up, and see what is left to find. Also a DDGD template convention.\n\n## Do\n- Tabs: enemies, items and modifiers, enchantments, conditions, perks, genealogy.\n- An unmet entry is a dark outline.\n- Entries reuse the info panel's words (`Describe`).\n- Opens from the menu during a run too.\n\n## Done when\n- [ ] Meeting something adds it once and survives a reload.\n- [ ] One-thumb usable at 390×844.\n\n## Data or code?\n- [x] Needs code; entries come from the data rows\n\n---\n_Generated by [Claude …"
     }
    ],
-   "status": "Active",
+   "status": "Planned",
    "itch": false
   },
   {
