@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T01:03:59.081Z",
- "total": 417,
+ "updated": "2026-12-23T07:15:30.967Z",
+ "total": 413,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -1681,7 +1681,7 @@
     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/1",
     "status": null,
     "epic": true,
-    "updated": "2026-12-23T00:57:46Z",
+    "updated": "2026-12-23T01:15:24Z",
     "repo": "cairnhex.io",
     "labels": [
      "Epic"
@@ -1689,20 +1689,6 @@
     "body": "> **Pitch:** shift a hex dungeon around your hero, bump enemies, chain tile combos, loot Diablo-style gear, die, keep one item in a shared stash, and go deeper. A successor in spirit to Relics of the Fallen, meeting Halls of Torment's stash meta.\n\n| Status | Size | Players | Stack |\n|---|---|---|---|\n| Active | multi-month | solo | Godot 4.6 · **GDScript** (no Mono) · Web export (Compatibility, single-threaded) · **web only, mobile portrait first** |\n\n**Design:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md) · **Visual reference:** [`.dev/reference/`](https://github.com/DanDoesGamedev/cairnhex.io/tree/main/.dev/reference)\n**Supersedes:** DanDoesGamedev/Cairnhex-original#10 (Mono can't export to WebAssembly → GDScript)\n\n## How …"
    },
    "issues": [
-    {
-     "n": 3,
-     "title": "Foundation: headless test runner (no addon)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/3",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:01Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "infra",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #2\n\n## Goal\n`godot --headless -s tests/run_tests.gd` runs every `tests/test_*.gd` and exits non-zero on any failure.\n\n## Why\nThe board sim is where bugs hide (shifts, bumps, cascades). Tests let you change rules without replaying by hand. A 25-line runner is simpler than adding GUT or gdUnit4, and that's enough until it isn't.\n\n## Do\n- Add `tests/run_tests.gd` (below).\n- A test file is a `RefCounted` script; every `test_*` method returns `\"\"` on pass or a failure message.\n- Sim code must not depend on autoloads. Pass `data`, `rng` and `tunables` in explicitly, so tests run under `-s`, where autoload order …"
-    },
     {
      "n": 4,
      "title": "Foundation: CI exports Godot to web and deploys to Pages",
@@ -1733,35 +1719,6 @@
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #2\n\n## Goal\nOne `Main` scene that fills any screen: **portrait phone first**, landscape desktop second, never scrolling sideways, and respecting notches and safe areas.\n\n## Why\nMobile-first is the top platform rule. Every HUD issue reuses this layout switch, so fixing it once saves rework in all six stages.\n\n## Do\n- Stretch `canvas_items` + aspect `expand`, base size 390×844 (set in #2).\n- `src/ui/layout.gd`: on `size_changed`, pick `PORTRAIT` when `width / height < 0.9`, else `LANDSCAPE`; emit `layout_changed(mode)`. HUD scenes re-anchor; they don't duplicate.\n- Safe area: …"
     },
     {
-     "n": 6,
-     "title": "Foundation: core autoloads (Data loader + seeded RNG + ?seed=)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/6",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:07Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #2, #3\n\n## Goal\n`Data` loads and checks every `data/*.json` and `art/art.json` at boot. `Rng` gives seeded, reproducible randomness, with `?seed=123` read from the URL on web.\n\n## Why\n- CLAUDE.md: content is data rows and feel constants are tunables.\n- Seeds make bug reports replayable (\"seed 8812, 14 swipes, cascade loops forever\").\n\n## Do\n- `src/core/data.gd` (autoload `Data`): `load_all()` reads `res://data/*.json` into a Dictionary keyed by file stem. Rows with an `id` are indexed by id. Missing required keys raise a readable error listing file, row and key. Exported builds must include the JSON: add …"
-    },
-    {
-     "n": 7,
-     "title": "Foundation: dev panel + URL flags (?dev=1)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/7",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:09Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "infra",
-      "ui",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #5, #6\n\n## Goal\nA hidden panel (`?dev=1`, or 3-finger tap / backquote key) that shows the seed and FPS and lets you force board states, so tuning doesn't need full runs.\n\n## Why\nDev time is scarce: forcing \"enemy adjacent with a fire tile behind it\" in one tap beats 5 minutes of play for every bug.\n\n## Do\n- Overlay `CanvasLayer` (`src/ui/dev_panel.gd`), collapsible, thumb-reachable in portrait.\n- Readouts: seed, FPS, threat, turn, `movement_model`, last 10 sim events.\n- Buttons, added as the systems arrive (each later issue adds its own row; the panel just lists rows):\n  - Stage 0: toggle `movement_model`, …"
-    },
-    {
      "n": 8,
      "title": "DECISION: carry-over conflicts between the original GDD and the newer notes",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/8",
@@ -1774,77 +1731,6 @@
       "P1"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 (answer before the stage named on each row) · **Size:** S (Dan's time: about 30 min) · **Depends on:** none\n\n## Goal\nDan picks an answer per row. Claude logs each one in `specs/decisions.md` and closes this issue.\n\n## Why\nThe sources in `Cairnhex-original` disagree. Building on the wrong one wastes a stage. Sources: `.github/agent/gdd/*.md` (original GDD), `.dev/rotf-llm-prototype-files-1.zip` (devprompts and devquestions), and the stage mockups.\n\n| # | Question | Original GDD says | Newer notes / mockups say | Needed by | Suggested default |\n|---|---|---|---|---|---|\n| 1 | Movement model | hero moves, line shifts | board slides, hero …"
-    },
-    {
-     "n": 9,
-     "title": "S0 Movement: hex math core (axial coords, directions, pixel conversion)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/9",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:13Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #3\n\n## Goal\n`src/core/hex.gd`: a static helper for axial hex coordinates that every system and view uses.\n\n## Why\nOff-by-one hex bugs are the biggest risk in a hex game. One tested file stops five systems each doing their own maths.\n\n## Do\n- Axial coords as `Vector2i(q, r)` (hashable, so they work as Dictionary keys); `s = -q - r` is derived.\n- Ported from `Cairnhex-original/src/Core/Grid/HexCoordinate.cs` (E, NE, NW, W, SW, SE order kept).\n- Functions: `neighbor`, `opposite(dir)`, `distance`, `in_board(h, radius)`, `ring(radius)`, `all_in_radius(radius)`, `line(from, dir, radius)` (every hex on the axis …"
-    },
-    {
-     "n": 10,
-     "title": "S0 Movement: board model + turn result as an event list",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/10",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:15Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #9, #6\n\n## Goal\nA pure-data `Board` (no nodes) plus a `TurnResult` that lists what happened as plain events. The view animates the events; tests assert on them.\n\n## Why\nThis is the architecture choice that saves the most later time:\n- **Tests and replays:** same seed + same inputs = same events.\n- **Mobile feel:** the view can speed up or skip animation without touching the rules.\n- **Readability:** the combat log (#28) and the tutorial read the same events.\n\n## Do\n- `src/core/board.gd`: `radius`, `cells: Dictionary[Vector2i -> Cell]`, `hero_at: Vector2i` (always `ZERO` in `slide_all`), `turn`, `threat`.\n- …"
-    },
-    {
-     "n": 11,
-     "title": "S0 Movement: edge hex generation from a spawn table (+ threat +1 per hex)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/11",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:17Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "content",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** S · **Depends on:** #10\n\n## Goal\n`HexGen.make_cell(board, ctx)` builds each new edge hex from weighted rows in `data/spawn.json`, and adds `threat_per_hex` to `board.threat`.\n\n## Why\nBoth movement models need it. Threat counts from day one, so pacing data exists before enemies do.\n\n## Do\n- `data/terrain.json`: `floor`, `forest`, `rock`, `water`, `mountain` (`mountain.blocks = true`). Each row has an `art` id → `art/art.json`.\n- `data/spawn.json`: rows by `threat_min`; the highest row with `threat_min <= threat` wins. Weights per terrain (enemies and modifiers join in Stages 1–2).\n- Uses `ctx.rng.stream(\"spawn\")` only.\n- Emits …"
-    },
-    {
-     "n": 12,
-     "title": "S0 Movement: model A, whole board slides around a fixed centre hero (slide_all)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/12",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:19Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #10, #11\n\n## Goal\nWith `movement_model = \"slide_all\"`, a shift moves every hex one step; the hero stays at the centre; hexes leaving the board despawn; the empty edge fills from `HexGen`.\n\n## Why\nThis is the model every mockup and devprompt 2 show (\"The hero remains fixed at the center\"). It's one of the two candidates for the core verb.\n\n## Do\n- `src/sim/move_slide_all.gd`.\n- **Input sense** (`tunables.input_sense`) settles what a direction means:\n  - `walk` (default): the hero walks toward `dir`; hexes slide by `opposite(dir)`; new hexes appear **ahead**.\n  - `push` (the mockups: \"All hexes slide that …"
-    },
-    {
-     "n": 13,
-     "title": "S0 Movement: model B, hero moves and only its line shifts (line_shift)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/13",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:21Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #10, #11\n\n## Goal\nWith `movement_model = \"line_shift\"`, the hero steps one hex and only the line of hexes it moved along shifts. The front hex drops off; a new hex enters at the back. This is the original GDD rule.\n\n## Why\nIt's the other candidate. It's closer to the source genre's \"only the same row/column shifts\". The original GDD noted one observed odd case (a different column shifting); **ignore that**, it's unconfirmed.\n\n## Do\n- `src/sim/move_line_shift.gd`. Here `board.hero_at` is not fixed.\n- Steps for `dir`:\n  1. `target = hero_at + DIRS[dir]`. If `target` is off the board → `blocked` (reason …"
     },
     {
      "n": 14,
@@ -1918,31 +1804,18 @@
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #5, #6\n\n## Goal\nA dark dungeon-stone backdrop with a vignette, and a Godot `Theme` built at boot from `art/art.json`, so every panel and button has the mockups' dark panel + thin gold border + small-caps serif look.\n\n## Why\nEvery HUD issue in every stage uses the theme, so build it once. Building it from data means a palette tweak never touches scenes.\n\n## Do\n- Backdrop: a full-screen `ColorRect` with a `canvas_item` shader: two-octave value noise for stone texture + a radial vignette. Colours are shader uniforms filled from the palette. Keep it cheap (no loops > 4) for phones.\n- `src/art/theme_builder.gd` …"
     },
     {
-     "n": 19,
-     "title": "S0 UI: Stage 0 HUD (portrait + landscape)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/19",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:34Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "ui",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #18, #14, #5\n\n## Goal\nThe minimum HUD that frames the movement prototype: hero card (name, HP, energy stub), stage label, a \"how it works\" one-liner, the direction pad, and a **locked** Hold/Attack button.\n\n## Why\nA playtester needs to see where they are and what the controls are. Everything else waits for its stage.\n\n## Do\n- Portrait: top bar = hero mini-card (portrait circle placeholder + name + HP bar) · threat (stub `0`) · menu ☰. Event strip = \"Swipe to shift the dungeon. You stay in the centre.\" Action bar = locked Hold/Attack + optional pad (#14).\n- Landscape: left column = hero card + run progress …"
-    },
-    {
      "n": 20,
      "title": "PLAYTEST + DECISION: movement model, directions, input sense, board size",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/20",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:43:36Z",
+     "updated": "2026-12-23T02:48:21Z",
      "repo": "cairnhex.io",
      "labels": [
       "decision",
       "playtest",
-      "P0"
+      "P0",
+      "approved"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 (**gate**: Stage 1 doesn't start until this closes) · **Size:** S dev / about 1 h of Dan's time · **Depends on:** #12, #13, #14, #15, #16\n\n## Goal\nPick, by playing, the movement rules everything else builds on, and log them in `specs/decisions.md`.\n\n## Why\nThis is the **kill-if** test for the whole game: *\"If neither model is fun to shift around for 5 minutes with no enemies or loot, stop or rethink.\"*\n\n## Do\nPlay the deployed build on a phone (and briefly on desktop) using the dev panel toggles. Spend about 5 minutes on each cell of the matrix that matters:\n\n| Variable | Options | Watch for |\n|---|---|---|\n| `movement_model` | …"
     },
@@ -2738,7 +2611,7 @@
      "body": "Moved from hub #292. from Delverdeck (merged with Rune the Day, 21 Dec 2026).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\n- Each floor draws from an encounter deck instead of random spawns.\n- Cleared floors repopulate from the deck over time.\n\nSource: brain delverdeck.md; darkest_cardgeon.md\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
    ],
-   "status": "Planned",
+   "status": "Active",
    "itch": false
   },
   {
@@ -3809,6 +3682,61 @@
      "repo": "gobz2.io",
      "labels": [],
      "body": "Music and SFX are generated in the browser and have not been listened to by the builder. Playtest and tune volume, tempo and layers per biome in js/audio.js and data/biomes.json.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 129,
+     "title": "GOBZ: Fix Shield, misleading perks, boss health and the auto-weapon tip",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/129",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T02:31:02Z",
+     "repo": "gobz2.io",
+     "labels": [],
+     "body": "From the 1.8 design review.\n\n- Shield does not protect you: a blocked enemy walks on to your tile and hits you anyway\n- Kill Rush and Pip Charge skip Spiky regrowth and minion bites; Heavy Hitter rank 1 changes nothing early; Far Reach makes Blast worse\n- Boss health is flat while enemies scale, so late bosses have less health than a Golem\n- The 'works by itself' tip never shows for Mines or Shield (wrong ids)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 130,
+     "title": "GOBZ: Perks are trade-offs that change how you play, not number bumps",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/130",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T02:31:03Z",
+     "repo": "gobz2.io",
+     "labels": [],
+     "body": "Replace the percentage passives. Every passive has an upside and a price, and opposites lock each other out (hearts or a regrowing skin, many shots or one big one, far or close, moving or planted).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 131,
+     "title": "GOBZ: Make similar weapons play differently",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/131",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T02:31:03Z",
+     "repo": "gobz2.io",
+     "labels": [],
+     "body": "Shield, Barrier and the other automatic weapons blur together. Shield shoves, Barrier becomes a dome you place, Shoot forks into spread or explosive shots.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 132,
+     "title": "GOBZ: Body upgrades for the thin bodies",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/132",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T02:31:04Z",
+     "repo": "gobz2.io",
+     "labels": [],
+     "body": "Octopus and Strategist have none; Sprinter, Snake and Spiky have one. Give them upgrades that change how the body plays.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 133,
+     "title": "GOBZ: Fusion perks that need two parts",
+     "url": "https://github.com/DanDoesGamedev/gobz2.io/issues/133",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-23T02:31:05Z",
+     "repo": "gobz2.io",
+     "labels": [],
+     "body": "A perk offered only when you own both named parts, which turns them into something new and takes something away.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
    ],
    "status": "Active",
