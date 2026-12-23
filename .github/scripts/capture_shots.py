@@ -7,7 +7,7 @@ frames to assets/games/<slug>-1.jpg, -2.jpg ... A repo is re-captured only when 
 commit differs from the one recorded in assets/games/shots.json (and is at least
 MIN_AGE_MIN old, so GitHub Pages has had time to deploy it).
 
-ddgd.json "shots" block (every field optional except steps):
+ddgd.json "shots" block (every field optional except steps or files):
   "shots": {
     "steps":  [ {"click": "#btnSolo"}, {"text": "First steps"}, {"wait": 1500},
                 {"down": "ArrowRight"}, {"up": "ArrowRight"}, {"press": "Enter"},
@@ -17,13 +17,15 @@ ddgd.json "shots" block (every field optional except steps):
     "between": [ ... ], # steps run between frames (e.g. move the player)
     "clip":   "canvas"  # optional: capture only this element instead of the whole page
   }
+or, for a game too heavy to play without a graphics card, pictures it ships itself (JPEG, 16:9):
+  "shots": { "files": ["assets/shots/1.jpg", "assets/shots/2.jpg"] }
 
 Usage:
   GITHUB_TOKEN=... python3 .github/scripts/capture_shots.py           # CI
   python3 capture_shots.py --check                                   # print repos needing capture, no browser
   python3 capture_shots.py --local tumbits.io=http://localhost:8771/ --force
 """
-import base64, json, os, re, sys, urllib.request, urllib.error
+import base64, json, os, re, sys, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timezone
 
 ORG = "DanDoesGamedev"
@@ -100,8 +102,33 @@ def run_steps(page, steps):
             page.mouse.move(*s["mouse"])
 
 
+def drop_extra(base, n):
+    """Remove stale frames if the count went down."""
+    for i in range(n + 1, 10):
+        old = f"{OUT}/{base}-{i}.jpg"
+        if os.path.exists(old):
+            os.remove(old)
+
+
+def copy_files(m, url):
+    base, frames = slug(m["title"]), []
+    for f in m["shots"]["files"][:9]:
+        with urllib.request.urlopen(urllib.parse.urljoin(url, f)) as r:
+            frames.append(r.read())
+        if not frames[-1].startswith(b"\xff\xd8"):
+            raise ValueError(f"{f} is not a JPEG")
+    paths = [f"{OUT}/{base}-{i}.jpg" for i in range(1, len(frames) + 1)]
+    for p, data in zip(paths, frames):  # only once every file has arrived
+        with open(p, "wb") as out:
+            out.write(data)
+    drop_extra(base, len(paths))
+    return paths
+
+
 def capture(browser, repo, m, url):
     cfg = m["shots"]
+    if cfg.get("files"):
+        return copy_files(m, url)
     page = browser.new_page(viewport=VIEW)
     page.goto(url, wait_until="networkidle")
     page.add_style_tag(content="#ddgd-version,#ddgd-menu-btn{display:none!important}")  # keep the version badge out of carousel art
@@ -119,11 +146,7 @@ def capture(browser, repo, m, url):
         else:
             page.screenshot(path=p, type="jpeg", quality=78)
         paths.append(p)
-    # Drop stale extra frames if count went down.
-    for i in range(n + 1, 10):
-        old = f"{OUT}/{base}-{i}.jpg"
-        if os.path.exists(old):
-            os.remove(old)
+    drop_extra(base, n)
     page.close()
     return paths
 
