@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T20:41:50.452Z",
- "total": 414,
+ "updated": "2026-12-24T07:03:56.304Z",
+ "total": 409,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -1681,7 +1681,7 @@
     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/1",
     "status": null,
     "epic": true,
-    "updated": "2026-12-23T19:24:10Z",
+    "updated": "2026-12-24T03:56:10Z",
     "repo": "cairnhex.io",
     "labels": [
      "Epic"
@@ -1724,11 +1724,12 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/8",
      "status": null,
      "epic": false,
-     "updated": "2026-12-23T19:23:20Z",
+     "updated": "2026-12-24T04:02:07Z",
      "repo": "cairnhex.io",
      "labels": [
       "decision",
-      "P1"
+      "P1",
+      "approved"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 (answer before the stage named on each row) · **Size:** S (Dan's time: about 30 min) · **Depends on:** none\n\n## Goal\nDan picks an answer per row. Claude logs each one in `specs/decisions.md` and closes this issue.\n\n## Why\nThe sources in `Cairnhex-original` disagree. Building on the wrong one wastes a stage. Sources: `.github/agent/gdd/*.md` (original GDD), `.dev/rotf-llm-prototype-files-1.zip` (devprompts and devquestions), and the stage mockups.\n\n### Still needs Dan\n\n| # | Question | Needed by | Suggested default |\n|---|---|---|---|\n| 5 | Chest \"gamba\": reroll a chest's loot, with 3 → 2 → 1 choices? | S4 (#44) | Yes, as a P2 drop …"
     },
@@ -1804,64 +1805,6 @@
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #5, #6\n\n## Goal\nA dark dungeon-stone backdrop with a vignette, and a Godot `Theme` built at boot from `art/art.json`, so every panel and button has the mockups' dark panel + thin gold border + small-caps serif look.\n\n## Why\nEvery HUD issue in every stage uses the theme, so build it once. Building it from data means a palette tweak never touches scenes.\n\n## Do\n- Backdrop: a full-screen `ColorRect` with a `canvas_item` shader: two-octave value noise for stone texture + a radial vignette. Colours are shader uniforms filled from the palette. Keep it cheap (no loops > 4) for phones.\n- `src/art/theme_builder.gd` …"
     },
     {
-     "n": 29,
-     "title": "S2 Modifiers: modifier data schema + the first 5 modifiers",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/29",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:54Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "content",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #25\n\n## Goal\nHexes can carry a **modifier** defined as a data row with triggers and an effect. Ship five: Poison, Fire, Lightning, Stone, Treasure.\n\n## Why\n\"Hexes matter\" is a design pillar. Modifiers are also what the match layer (Stage 3) matches, so the schema must hold both.\n\n## Do\n- `data/modifiers.json` rows: `id, name, desc, triggers{on_enter, on_collide, on_match, on_turn_end}, effect{op, ...}, match_effect{...}, blocks, art`.\n- Starter rows (devprompt 2):\n\n| id | Trigger | Effect (one clear thing) |\n|---|---|---|\n| `poison` | enter, collide | apply 3 poison (max 10) to whoever is on or bumped from …"
-    },
-    {
-     "n": 30,
-     "title": "S2 Modifiers: trigger and effect engine (fixed resolve order)",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/30",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:43:56Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P0"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 · **Size:** M · **Depends on:** #29\n\n## Goal\nA small engine that runs modifier effects at fixed points in the turn, in a fixed, documented order, and emits events for each.\n\n## Why\ndevquestions: *\"Is there a priority order for effect resolution?\"* Without a fixed order, combos become untestable and unexplainable. Gear (Stage 4) plugs into the same hooks.\n\n## Do\n- `src/sim/effects.gd`: `run(op_row, source_cell, target, ctx) -> Array[Dictionary]`.\n- Hook points in `turn.gd` (order in `tunables.resolve_order`):\n  1. `on_collide` (during the bump)\n  2. `on_enter` (hexes that moved onto the hero's position: in `slide_all` that's the cell now …"
-    },
-    {
-     "n": 31,
-     "title": "S2 Modifiers: status effects (poison, burn) with stacks and ticks",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/31",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-23T19:23:18Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** S · **Depends on:** #30\n\n## Goal\nHero and enemies can carry stacked statuses that tick at end of turn and show as small badges.\n\n## Do\n- Extend the `data/conditions.json` rows that ship already (Webbed, Mending; they last a number of turns and change stats) with stacks and damage: `poison` (1 damage per stack per turn, -1 stack per turn, max 10), `burn` (2 damage, lasts 2 turns, doesn't stack).\n- Status ticks run in `on_turn_end` → a `{type:\"status_tick\", uid, status, dmg, stacks_left}` event.\n- View: a badge on the token (icon + stack count), max 2 badges visible, then \"+N\".\n\n## Done when\n- [ ] Tests: poison 3 → deals 3+2+1 …"
-    },
-    {
-     "n": 32,
-     "title": "S2 UI: incoming hex preview at the board edge",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/32",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-21T02:44:01Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "ui",
-      "P1"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P1 · **Size:** M · **Depends on:** #30, #26\n\n## Goal\nThe player sees the hexes that will enter on each side **before** shifting: a ghosted row just outside the rim.\n\n## Why\nThe source notes list \"incoming hexes preview\" as a core UI need, and it turns random spawns into plannable information. That's the difference between a puzzle and a slot machine.\n\n## Do\n- Pre-roll the next edge row per direction: `Board.incoming[dir] = Array[Cell]`, generated from the `spawn` stream when the previous turn resolves. Shifting in `dir` consumes `incoming[dir]`, and new incoming rows are rolled for the next turn.\n- **Determinism:** pre-rolling keeps seeds …"
-    },
-    {
      "n": 34,
      "title": "S2 Art: code-art modifier icons + glowing coloured rims",
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/34",
@@ -1881,12 +1824,13 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/35",
      "status": null,
      "epic": false,
-     "updated": "2026-12-21T02:44:07Z",
+     "updated": "2026-12-24T04:02:06Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "decision",
-      "P0"
+      "P0",
+      "approved"
      ],
      "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P0 (gate for the rest of Stage 3) · **Size:** M dev + about 30 min of Dan's time · **Depends on:** #30\n\n## Goal\nBuild both match shapes behind a tunable, play both for 10 minutes, and pick one.\n\n## Why\ndevquestions: *\"How does matching work on a hex grid: 3 in a line, clusters of 3+, rings, triangles?\"* It decides how often matches happen, which decides balance. That's a playtest question, not a design-doc one.\n\n## Do\n- `tunables.match_shape`: `cluster` (3+ connected same-modifier hexes, flood fill) or `line` (3+ in a straight hex axis).\n- `tunables.match_min`: 3 (try 3 and 4 for `cluster`).\n- `tunables.match_scope`: `modifier` (only …"
     },
@@ -2464,20 +2408,6 @@
       "P2"
      ],
      "body": "Moved from hub #292. from Delverdeck (merged with Rune the Day, 21 Dec 2026).\n\nOne thing per issue: if this needs code beyond a data row, note what in a comment first.\n\n- Each floor draws from an encounter deck instead of random spawns.\n- Cleared floors repopulate from the deck over time.\n\nSource: brain delverdeck.md; darkest_cardgeon.md\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
-    },
-    {
-     "n": 81,
-     "title": "S2 Rules: destroyed hexes, and lines that close the gap",
-     "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/81",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-23T19:22:46Z",
-     "repo": "cairnhex.io",
-     "labels": [
-      "sim",
-      "P2"
-     ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Decisions:** [`specs/decisions.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/decisions.md)\n\n**Priority:** P2 · **Size:** M · **Depends on:** #30\n\n## Goal\nSome effects destroy a hex and leave a hole. When the hex ahead of you is a hole, the line moves up to fill it instead of sliding past.\n\n## Why\nThe one exception to \"every move slides the line\".\n\n## Do\n- Effect op `destroy_hex`; the cell is empty until something fills it.\n- Moving towards a hole: the line behind closes the gap and one new hex enters.\n- Shots fly over holes. Whatever stands on a destroyed hex is lost with it.\n- Crumbling and closing are animated.\n\n## Done when\n- [ ] Tests: a hole ahead fills from the line; the board never keeps two cells on one hex.\n- [ ] Checked at 390×844 and …"
     },
     {
      "n": 82,
