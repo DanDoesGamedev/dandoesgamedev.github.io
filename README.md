@@ -63,6 +63,23 @@ Three small icons under the focused card: **Mobile**, **Playable in browser**, *
 - **Gameplay frames:** `.github/workflows/capture-shots.yml` opens each live game that has a `shots` block in its `ddgd.json`, starts a level and saves `assets/games/<slug>-1.jpg` … They crossfade on the card and backdrop while the card is focused. A game is re-captured only when its repo has a new commit (`assets/games/shots.json` records the last one). Run it by hand with **force** to re-capture everything. That machine has no graphics card: a game too heavy for it ships its own pictures and lists them as `"shots": { "files": [...] }`.
 - **Missing frames:** `Sync games` logs a warning for any live game without them. Format of the `shots` block: DDGD.io README, *Gameplay screenshots*.
 
+## Link to one game
+
+Open the hub with the carousel already on a game:
+
+- `https://dandoesgamedev.github.io/#thesnowmen`
+- `https://dandoesgamedev.github.io/?carousel=thesnowmen`
+
+The name is the game's title or the last part of its address without `.io`; case, spaces and punctuation don't matter. Only games in the carousel (`live`) can be linked. An unknown name is ignored.
+
+## itch.io pages
+
+Every game page on itch.io starts its description with this line (paste it in the description editor's HTML view, `<>`):
+
+```html
+<p>If you like this game please check out my other games hosted at <a href="https://dandoesgamedev.github.io/">https://dandoesgamedev.github.io/</a>!</p>
+```
+
 ## Issues and board
 
 Game ideas not yet started live here as issues: one **Epic** per game plus feature issues, labelled `Game: <name>` and `Status: Meta | Active | Planned | Pending | Not planned` (templates in `.github/ISSUE_TEMPLATE/`, same shape as DDGD.io's).

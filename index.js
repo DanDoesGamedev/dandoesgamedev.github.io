@@ -26,6 +26,7 @@
     }
     document.dispatchEvent(new CustomEvent('ddgd-filter'));
   };
+  const reset = () => { state.genre = ''; state.caps.clear(); sync(); };
   function mount(host) {
     const el = document.createElement('div');
     el.className = 'gd-filters';
@@ -50,7 +51,7 @@
     clear.type = 'button';
     clear.className = 'gd-chip gd-chip-clear';
     clear.textContent = 'Clear';
-    clear.addEventListener('click', () => { state.genre = ''; state.caps.clear(); sync(); });
+    clear.addEventListener('click', reset);
     const out = document.createElement('span');
     out.className = 'gd-filter-count';
     out.setAttribute('aria-live', 'polite');
@@ -59,7 +60,7 @@
     bars.push({ sel, chips, clear, out });
     sync();
   }
-  window.ddgdFilter = { match, mount };
+  window.ddgdFilter = { match, mount, reset };
 })();
 
 (() => {
@@ -455,7 +456,31 @@
 
   // Back on the hub: start on the card you last looked at (or launched from the menu)
   const saved = cards.findIndex(c => c.getAttribute('href') === store.get());
-  if (saved > 0) pos = target = saved;
+
+  // Links to one game: /#thesnowmen or /?carousel=thesnowmen. Matches the title or the last part of
+  // the game's address (minus .io), ignoring case, spaces and punctuation. Unknown name = no effect.
+  const key = s => s.toLowerCase().replace(/%20|[^a-z0-9]/g, '');
+  function linkedCard(name) {
+    const want = key(name || '');
+    if (!want) return -1;
+    const byTitle = cards.findIndex(c => key(c.querySelector('.deck-title').textContent) === want);
+    if (byTitle >= 0) return byTitle;
+    return cards.findIndex(c => key(c.pathname.split('/').filter(Boolean).pop().replace(/\.io$/, '')) === want);
+  }
+  const linked = linkedCard(new URLSearchParams(location.search).get('carousel') || location.hash.slice(1));
+  // A link beats the remembered card, except on browser Back: that returns to where you were
+  const nav = performance.getEntriesByType('navigation')[0];
+  const wentBack = !!nav && nav.type === 'back_forward' && saved >= 0;
+  const start = linked >= 0 && !wentBack ? linked : saved;
+  if (start > 0) pos = target = start;
+
+  // The # changed while the page is open. Filters could be hiding the game, so clear them first
+  window.addEventListener('hashchange', () => {
+    const name = location.hash.slice(1);
+    if (linkedCard(name) < 0 && N < allItems.length) window.ddgdFilter.reset();
+    const i = linkedCard(name);
+    if (i >= 0) goTo(i);
+  });
 
   measure();
   render();
