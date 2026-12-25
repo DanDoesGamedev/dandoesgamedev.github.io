@@ -11,7 +11,7 @@ Public root for newwby github hosted games - also see https://dandoesathing.itch
 
 ## Link previews
 
-`assets/og/*.jpg` are 1200×630 screenshots used by each page's Open Graph tags.
+`assets/og/*.jpg` are 1200×630 screenshots used by each page's Open Graph tags. `home.jpg` is a grid of every game in the carousel: `python3 .github/scripts/og_home.py` (needs Playwright) redraws it from `index.html`. *Capture gameplay shots* runs it whenever it has new frames.
 
 ## Games
 

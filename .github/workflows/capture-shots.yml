@@ -58,7 +58,8 @@ jobs:
             git reset --quiet --hard origin/main
             cp /tmp/shots/* assets/games/
             node .github/scripts/build-games.mjs
-            git add assets/games index.html
+            python3 .github/scripts/og_home.py || echo "::warning::link preview not redrawn"
+            git add assets/games assets/og index.html
             if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
             git commit --quiet -m "Capture gameplay shots"
             if git push --quiet origin HEAD:main; then exit 0; fi
