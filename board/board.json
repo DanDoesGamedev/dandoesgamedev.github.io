@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:11:25.341Z",
+ "updated": "2026-12-26T00:00:23.841Z",
  "total": 389,
  "games": [
   {
@@ -2335,14 +2335,14 @@
      "url": "https://github.com/DanDoesGamedev/cairnhex.io/issues/103",
      "status": null,
      "epic": false,
-     "updated": "2026-12-25T17:53:19Z",
+     "updated": "2026-12-25T21:17:16Z",
      "repo": "cairnhex.io",
      "labels": [
       "sim",
       "content",
       "decision"
      ],
-     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Follows:** #29, #30, #35 to #38\n\n## Goal\nDecide how matches and hex elements should work, starting from how they work now.\n\n**No new design is chosen yet.** This issue describes the live game (v0.5, commit `332af6e`) and lists the choices to make. \"Hex element\" here means what the code calls a *modifier*: poison, fire, lightning, cracked stone or treasure on a hex.\n\n## Main findings\n\n1. **Matches are rare.** A simulated player that takes any match one move away gets 2.5 per 100 turns. Random moves get 0.8.\n2. **Combos almost never happen.** 2 of 332 simulated matches reached x2. A matched hex is left empty, so there is seldom anything to chain into.\n3. **You push elements along in front of you.** Step on poison and it slides one hex ahead, so walking straight on …"
+     "body": "**Part of** #1 · **Spec:** [`specs/design.md`](https://github.com/DanDoesGamedev/cairnhex.io/blob/main/specs/design.md) · **Follows:** #29, #30, #35 to #38\n\n## Goal\nDecide how matches and hex elements should work, starting from how they work now.\n\n**No new design is chosen yet.** Dan's feedback and the options drafted from it are under *Options*. This issue describes the live game (v0.5, commit `332af6e`) and lists the choices to make. \"Hex element\" here means what the code calls a *modifier*: poison, fire, lightning, cracked stone or treasure on a hex.\n\n## Main findings\n\n1. **Matches are rare.** A simulated player that takes any match one move away gets 2.5 per 100 turns. Random moves get 0.8.\n2. **Combos almost never happen.** 2 of 332 simulated matches reached x2. A matched hex is left empty, so there is seldom anything to chain into.\n3. **You push elements along in front of you.** …"
     }
    ],
    "status": "Planned",
