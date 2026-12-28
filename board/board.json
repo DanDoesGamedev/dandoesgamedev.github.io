@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T10:25:51.184Z",
- "total": 433,
+ "updated": "2026-12-28T20:59:50.919Z",
+ "total": 432,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5845,7 +5845,7 @@
     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/102",
     "status": null,
     "epic": true,
-    "updated": "2026-12-28T01:30:47Z",
+    "updated": "2026-12-28T18:53:18Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
@@ -6253,35 +6253,6 @@
      "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #126\n\n## Goal\nIt looks and sounds like a mine.\n\n## Do (Dan's notes)\n- [ ] More wall torches\n- [ ] Mineshaft ceiling beams\n- [ ] Rickety standing beams that fall if bumped and make noise\n- [ ] Minecart tracks that stop abruptly\n- [ ] Damaged and concave walls\n- [ ] Ore fragments that make noise when walked on\n- [ ] More gravel\n- [ ] More failing levers and metal fences\n- [ ] Mineshaft holes: sprint in and you fall (instant death: small trip, vanish, scream). Walk and you catch yourself, with a text quip. Enemies avoid them and cannot enter\n- [ ] Boss: a Minotaur with a long-distance lantern light, even though it is blind, so you know when it is coming\n\n## Claude's suggestions (tick the ones you want)\n- [ ] Holes always have a visible lip and a draught sound, so a death never feels random\n\n## Done when\n- [ ] Holes are …"
     },
     {
-     "n": 129,
-     "title": "Crystal caves: new crystals, light puzzles and Mirror Rock",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/129",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-28T01:30:50Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "biome",
-      "mechanic"
-     ],
-     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #122, #126\n\n## Goal\nCrystal becomes the biome about light and sound puzzles.\n\n## Do (Dan's notes)\n\n### Look\n\n- [ ] Stone mixed with dull geode on floors and walls\n- [ ] Random crystals that reflect light worse than a crystal wall\n- [ ] Little crystals that act as wall torches\n- [ ] Crystal shards on the floor that act as gravel (shining gravel)\n- [ ] Frequent wall spikes that hurt. Blunt hexagonal or oblong crystals as safe decoration\n\n### Pieces\n\n- [ ] Crisscrossed crystal walls that work like grates and let light through\n- [ ] Crystal logs that roll and block\n- [ ] Crystal pillars that reflect light and can be shoved over to break with a large noise\n- [ ] A crystal beam from a crack in the ceiling, shoved to rotate, as part of a puzzle. Green to blue, shifting, and not regular light to enemies\n- [ ] A crystal …"
-    },
-    {
-     "n": 130,
-     "title": "Crystal caves: Shardshedder, Crystalline Likeness and the Sapphire Likeness boss",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/130",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-27T23:59:35Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "approved",
-      "creature",
-      "levels"
-     ],
-     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #129\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nCreatures that make you watch where you look and step.\n\n## Do (Dan's notes)\n- [ ] **Shardshedder:** passive, crystal-backed, never detects the player. Sheds glass every 4s. Walking or sprinting on glass hurts and removes that tile, then no glass damage for 5s. Sneaking is safe but still makes noise\n- [ ] **Crystalline Likeness:** a crystal Likeness. Fully still when seen or lit, and pushing does nothing. In the dark or unseen, it tries to bite from behind, appearing only 0.5s before. That is the only time it is animated\n- [ ] **Boss, Sapphire Likeness:** stalks you like Herobrine or an Enderman, moves off-screen to new places, pulls levers and uses items, so you have to adapt. Must be …"
-    },
-    {
      "n": 131,
      "title": "Flooded caves: puddles, cold air, mist, valves and rising water",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/131",
@@ -6434,7 +6405,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/141",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T07:41:42Z",
+     "updated": "2026-12-28T19:36:54Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6508,6 +6479,17 @@
       "documentation"
      ],
      "body": "**Part of** #102 · **Wave** Later\n\n## Goal\nNo personal name all over the issues. Asked for in the comments on #118.\n\n## Do (dev's notes)\n- [ ] New issues and docs say \"dev\"\n- [ ] The rule goes into this repository’s `CLAUDE.md` and the DDGD.io template\n- [ ] Reword open issues that use the name, keeping every tick and edit\n\n## Done when\n- [ ] No open issue or `CLAUDE.md` uses the name\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 150,
+     "title": "Diary: place the pages for the new level order",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/150",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T10:58:14Z",
+     "repo": "thetunnels.io",
+     "labels": [],
+     "body": "## What\nPlace the diary pages again, so that they follow the new order of levels and the two forks.\n\n## Why\nThe levels moved to a new order in #126 and #127, and each biome rebuild moves or renames more of them. Pages still sit where they were for the old order, so a diary can be read out of order.\n\n## When\nOnce every story level is in. Not biome by biome.\n\n## Rules\n- The parts of one creature's diary are met in order, on every way through the forks.\n- Part 1 is at or before the first level where the creature is a real danger.\n- A page in a branch is never the only place for something that the other branch needs.\n- The days in the text (\"Day 19\") match the new order.\n- Bosses: the diary says that they strike again fast and are more dangerous than the others.\n\n## Done when\n- [ ] Every page is checked against the final order\n- [ ] A check script fails when parts can be met out of order\n- …"
     }
    ],
    "status": "Active",
