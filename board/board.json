@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:41:14.759Z",
+ "updated": "2026-12-28T10:25:51.184Z",
  "total": 433,
  "games": [
   {
@@ -6185,12 +6185,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/124",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:50Z",
+     "updated": "2026-12-28T06:14:10Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic"
      ],
-     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #122\n\n## Goal\nSeven plants, built once and shared between biomes.\n\n## Do (Dan's notes)\n- [ ] **Glowcaps:** many more, everywhere, mostly in the Fungal Creep and the Underground Forest\n- [ ] **Mantrap Door:** a solid green bud as big as the player. Opens only if the player is feared or bleeding. Walk or sneak through and it bites and shoves you to either side, so sprint before it snaps shut. Mid-level challenge or alternative to a key door\n- [ ] **Verdantsmoker:** tall, pretty and vibrant. Touching it makes temporary green smoke that hides the view, makes the player cough and slows by 10%. This becomes the common smoke effect, shared with Nightsmog\n- [ ] **Wallcreeper:** spreads on walls as rot does on floors. Grabs and pulls the player to the wall. Sprinting for 1s breaks it. Lashes every 1.2s, up to 4 times, each …"
+     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #122\n\n## Goal\nSeven plants, built once and shared between biomes.\n\n## Do (Dan's notes)\n- [ ] **Glowcaps:** many more, everywhere, mostly in the Fungal Creep and the Underground Forest\n- [ ] **Mantrap Door:** a solid green bud as big as the player. Opens only if the player is feared or bleeding. Walk or sneak through and it bites and shoves you to either side, so sprint before it snaps shut. Mid-level challenge or alternative to a key door\n- [ ] **Verdantsmoker:** tall, pretty and vibrant. Touching it makes temporary green smoke that hides the view, makes the player cough and slows by 20%. This is the universal smoke effect. Exceptions: Nightsmog slows by 30%, eats torchlight and blocks the view; Wightsmog (#131) slows by 50%\n- [ ] **Wallcreeper:** spreads on walls as rot does on floors. Grabs and pulls the player to …"
     },
     {
      "n": 125,
@@ -6287,13 +6287,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/131",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:56Z",
+     "updated": "2026-12-28T06:21:51Z",
      "repo": "thetunnels.io",
      "labels": [
       "biome",
       "mechanic"
      ],
-     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #108, #122\n\n## Goal\nWater and cold change how you move through every level.\n\n## Do (Dan's notes)\n\n### Look\n\n- [ ] Speckling and barnacles, far sparser than rot\n- [ ] Water springs from walls into puddles and drips from ceilings\n- [ ] Rooms that will flood have porous walls with pouring water, so it looks intended (The Tide Hall)\n- [ ] Far more puddles, in contiguous sections\n\n### Hazards\n\n- [ ] **Cold air:** slows only the player, 5% at first, up to 25% over 20s, with voice quips. Affects whole rooms\n- [ ] **Cold Air Mist:** starts at deep water edges and in cold rooms, and spreads. Enemy eyes only show at 50% of the usual distance when you are not looking at them. The torch lights the mist up strongly but counts as slightly weaker\n- [ ] **Wightsmog:** rare silvery Nightsmog. Dims the torch and hides the view less, …"
+     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #108, #122\n\n## Goal\nWater and cold change how you move through every level.\n\n## Do (Dan's notes)\n\n### Look\n\n- [ ] Speckling and barnacles, far sparser than rot\n- [ ] Water springs from walls into puddles and drips from ceilings\n- [ ] Rooms that will flood have porous walls with pouring water, so it looks intended (The Tide Hall)\n- [ ] Far more puddles, in contiguous sections\n\n### Hazards\n\n- [ ] **Cold air:** slows only the player, 5% at first, up to 25% over 20s, with voice quips. Affects whole rooms\n- [ ] **Cold Air Mist:** starts at deep water edges and in cold rooms, and spreads. Enemy eyes only show at 50% of the usual distance when you are not looking at them. The torch lights the mist up strongly but counts as slightly weaker\n- [ ] **Wightsmog:** rare silvery Nightsmog. Hides the view less, does not grow, no …"
     },
     {
      "n": 132,
@@ -6434,7 +6434,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/141",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T01:12:09Z",
+     "updated": "2026-12-28T07:41:42Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
