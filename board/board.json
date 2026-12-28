@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T22:48:45.174Z",
- "total": 427,
+ "updated": "2026-12-28T02:41:14.759Z",
+ "total": 433,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5845,12 +5845,12 @@
     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/102",
     "status": null,
     "epic": true,
-    "updated": "2026-12-27T21:51:53Z",
+    "updated": "2026-12-28T01:30:47Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
-    "body": "> **Dan:** to approve a decision, tick one box per question in the issue and add the `approved` label. Nothing labelled `decision` starts before that.\n\nCollected from Dan's notes of 27 December 2026. Nothing here is built. The order is Claude's proposal.\n\n## Order\nFinish a wave before the next, and work down each list.\n\n### 1. Fixes and menus\nSafe to build now. None of it depends on level changes.\n\n- [ ] #103\n- [ ] #104 🔶 decision\n- [ ] #105\n- [ ] #106\n- [ ] #107\n- [ ] #108\n\n### 2. Core rules\nThese change how every level plays, so they come before any level is rebuilt or scored.\n\n- [ ] #109\n- [ ] #110\n- [ ] #111\n- [ ] #112\n- [ ] #113\n- [ ] #114\n- [ ] #115\n- [ ] #116 🔶 decision\n- [ ] #117 🔶 decision\n\n### 3. Tools and shared pieces\nTools and pieces the levels are built from. Otherwise each level would be built twice.\n\n- [ ] #120\n- [ ] #118 🔶 decision\n- [ ] #122\n- [ ] #121 🔶 decision …"
+    "body": "> **Dan:** to approve a decision, tick one box per question in the issue and add the `approved` label. Nothing labelled `decision` starts before that.\n\nCollected from Dan's notes of 27 December 2026. Nothing here is built. The order is Claude's proposal.\n\n## Order\nFinish a wave before the next, and work down each list.\n\n### 1. Fixes and menus\nSafe to build now. None of it depends on level changes.\n\n- [ ] #103\n- [ ] #104 🔶 decision\n- [ ] #105\n- [ ] #106\n- [ ] #107\n- [ ] #108\n\n### 2. Core rules\nThese change how every level plays, so they come before any level is rebuilt or scored.\n\n- [ ] #109\n- [ ] #110\n- [ ] #111\n- [ ] #112\n- [ ] #113\n- [ ] #114\n- [ ] #115\n- [ ] #116 🔶 decision\n- [ ] #117 🔶 decision\n- [ ] #145 (after #118)\n\n### 3. Tools and shared pieces\nTools and pieces the levels are built from. Otherwise each level would be built twice.\n\n- [ ] #120\n- [ ] #118 🔶 decision\n- [ ] #122 …"
    },
    "issues": [
     {
@@ -5911,7 +5911,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/104",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T22:26:44Z",
+     "updated": "2026-12-27T22:52:47Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6087,13 +6087,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/117",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:49:43Z",
+     "updated": "2026-12-27T22:53:13Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
-     "body": "**Part of** #102 · **Wave** 2. Core rules · **Depends on** #111, #112, #110\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nLevels are about as hard on a phone as on a laptop.\n\n## Do (Dan's notes)\n- [ ] Some 2.5 levels are easier on a laptop than they seemed on a phone\n- [ ] Possibly: enemies wait 0.5s before biting a phone player, so they have to get closer\n\n## Decide\n\n**How should phones be helped?**\n\n- [ ] 0.5s bite delay for phone players only **(recommended)**\n- [ ] Slightly slower enemies on phones\n- [ ] No change until the heatmap tool can compare\n\n## Claude's suggestions (tick the ones you want)\n- [ ] In 2-player, the delay belongs to the player being bitten, not to the room\n\n## Done when\n- [ ] Dan has played the same 3 levels on both devices\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words …"
+     "body": "**Part of** #102 · **Wave** 2. Core rules · **Depends on** #111, #112, #110\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nLevels are about as hard on a phone as on a laptop.\n\n## Do (Dan's notes)\n- [ ] Some 2.5 levels are easier on a laptop than they seemed on a phone\n- [ ] Possibly: enemies wait 0.5s before biting a phone player, so they have to get closer\n\n## Decide\n\n**How should phones be helped?**\n\n- [x] 0.5s bite delay for phone players only **(recommended)**\n- [ ] Slightly slower enemies on phones\n- [ ] No change until the heatmap tool can compare\n\n## Claude's suggestions (tick the ones you want)\n- [x] In 2-player, the delay belongs to the player being bitten, not to the room\n\n## Done when\n- [ ] Dan has played the same 3 levels on both devices\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words …"
     },
     {
      "n": 118,
@@ -6101,13 +6101,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/118",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:44Z",
+     "updated": "2026-12-27T22:52:11Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "tool"
      ],
-     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #109, #110, #111, #112\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nAny level gets a difficulty score and a picture of where the danger is.\n\nDesign: `difficulty-heatmap-design.pdf` in the project files. In a trial, letting the test bot play each level many times worked better than a formula, at about 0.7 seconds a play.\n\n## Do (Dan's notes)\n- [ ] Takes enemies, hazards, light, exits, goal items, paths, wandering, torch left, connected rooms and running out of things into account\n- [ ] Scores a whole level or a single room\n- [ ] Can compare laptop and phone rules\n- [ ] Runs on every rebuilt level, so each biome climbs steadily\n\n## Decide\n\n**What gets built first?**\n\n- [ ] The scorer and a page to draw a level, in The Tunnels …"
+     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #109, #110, #111, #112\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nAny level gets a difficulty score and a picture of where the danger is.\n\nDesign: `difficulty-heatmap-design.pdf` in the project files. In a trial, letting the test bot play each level many times worked better than a formula, at about 0.7 seconds a play.\n\n## Do (Dan's notes)\n- [ ] Takes enemies, hazards, light, exits, goal items, paths, wandering, torch left, connected rooms and running out of things into account\n- [ ] Scores a whole level or a single room\n- [ ] Can compare laptop and phone rules\n- [ ] Runs on every rebuilt level, so each biome climbs steadily\n\n## Decide\n\n**What gets built first?**\n\n- [x] The scorer and a page to draw a level, in The Tunnels …"
     },
     {
      "n": 119,
@@ -6115,14 +6115,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/119",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:45Z",
+     "updated": "2026-12-28T00:20:37Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "levels",
       "tool"
      ],
-     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #118\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nDan can place everything in a level by hand and see its heatmap.\n\n## Do (Dan's notes)\n- [ ] Place walls, objects, items, hazards and enemies\n- [ ] Show the heatmap over the level\n- [ ] A designer must beat the level before publishing it\n\n## Decide\n\n**Who is it for at first?**\n\n- [ ] Dan only: open, edit, play, save as a file **(recommended)**\n- [ ] All players, sharing by a copied code\n- [ ] All players, with levels stored online (needs a server)\n\n## Claude's suggestions (tick the ones you want)\n- [ ] Reads and writes the same rows as `data/levels.json`, so an edited level goes straight into the game\n- [ ] Warn when a level breaks the level rules\n\n## Done when\n- [ ] An existing level can be …"
+     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #118\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nDan can place everything in a level by hand and see its heatmap.\n\n## Do (Dan's notes)\n- [ ] Place walls, objects, items, hazards and enemies\n- [ ] Show the heatmap over the level\n- [ ] A designer must beat the level before publishing it\n\n## Decide\n\n**Who is it for at first?**\n\n- [ ] Dan only: open, edit, play, save as a file **(recommended)**\n- [x] All players, sharing by a copied code\n- [ ] All players, with levels stored online (needs a server)\n\n## Claude's suggestions (tick the ones you want)\n- [x] Reads and writes the same rows as `data/levels.json`, so an edited level goes straight into the game\n- [x] Warn when a level breaks the level rules\n\n## Done when\n- [ ] An existing level can be …"
     },
     {
      "n": 120,
@@ -6143,10 +6143,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/121",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:47Z",
+     "updated": "2026-12-27T23:00:52Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "levels",
       "mechanic"
      ],
@@ -6158,12 +6158,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/122",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:48Z",
+     "updated": "2026-12-28T01:30:49Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic"
      ],
-     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces\n\n## Goal\nThe pieces every biome needs are built once, before the levels.\n\n## Do (Dan's notes)\n\n### Walls\n\n- [ ] Today's cracked walls are renamed crumbling walls, and can be shoved\n- [ ] New cracked walls turn into crumbling walls when any explosion hits them (bad air, chemshroom or other). They are placed near either\n\n### Narrow passages\n\n- [ ] Very narrow gaps the player shimmies through: interact to enter, so no held item\n- [ ] Forced sneaking (slower, weaker torch) with a sideways shuffle animation\n- [ ] Enemies never go through\n\n### Switches\n\n- [ ] Puzzle buttons and levers appear more often, with a look for each biome\n\n## Done when\n- [ ] All three work in the level bot, so levels using them can be scored\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the same PR …"
+     "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces\n\n## Goal\nThe pieces every biome needs are built once, before the levels.\n\n## Do (Dan's notes)\n\n### Walls\n\n- [ ] Today's cracked walls are renamed crumbling walls, and can be shoved\n- [ ] New cracked walls turn into crumbling walls when any explosion hits them (bad air, chemshroom or other). They are placed near either\n\n- [ ] Cracked walls cannot be shoved. Only a blast or a heavy hit opens them\n- [ ] **Wall windows:** walls with holes in them. Light, sound and thrown things pass through, bodies do not\n\n### Mine cart\n\n- [ ] The cart can be sent back up its line\n\n### Narrow passages\n\n- [ ] Very narrow gaps the player shimmies through: interact to enter, so no held item\n- [ ] Forced sneaking (slower, weaker torch) with a sideways shuffle animation\n- [ ] Enemies never go through\n\n### Switches\n\n- [ ] Puzzle buttons and levers appear more …"
     },
     {
      "n": 123,
@@ -6198,27 +6198,28 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/125",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:51Z",
+     "updated": "2026-12-27T23:21:09Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "creature"
      ],
      "body": "**Part of** #102 · **Wave** 3. Tools and shared pieces · **Depends on** #109, #111\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nFour enemies that fill the gaps the Hound and Clicker changes leave.\n\n## Do (Dan's notes)\n- [ ] **Brightseeker:** hunts any light from a long distance and charges a player who has light. Deaf: the inverse of a Clicker. A lacewing crossed with a rhino beetle, scythe hands, flickering wings, flying in a curved praying mantis pose, straighter when it charges\n- [ ] **Giant Bat:** follows and eats Mothrits by the normal feeding and damage rules. Will not kill a Mothrit if a healthier one is in range, nor eat one if a player is in range. Good hearing, prefers players, mid speed, flies erratically. Sometimes sends a sound straight ahead that bounces off a wall or creature: if a creature, it …"
     },
     {
      "n": 126,
-     "title": "Level redesign: rebuild the five biomes in order",
+     "title": "Level plan and route: two forks, saves and level select",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/126",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:58Z",
+     "updated": "2026-12-28T01:49:38Z",
      "repo": "thetunnels.io",
      "labels": [
+      "question",
       "decision",
       "levels"
      ],
-     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #120, #122, #121, #118, the level bible\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nEvery level is themed, fair and scored, one biome at a time.\n\nPlan: `level-plan-v2.pdf` in the project files (34 levels, 1 and 2-player). The new level bible shows what is in each level today. #100 is a first cut with too few enemies: only its checks are kept.\n\n## Do (Dan's notes)\n\n### From Dan's 2.5 playthrough\n\n- [ ] The Relay: remove the failing lever near the end, which guards a bit that is not needed. Good level otherwise\n- [ ] The Long Wait: too many monsters, and too many Hounds near Weepers\n- [ ] The Black Damp: too many diary entries near the start\n- [ ] Coils: the Clicker is mean\n- [ ] The Mirror Gallery: keep the blend, a flare to scatter a …"
+     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #120, #122, #121, #118, the level bible\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nOne agreed level plan, and a story route that forks. The levels themselves are built in each biome’s own issue, so #136 and #137 no longer wait for the whole rebuild.\n\nPlan: `level-plan-v4.pdf` in the project files (67 levels, 1 and 2-player). It replaces the earlier plans and takes in the comments below. The level bible shows what is in each level today. #100 is a first cut with too few enemies: only its checks are kept.\n\n## Do (Dan's notes)\n\n### From Dan's 2.5 playthrough\n\n- [ ] The Relay: keep the failing lever, it is the way back through the gate (newer comment)\n- [ ] The Long Wait: too many monsters, and too many Hounds near Weepers\n- [ ] The Black …"
     },
     {
      "n": 127,
@@ -6257,7 +6258,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/129",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:54Z",
+     "updated": "2026-12-28T01:30:50Z",
      "repo": "thetunnels.io",
      "labels": [
       "biome",
@@ -6271,10 +6272,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/130",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:55Z",
+     "updated": "2026-12-27T23:59:35Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "creature",
       "levels"
      ],
@@ -6313,10 +6314,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/133",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:50:58Z",
+     "updated": "2026-12-28T00:00:34Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "levels"
      ],
      "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #131, #132, #112, #126\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nWater levels where the way through is the puzzle.\n\nLevel plan v2 moves The Winding Gear to the Mines, because it has no water today.\n\n## Do (Dan's notes)\n- [ ] **Rotten bridge:** enemies start on the other side and you trick them onto it. It holds one weight, not two, so some can be got rid of\n- [ ] At least one more rotten bridge level. It does not collapse if sneaked over\n- [ ] Use The Tide Hall's up and down idea at least once more\n- [ ] **Flooded cave level:** no monsters, twisting passages (not hard on Easy), very long water, air pockets, and surfacing in different areas to find keys\n- [ ] **The Winding Gear:** Clicker Hunters were too fast and close, the winch very …"
@@ -6342,15 +6343,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/135",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:46Z",
+     "updated": "2026-12-28T00:18:06Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "creature",
       "levels",
       "mechanic"
      ],
-     "body": "**Part of** #102 · **Wave** 5. New biomes · **Depends on** #122, #124\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA smell trap that makes calm creatures hunt you until you wash it off.\n\n## Do (Dan's notes)\n- [ ] A spraying plant, or something that sits on doorframes, gunks a player who comes near\n- [ ] Gunked, the player works like bait\n- [ ] Going into water washes it off\n- [ ] **Serpent level:** several Serpents plus odour, with enough water patches. The normally calm beasts become hunters\n- [ ] **Labyrinth level:** a long maze with a Minotaur that always knows where bait is. The player is gunked at the start. Like Patience, but a faster charger you keep avoiding\n\n## Decide\n\n**Is the labyrinth Minotaur the same creature as the Mines boss?**\n\n- [ ] Yes. It smells bait here and carries its lantern in both …"
+     "body": "**Part of** #102 · **Wave** 5. New biomes · **Depends on** #122, #124\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA smell trap that makes calm creatures hunt you until you wash it off.\n\n## Do (Dan's notes)\n- [ ] A spraying plant, or something that sits on doorframes, gunks a player who comes near\n- [ ] Gunked, the player works like bait\n- [ ] Going into water washes it off\n- [ ] **Serpent level:** several Serpents plus odour, with enough water patches. The normally calm beasts become hunters\n- [ ] **Labyrinth level:** a long maze with a Minotaur that always knows where bait is. The player is gunked at the start. Like Patience, but a faster charger you keep avoiding\n\n## Decide\n\n**Is the labyrinth Minotaur the same creature as the Mines boss?**\n\n- [x] Yes. It smells bait here and carries its lantern in both …"
     },
     {
      "n": 136,
@@ -6358,10 +6359,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/136",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:47Z",
+     "updated": "2026-12-28T01:30:51Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "creature",
       "biome",
       "levels"
@@ -6374,10 +6375,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/137",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:48Z",
+     "updated": "2026-12-28T01:30:53Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "creature",
       "biome",
       "levels"
@@ -6390,10 +6391,10 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/138",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:49Z",
+     "updated": "2026-12-28T00:17:44Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "levels",
       "mechanic"
      ],
@@ -6405,14 +6406,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/139",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:50Z",
+     "updated": "2026-12-28T00:17:48Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "biome",
       "levels"
      ],
-     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #116, #134\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nAn optional reward for finding the whole diary.\n\n## Do (Dan's notes)\n- [ ] Collecting every diary entry makes a charred entry findable\n- [ ] It allows a secret entrance to be opened inside the Blackstone Caves\n- [ ] The entrance can be found in the last level, but not opened without the puzzle button trick\n\n## Decide\n\n**What are the ruins about?**\n\n- [ ] A hard remix of every biome's puzzles, with few enemies **(recommended)**\n- [ ] New enemies of their own\n- [ ] Story and lore only, with no threats\n\n## Done when\n- [ ] 2-player slips do not count towards the full diary\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the …"
+     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #116, #134\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nAn optional reward for finding the whole diary.\n\n## Do (Dan's notes)\n- [ ] Collecting every diary entry makes a charred entry findable\n- [ ] It allows a secret entrance to be opened inside the Blackstone Caves\n- [ ] The entrance can be found in the last level, but not opened without the puzzle button trick\n\n## Decide\n\n**What are the ruins about?**\n\n- [x] A hard remix of every biome's puzzles, with few enemies **(recommended)**\n- [x] New enemies of their own\n- [ ] Story and lore only, with no threats\n\n## Done when\n- [ ] 2-player slips do not count towards the full diary\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the …"
     },
     {
      "n": 140,
@@ -6420,13 +6421,93 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/140",
      "status": null,
      "epic": false,
-     "updated": "2026-12-27T21:51:51Z",
+     "updated": "2026-12-28T00:25:12Z",
      "repo": "thetunnels.io",
      "labels": [
-      "enhancement",
-      "decision"
+      "wontfix"
      ],
      "body": "**Part of** #102 · **Wave** Later\n\n> **Dan:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA small mod that brings these creatures to RimWorld and points players to the game.\n\n## Do (Dan's notes)\n- [ ] Work out which content transfers well\n- [ ] Use it as marketing for the game\n\n## Decide\n\n**How big is the first version?**\n\n- [ ] 3 creatures and one event **(recommended)**\n- [ ] One creature, to learn the tools\n- [ ] A full set with an underground map\n\n## Claude's suggestions (tick the ones you want)\n- [ ] **Weeper:** only moves when no colonist is looking at it\n- [ ] **Likeness:** joins the colony as someone you already know\n- [ ] **Hoarder:** steals from stockpiles at night, and its lair holds the loot\n- [ ] **Nightsmog:** a dark cloud drawn to lamps\n- [ ] **Sondeclutch:** eggs that hatch if the base is noisy\n- [ ] …"
+    },
+    {
+     "n": 141,
+     "title": "Sound effects still to record with ElevenLabs",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/141",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:12:09Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "art and sound"
+     ],
+     "body": "**Part of** #102 · **Wave** not tied to the order\n\n## Goal\nEvery sound that is still made by code gets a recorded version from ElevenLabs.\n\n19 sounds are recorded today. The ones below are synthesised by `audio.js`, which stays as the fallback.\n\n## 1. Creature voices\nNo code needed: save the file and add a `voice.<name>` row to `data/audio.json`.\n\n- [ ] `snap` **Siltclaw**: a big claw closing under water, 2 or 3 snaps\n- [ ] `squelch` **Vigil**: something wet slowly turning over\n- [ ] `purr` **Phanthom**: a purr too low and slow for a cat\n- [ ] `snarl` **Angler**: a snarl through a throat full of water\n- [ ] `stretch` **Snatcher**: wet rubber stretching overhead\n- [ ] `shriek` **Ghoulcub**: ragged breathing between screams\n- [ ] `snort` **Warden**: a heavy breath through a skull, rumble under it\n- [ ] `mumble` **Hoarder**: counting its things under its breath\n- [ ] `skitter` **Weaver**: …"
+    },
+    {
+     "n": 143,
+     "title": "Traps: spike plates, rune door spikes and rune door bolts",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/143",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:30:42Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Part of** #102 · **Wave** 4. Rebuild the five biomes · **Depends on** #121, #137 for the needle\n\n## Goal\nThree new traps for the level rebuild. Asked for in the comments on #121.\n\n## Do (dev's notes)\n- [ ] **Spike plates:** safe while retracted. Standing on one makes an arming noise, and after 1s the spikes extend and hurt a player still there. They form lines, walls or grids, mostly in dark levels: Blackstone, or levels with Nightsmog\n- [ ] **Rune door spikes:** safe until a wrong combination is confirmed, then they extend at once, with no 1s delay. Placed to catch the player at the confirm stone. A bit harder than the bolt\n- [ ] **Rune door bolt:** a wrong combination fires a bolt from a hidden wall section, like a Razorback needle. Mid flight time from close by: hard to dodge, but possible\n- [ ] Rotating rune doors appear only in the Blackstone caves, and their hints are on objects …"
+    },
+    {
+     "n": 144,
+     "title": "Roguelike: one random rule per tier, shown at the start",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/144",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:30:43Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #138\n\n## Goal\nA later addition to the roguelike. Asked for in the comments on #138.\n\n## Do (dev's notes)\n- [ ] Each new tier adds one random rule, and the player sees it at the start of the tier\n\n## Done when\n- [ ] No rule can make a floor impossible to finish\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 145,
+     "title": "Phone test: play levels with touch input and a simulated player delay",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/145",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:30:43Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic",
+      "tool"
+     ],
+     "body": "**Part of** #102 · **Wave** 2. Core rules · **Depends on** #117, #118\n\n## Goal\nFind out how much harder phones are, and whether the 0.5s bite delay is right. Asked for in the comments on #117.\n\n## Do (dev's notes)\n- [ ] Run the heatmap bot with touch controls and a realistic player delay\n- [ ] Compare each level with the desktop result\n- [ ] Review the bite delay from #117 with those numbers\n\n## Done when\n- [ ] A table shows phone against desktop for every level\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 146,
+     "title": "Play data: send it to a server, with a privacy notice",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/146",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:30:44Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "**Part of** #102 · **Wave** Later · **Depends on** #118\n\n## Goal\nA future improvement to the heatmap tool. Asked for in the comments on #118.\n\n## Do (dev's notes)\n- [ ] Record level play data and send it to a server\n- [ ] Show a privacy notice, and send nothing before the player agrees\n\n## Done when\n- [ ] A player can say no and still play everything\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 147,
+     "title": "Say \"dev\" instead of a name in issues and instructions",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/147",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-28T01:30:45Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation"
+     ],
+     "body": "**Part of** #102 · **Wave** Later\n\n## Goal\nNo personal name all over the issues. Asked for in the comments on #118.\n\n## Do (dev's notes)\n- [ ] New issues and docs say \"dev\"\n- [ ] The rule goes into this repository’s `CLAUDE.md` and the DDGD.io template\n- [ ] Reword open issues that use the name, keeping every tick and edit\n\n## Done when\n- [ ] No open issue or `CLAUDE.md` uses the name\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
    ],
    "status": "Active",
