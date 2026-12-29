@@ -15,7 +15,7 @@
     el.id = 'ddgd-version';
     // Same rule as .github/scripts/stage.mjs: only 1.0.0+ (three numbers) is a full release.
       const v = String(m.version);
-      const shown = /^[1-9]\d*\.\d+\.\d+$/.test(v) || v.startsWith('0.') ? v : `0.${v}`;
+      const shown = /^[1-9]\d*\.\d+\.\d+$/.test(v) ? v : `0.${v}`;
       el.textContent = `${m.title} v${shown}`;
     el.style.cssText = [
       'position:fixed',
