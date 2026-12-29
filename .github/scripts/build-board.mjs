@@ -1,20 +1,20 @@
 // Builds board/board.json: every open issue across DanDoesGamedev, grouped by game.
 // Sources: the hub repo (games grouped by their "Game: <name>" label) and every public,
 // non-archived, non-template DanDoesGamedev repo (one repo = one game, titled from ddgd.json).
-// A game's column = its epic's "Status: ..." label (else the first status found, else Active),
-// except that Active means "in the hub carousel": live repos (ddgd.json status "live") and
-// games.static.json entries are always Active; anything else labelled Active shows as Planned.
+// Columns: a game in the hub carousel (repo ddgd.json status "live", or a games.static.json entry)
+// is Full release or Beta by its version (stage.mjs); a "wip" one is Alpha. Every other game takes
+// its epic's "Status: ..." label (else the first status found); no label or Active means Planned.
 // Games listed in games.static.json with an itch.io link are flagged `itch` (red on the board).
 // Run: GITHUB_TOKEN=... node .github/scripts/build-board.mjs
 // Local testing without org access: LOCAL_GH=1 BOARD_REPOS=a.io,b.io node ...  (uses the gh CLI)
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { isFullRelease, isPlaceholder } from './stage.mjs';
 
 const ORG = 'DanDoesGamedev';
 const HUB = `${ORG.toLowerCase()}.github.io`;
-// Columns, left to right. A game with no "Status: " label lands in DEFAULT_STATUS.
-const STATUSES = ['Meta', 'Active', 'Planned', 'Pending', 'Not planned'];
-const DEFAULT_STATUS = 'Active';
+// Columns, left to right (board/index.html has the same list).
+const STATUSES = ['Meta', 'Full release', 'Beta', 'Alpha', 'Planned', 'Pending', 'Not planned'];
 // Repos that are tools, not games: kept off the board.
 const EXCLUDE = new Set(['godot-offscreen-indicator-manager', 'Godot-Prototyping-Framework', 'godot-stat-manager']);
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'ddgd-board-sync' };
@@ -57,9 +57,8 @@ async function manifest(repo) {
 // "Great Train Defence" ~ "The Great Train Defence".
 const norm = t => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/^the\s+/, '').replace(/[^a-z0-9]/g, '');
 const statics = existsSync('games.static.json') ? JSON.parse(readFileSync('games.static.json', 'utf8')) : [];
-const staticKeys = new Map(statics.map(g => [norm(g.title), /itch\.io/.test(g.url || '')]));
-const liveRepos = new Set();
-
+const staticByKey = new Map(statics.map(g => [norm(g.title), g]));
+const manifests = new Map(); // repo name -> ddgd.json, for live and wip games
 // Plain-text preview for hover popups: drop HTML comments and migration footers, cap length.
 const excerpt = (body = '') => (body || '')
   .replace(/<!--[\s\S]*?-->/g, '')
@@ -79,10 +78,15 @@ const game = (key, init) => games.get(key) || games.set(key, { ...init, epic: nu
 
 for (const r of await repos()) {
   const issues = (await paged(`/repos/${ORG}/${r.name}/issues?state=open`)).filter(i => !i.pull_request);
-  if (!issues.length) continue;
   const m = r.name.toLowerCase() === HUB ? null : await manifest(r.name);
+  if (isPlaceholder(m)) continue;
+  const listed = m?.status === 'live' || m?.status === 'wip';
+  if (!issues.length && !listed) continue;
   const name = m ? m.title || r.name : null;
-  if (m?.status === 'live') liveRepos.add(r.name);
+  if (listed) {
+    manifests.set(r.name, m);
+    game(r.name, { name, repo: r.name, home: 'repo' }); // on the board even with no open issues
+  }
   for (const i of issues) {
     const labels = i.labels.map(l => l.name);
     const gameLabel = labels.find(n => n.startsWith('Game: '));
@@ -107,10 +111,15 @@ const have = new Set([...games.values()].map(g => norm(g.name)));
 for (const s of statics) if (!have.has(norm(s.title))) game(`static:${s.title}`, { name: s.title, repo: HUB, home: 'hub' });
 
 const out = [...games.values()].map(g => {
-  const labelled = g.epic?.status || g.issues.find(i => i.status)?.status || DEFAULT_STATUS;
-  const inCarousel = (g.home === 'repo' && liveRepos.has(g.repo)) || staticKeys.has(norm(g.name));
-  const status = inCarousel ? 'Active' : labelled === 'Active' ? 'Planned' : labelled;
-  return { ...g, status, itch: Boolean(staticKeys.get(norm(g.name))), issues: g.issues.sort((a, b) => a.n - b.n) };
+  const fixed = staticByKey.get(norm(g.name));
+  const listed = fixed || (g.home === 'repo' && manifests.get(g.repo));
+  const labelled = g.epic?.status || g.issues.find(i => i.status)?.status || 'Planned';
+  const status = !listed ? (labelled === 'Active' ? 'Planned' : labelled)
+    : listed.status === 'wip' ? 'Alpha'
+    : isFullRelease(listed.version) ? 'Full release' : 'Beta';
+  // "Status: Active" is no longer a column, so don't tag issues with it.
+  for (const i of [g.epic, ...g.issues]) if (i?.status === 'Active') i.status = null;
+  return { ...g, status, itch: /itch\.io/.test(fixed?.url || ''), issues: g.issues.sort((a, b) => a.n - b.n) };
 }).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' })); // alphabetical
 
 mkdirSync('board', { recursive: true });

@@ -15,16 +15,17 @@
     .board-head h1 { margin: 0; font-family: var(--font-display); font-size: var(--text-3xl); letter-spacing: 0.02em; }
     .board-meta { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--muted); }
     .board-tools { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-bottom: var(--s-3); }
-    .board-tools input, .board-tools button {
+    .board-tools input, .board-tools button, .col-filter button {
       font: inherit; font-size: var(--text-sm); color: var(--text); background: var(--bg-2);
       border: 1px solid var(--line); border-radius: var(--radius-ui); padding: 10px 12px; min-height: 44px; box-sizing: border-box;
     }
     .board-tools input { flex: 1 1 260px; max-width: 420px; }
-    .board-tools button { cursor: pointer; font-family: var(--font-mono); font-size: var(--label-size); letter-spacing: var(--label-track); text-transform: uppercase; }
-    .board-tools button[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); }
+    .board-tools button, .col-filter button { cursor: pointer; font-family: var(--font-mono); font-size: var(--label-size); letter-spacing: var(--label-track); text-transform: uppercase; }
+    .board-tools button[aria-pressed="true"], .col-filter button[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); }
+    .col-filter { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-bottom: var(--s-3); }
     :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
-    .cols { display: grid; grid-template-columns: repeat(5, minmax(216px, 1fr)); gap: var(--s-2); overflow-x: auto; align-items: start; }
+    .cols { display: grid; grid-template-columns: repeat(var(--n, 6), minmax(216px, 1fr)); gap: var(--s-2); overflow-x: auto; align-items: start; }
     .col { border-top: 2px solid var(--line-strong); padding-top: var(--s-1); min-width: 0; }
     .col[data-status="Meta"] { border-top-color: var(--cyan); }
     .col h2 { display: flex; justify-content: space-between; margin: 0 0 var(--s-2); font-family: var(--font-mono); font-size: var(--label-size);
@@ -70,7 +71,7 @@
     .tip .t-body { white-space: pre-wrap; color: var(--muted); margin: 0; font-family: inherit; }
     .tip .t-body b { color: var(--text); }
     @media (prefers-reduced-motion: no-preference) { .tip { transition: opacity 120ms; } }
-    @media (max-width: 720px) { .cols { grid-template-columns: repeat(5, 82vw); scroll-snap-type: x mandatory; } .col { scroll-snap-align: start; } }
+    @media (max-width: 720px) { .cols { grid-template-columns: repeat(var(--n, 6), 82vw); scroll-snap-type: x mandatory; } .col { scroll-snap-align: start; } }
   </style>
 </head>
 
@@ -92,8 +93,9 @@
     <button id="expand" type="button">Expand all</button>
     <button id="own" type="button" aria-pressed="false">Filter repos</button>
   </div>
+  <div class="col-filter" id="colFilter" role="group" aria-label="Columns shown"></div>
   <div class="cols" id="cols"></div>
-  <p class="board-note">Column = the game's epic status label, except Active, which means "in the hub carousel" (live repos and itch.io releases); other games labelled Active show under Planned. Red = itch.io release, orange = own repo. Hover or focus an issue for a preview. Rebuilt every 15 minutes and on hub issue changes by the Sync board workflow.</p>
+  <p class="board-note">Full release, Beta and Alpha follow each game's own settings: Full release and Beta are in the hub carousel, Alpha is under Upcoming games. The other columns follow the game's epic status label. Red = itch.io release, orange = own repo. Hover or focus an issue for a preview. Rebuilt every 15 minutes and on hub issue changes by the Sync board workflow.</p>
   <div class="tip" id="tip" role="tooltip" hidden></div>
 </main>
 
@@ -101,7 +103,7 @@
 
 <script type="module">
 const ORG = 'DanDoesGamedev';
-const COLS = ['Meta', 'Active', 'Planned', 'Pending', 'Not planned'];
+const COLS = ['Meta', 'Full release', 'Beta', 'Alpha', 'Planned', 'Pending', 'Not planned'];
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ago = iso => { const h = Math.round((Date.now() - Date.parse(iso)) / 36e5); return h < 1 ? 'under an hour ago' : h < 48 ? `${h}h ago` : `${Math.round(h / 24)}d ago`; };
@@ -111,6 +113,8 @@ const store = { get: k => { try { return localStorage.getItem(k); } catch { retu
 let data, ownOnly = false;
 const openKeys = new Set(JSON.parse(store.get('ddgd-board-open') || '[]'));
 const keyOf = g => `${g.repo}#${g.epic ? g.epic.n : g.name}`;
+// Hidden columns are stored, so Meta starts off and a choice is remembered.
+const hidden = new Set(JSON.parse(store.get('ddgd-board-hidden') || '["Meta"]'));
 const byKey = new Map();
 const issueByUrl = new Map();
 
@@ -123,7 +127,9 @@ const issueRow = (i, gameStatus) => {
 function render() {
   const q = $('#q').value.trim().toLowerCase();
   byKey.clear();
-  $('#cols').innerHTML = COLS.map(status => {
+  const shown = COLS.filter(c => !hidden.has(c));
+  $('#cols').style.setProperty('--n', shown.length || 1);
+  $('#cols').innerHTML = shown.map(status => {
     const games = data.games.filter(g => g.status === status && (!ownOnly || g.home === 'repo')).map(g => {
       const all = [g.epic, ...g.issues].filter(Boolean);
       const hit = !q || g.name.toLowerCase().includes(q) ? all : all.filter(i => i.title.toLowerCase().includes(q));
@@ -143,6 +149,18 @@ function render() {
   }).join('');
   syncExpandLabel();
 }
+
+/* ---------- column filter ---------- */
+$('#colFilter').innerHTML = COLS.map(c => `<button type="button" data-col="${c}" aria-pressed="${!hidden.has(c)}">${c}</button>`).join('');
+$('#colFilter').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const c = b.dataset.col;
+  hidden.has(c) ? hidden.delete(c) : hidden.add(c);
+  b.setAttribute('aria-pressed', !hidden.has(c));
+  store.set('ddgd-board-hidden', JSON.stringify([...hidden]));
+  hideTip();
+  if (data) render();
+});
 
 /* ---------- open / close memory ---------- */
 $('#cols').addEventListener('toggle', e => {

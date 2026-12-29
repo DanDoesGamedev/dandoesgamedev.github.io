@@ -140,6 +140,14 @@ body.no-circuit::before { display: none; }
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.deck-info .deck-ver {
+  margin-top: 4px;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--faint);
+  white-space: nowrap;
+}
 .deck-info .deck-detail {
   margin-top: var(--s-1);
   font-size: var(--text-sm);
@@ -288,7 +296,7 @@ body.no-circuit::before { display: none; }
 .deck-art.is-alt.is-shown { opacity: 1; }
 .backdrop-layer.is-shot { transition: opacity 1.4s var(--ease-out), transform 6s linear; }
 
-/* In-development strip: a slow ticker of wip games at the foot of the page */
+/* Upcoming games strip: a slow ticker of wip games at the foot of the page */
 .wip-strip {
   display: flex; align-items: center; gap: var(--s-2);
   margin: var(--s-4) auto 0; padding: 10px var(--gutter);

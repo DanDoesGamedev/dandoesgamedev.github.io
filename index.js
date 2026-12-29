@@ -565,7 +565,7 @@
   nav.addEventListener('toggle', () => { if (nav.open) grid.scrollTop = 0; });
 })();
 
-/* In-development strip: clone the items once so the scroll can wrap without a gap.
+/* Upcoming games strip: clone the items once so the scroll can wrap without a gap.
    Clones are hidden from assistive tech and the tab order.
    Auto-advances ~40px/s (not with reduced motion); pauses on hover, focus and drag.
    Mouse drag, horizontal wheel/touchpad and touch swipe all scroll it. */
