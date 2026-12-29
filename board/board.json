@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T03:36:03.267Z",
- "total": 451,
+ "updated": "2026-12-29T19:12:57.251Z",
+ "total": 459,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5854,26 +5854,12 @@
    },
    "issues": [
     {
-     "n": 101,
-     "title": "Record Liam and Alice as the second intro and ending voices",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/101",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-27T22:23:10Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "approved",
-      "art and sound"
-     ],
-     "body": "The intro and ending are voiced by George (broad build) and Lily (slim build), shipped in 2.5 (#93). When a partner has the same build as the player, which always happens in one-player, both hikers currently speak in the same voice. They should use a second voice: Liam (broad) or Alice (slim).\n\n**Not recorded** because ElevenLabs' free plan was busy on every attempt.\n\n**To do**\n- Record the partner's 9 lines (`i1a i2a i3b i4a i6a i7b o2b o3b o5b` in `data/text.json` under `cinema.lines`) with Liam `TX3LPaxmHKxFdv7VOQHJ` and Alice `Xb7hH8MSUJpSbSDYk0k2`, model `eleven_v4`, about 500 credits per voice.\n- Save one file per line as `assets/audio/voice/<id>-m2.mp3` (Liam) and `<id>-f2.mp3` (Alice).\n- In `data/cinematics.json`, add `\"m2\"` and `\"f2\"` to each of those lines' `voice`. `cinema.js` already picks them.\n- Add Liam and Alice to the credits (`CREDITS.md`, `README.md`).\n- Run `node …"
-    },
-    {
      "n": 138,
      "title": "Roguelike mode: endless tiers through the biomes, replacing Endless",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/138",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T00:50:36Z",
+     "updated": "2026-12-29T16:49:14Z",
      "repo": "thetunnels.io",
      "labels": [
       "approved",
@@ -5888,7 +5874,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/139",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T23:04:42Z",
+     "updated": "2026-12-29T16:49:13Z",
      "repo": "thetunnels.io",
      "labels": [
       "approved",
@@ -5911,46 +5897,18 @@
      "body": "**Part of** #102 · **Wave** Later\n\n> **The dev:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA small mod that brings these creatures to RimWorld and points players to the game.\n\n## Do (The dev's notes)\n- [ ] Work out which content transfers well\n- [ ] Use it as marketing for the game\n\n## Decide\n\n**How big is the first version?**\n\n- [ ] 3 creatures and one event **(recommended)**\n- [ ] One creature, to learn the tools\n- [ ] A full set with an underground map\n\n## Claude's suggestions (tick the ones you want)\n- [ ] **Weeper:** only moves when no colonist is looking at it\n- [ ] **Likeness:** joins the colony as someone you already know\n- [ ] **Hoarder:** steals from stockpiles at night, and its lair holds the loot\n- [ ] **Nightsmog:** a dark cloud drawn to lamps\n- [ ] **Sondeclutch:** eggs that hatch if the base is noisy\n- [ …"
     },
     {
-     "n": 141,
-     "title": "Sound effects still to record with ElevenLabs",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/141",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-28T19:36:54Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "art and sound"
-     ],
-     "body": "**Part of** #102 · **Wave** not tied to the order\n\n## Goal\nEvery sound that is still made by code gets a recorded version from ElevenLabs.\n\n19 sounds are recorded today. The ones below are synthesised by `audio.js`, which stays as the fallback.\n\n## 1. Creature voices\nNo code needed: save the file and add a `voice.<name>` row to `data/audio.json`.\n\n- [ ] `snap` **Siltclaw**: a big claw closing under water, 2 or 3 snaps\n- [ ] `squelch` **Vigil**: something wet slowly turning over\n- [ ] `purr` **Phanthom**: a purr too low and slow for a cat\n- [ ] `snarl` **Angler**: a snarl through a throat full of water\n- [ ] `stretch` **Snatcher**: wet rubber stretching overhead\n- [ ] `shriek` **Ghoulcub**: ragged breathing between screams\n- [ ] `snort` **Warden**: a heavy breath through a skull, rumble under it\n- [ ] `mumble` **Hoarder**: counting its things under its breath\n- [ ] `skitter` **Weaver**: …"
-    },
-    {
      "n": 144,
      "title": "Roguelike: one random rule per tier, shown at the start",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/144",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T01:30:43Z",
+     "updated": "2026-12-29T16:49:12Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
       "mechanic"
      ],
      "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #138\n\n## Goal\nA later addition to the roguelike. Asked for in the comments on #138.\n\n## Do (dev's notes)\n- [ ] Each new tier adds one random rule, and the player sees it at the start of the tier\n\n## Done when\n- [ ] No rule can make a floor impossible to finish\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
-    },
-    {
-     "n": 145,
-     "title": "Phone test: play levels with touch input and a simulated player delay",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/145",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-29T00:41:32Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "mechanic",
-      "tool",
-      "awaiting playtest"
-     ],
-     "body": "**Part of** #102 · **Wave** 2. Core rules · **Depends on** #117, #118\n\n## Goal\nFind out how much harder phones are, and whether the 0.5s bite delay is right. Asked for in the comments on #117.\n\n## Do (dev's notes)\n- [ ] Run the heatmap bot with touch controls and a realistic player delay\n- [ ] Compare each level with the desktop result\n- [ ] Review the bite delay from #117 with those numbers\n\n## Done when\n- [ ] A table shows phone against desktop for every level\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 146,
@@ -5977,17 +5935,6 @@
       "documentation"
      ],
      "body": "**Part of** #102 · **Wave** Later\n\n## Goal\nNo personal name all over the issues. Asked for in the comments on #118.\n\n## Do (dev's notes)\n- [ ] New issues and docs say \"dev\"\n- [ ] The rule goes into this repository’s `CLAUDE.md` and the DDGD.io template\n- [ ] Reword open issues that use the name, keeping every tick and edit\n\n## Done when\n- [ ] No open issue or `CLAUDE.md` uses the name\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
-    },
-    {
-     "n": 150,
-     "title": "Diary: place the pages for the new level order",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/150",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-28T10:58:14Z",
-     "repo": "thetunnels.io",
-     "labels": [],
-     "body": "## What\nPlace the diary pages again, so that they follow the new order of levels and the two forks.\n\n## Why\nThe levels moved to a new order in #126 and #127, and each biome rebuild moves or renames more of them. Pages still sit where they were for the old order, so a diary can be read out of order.\n\n## When\nOnce every story level is in. Not biome by biome.\n\n## Rules\n- The parts of one creature's diary are met in order, on every way through the forks.\n- Part 1 is at or before the first level where the creature is a real danger.\n- A page in a branch is never the only place for something that the other branch needs.\n- The days in the text (\"Day 19\") match the new order.\n- Bosses: the diary says that they strike again fast and are more dangerous than the others.\n\n## Done when\n- [ ] Every page is checked against the final order\n- [ ] A check script fails when parts can be met out of order\n- …"
     },
     {
      "n": 157,
@@ -6080,19 +6027,6 @@
      "body": "**Follows** #134, #143, #121 · **Wave** 4. Rebuild the five biomes\n\n## Goal\nPlay the Blackstone caves through to the end, on a phone and a computer. Built in #166, #167 and #168. Only the test bot has played them.\n\n## Check\n- [ ] Spike plates and the rune door bolt can be dodged on a phone\n- [ ] Rune door hints on objects can be found and read\n- [ ] Bone cairns and skull fetishes feel frightening, not just annoying\n- [ ] The Lair: the Jabberwocky gets ahead of you, and breaks doors and grates\n- [ ] The Lair: each step is clear without help, and dying late does not feel cruel (solved steps are not kept)\n- [ ] The Lair is finishable in 2-player\n- [ ] Difficulty: note any level that is much harder or easier than its neighbours\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
-     "n": 170,
-     "title": "Blackstone: introduce the Snatcher",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/170",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-29T02:42:32Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "levels"
-     ],
-     "body": "**Follows** #134\n\n## Goal\nLevel plan v4 puts Snatchers in three Blackstone levels. They were left out: a player who came through the flooded cave has never met one, and there was no level where it could be met alone.\n\n## Do\n- [ ] Decide where the Snatcher is first met alone, with its diary page before it\n- [ ] Put it in the Blackstone levels the plan names\n- [ ] Levels still pass the difficulty and pacing checks\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
-    },
-    {
      "n": 173,
      "title": "Bug: footsteps sound and make noise when you are not moving",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/173",
@@ -6167,7 +6101,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/178",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:18Z",
+     "updated": "2026-12-29T16:49:12Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6195,7 +6129,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/180",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:20Z",
+     "updated": "2026-12-29T16:49:11Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
@@ -6222,7 +6156,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/182",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:21Z",
+     "updated": "2026-12-29T16:49:10Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6249,7 +6183,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/184",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:22Z",
+     "updated": "2026-12-29T16:49:09Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6276,7 +6210,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/186",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:24Z",
+     "updated": "2026-12-29T16:49:09Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic"
@@ -6289,7 +6223,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/187",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:25Z",
+     "updated": "2026-12-29T16:49:08Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6425,7 +6359,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/197",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:31Z",
+     "updated": "2026-12-29T16:49:07Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6439,7 +6373,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/198",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:32Z",
+     "updated": "2026-12-29T16:49:06Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6479,7 +6413,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/201",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:34Z",
+     "updated": "2026-12-29T16:49:06Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6493,7 +6427,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/202",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:35Z",
+     "updated": "2026-12-29T16:49:05Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6506,7 +6440,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/203",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:35Z",
+     "updated": "2026-12-29T16:49:04Z",
      "repo": "thetunnels.io",
      "labels": [
       "ui",
@@ -6520,7 +6454,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/204",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:36Z",
+     "updated": "2026-12-29T16:49:04Z",
      "repo": "thetunnels.io",
      "labels": [
       "biome",
@@ -6617,7 +6551,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/212",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:20:43Z",
+     "updated": "2026-12-29T16:49:03Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6631,7 +6565,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/213",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:09:52Z",
+     "updated": "2026-12-29T16:49:02Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature"
@@ -6644,7 +6578,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/214",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:22:38Z",
+     "updated": "2026-12-29T16:49:02Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6658,7 +6592,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/215",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:09:53Z",
+     "updated": "2026-12-29T16:49:01Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6671,7 +6605,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/216",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:09:54Z",
+     "updated": "2026-12-29T16:49:00Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6726,13 +6660,187 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/220",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:22:37Z",
+     "updated": "2026-12-29T16:48:59Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
       "mechanic"
      ],
      "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] A sondeclutch that is set off spews a Chokesmog\n- [ ] It is a living smog that grows quickly and dies after 10 s\n- [ ] Staying inside for 2 s hurts you; leaving sooner costs nothing\n- [ ] Diary pages, Library entry and its own sound\n- [ ] Times are in data, not code\n\n## Done when\n- [ ] A test covers 1.9 s inside (no damage) and 2 s (damage), and the cloud gone at 10 s\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nWhen a clutch may also hatch Sondegarmr is in #214.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 223,
+     "title": "Playtest: diary order on both forks, and the Snatcher",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/223",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T15:54:29Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "awaiting playtest"
+     ],
+     "body": "**Follows** #150, #170\n\n## Check\n- [ ] Play each side of both forks: diary pages read in a sensible order\n- [ ] A later page that brings earlier ones with it is not confusing\n- [ ] The Rotten Span: the Snatcher is readable when first met, on a phone and a computer\n- [ ] Cold Lights and The Lanterns are not too hard with it\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 226,
+     "title": "Playtest: listen to the sounds, the sound test and settings export/import",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/226",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T17:02:30Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "awaiting playtest"
+     ],
+     "body": "**Follows** #141, #101 (PR #225)\n\nNobody has listened to these yet.\n\n## Check\n- [ ] Settings > Sound > Sound test: each row plays the right thing and nothing is harsh\n- [ ] Volume balance in a level: effects, creature calls, ambience, voices\n- [ ] A row's slider changes only that sound, and the group slider still applies on top\n- [ ] Warden footsteps and charge are readable, and the cave echo suits open and tight places\n- [ ] Story voices fit both player voices, intro and ending\n- [ ] Export settings on one device and import them on another (phone and computer)\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 228,
+     "title": "Move code into folders by what it does",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/228",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:22Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "## Goal\n52 code files sit side by side in the root, so the list does not tell you whether a file is a rule, a monster, drawing or a menu.\n\n**Depends on:** dandoesgamedev/ddgd.io#41\n\n## Do\n- [ ] Move the code into `src/core`, `src/monsters`, `src/hazards`, `src/view`, `src/ui`, `src/app` and `tools/`, using `git mv`\n- [ ] Rewrite imports and the script tags in `index.html`, `editor.html` and `heat.html` (the pages stay in the root)\n- [ ] Fix the checks that open code files by name: `scripts/check-data.mjs`, `check-cinema.mjs`, `check-library.mjs`\n- [ ] Stylesheets into `styles/` (check the `url()` paths; not tried yet)\n\n## Done when\n- [ ] No `.js` file left in the root\n- [ ] All tests pass, level tests included\n- [ ] The game, editor and heat map pages open and play, on desktop and by touch at 390×844\n\nA trial on a copy of version 2.8 moved all 52 files (187 references rewritten). Quick …"
+    },
+    {
+     "n": 229,
+     "title": "Format all code and add the linter",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/229",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:24Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "## Goal\nLines are packed (the longest is 2,075 characters), so the code cannot be read at a glance.\n\n**Depends on:** dandoesgamedev/ddgd.io#42, #228\n\n## Do\n- [ ] Copy the Prettier and ESLint settings from the template into this repo (line width 160)\n- [ ] One commit that only formats, listed in `.git-blame-ignore-revs`\n- [ ] Fix the linter findings in a second commit (28 in the trial, 26 of them unused names)\n\n## Done when\n- [ ] Formatter and linter pass in CI\n- [ ] All tests pass\n\nExpect about four times as many lines (7,147 to about 29,400 in the trial).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 230,
+     "title": "Split sim.js by job",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/230",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:25Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "## Goal\n`sim.js` is almost entirely one function (`createSim`). Movement, hurting, items, levers, water, carts, gas, monster thinking and level loading all share its variables.\n\n**Depends on:** #229\n\n## Do\n- [ ] Give the shared state one clearly named object that is handed to each part\n- [ ] Split by job: level loading, movement, damage, items, devices, water, carts and gas, monster stepping\n- [ ] Change no behaviour\n\n## Done when\n- [ ] No file in `src/core` over about 500 lines\n- [ ] All tests pass\n- [ ] Playtest issue raised\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 231,
+     "title": "One file per monster behaviour, each registering itself",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/231",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:26Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "tool"
+     ],
+     "body": "## Goal\nA new behaviour touches the trait list, one of several mind files or `sim.js`, the `MINDS` list and one-off checks. Nothing tells you all the places.\n\n**Depends on:** #230\n\n## Do\n- [ ] One file per behaviour in `src/monsters`, named after its trait\n- [ ] Each file adds itself to one register; remove the hand-written `MINDS` list and move one-off trait checks into the behaviour\n- [ ] Keep the order in which behaviours win over each other, written in one place\n\n## Done when\n- [ ] Adding a behaviour means one new file and its data rows\n- [ ] All tests pass\n- [ ] Playtest issue raised\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 232,
+     "title": "Split the drawing files by what they draw",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/232",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:28Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "## Goal\n`iso.js`, `render.js` and `iso-world.js` each draw many unrelated things, and `iso-world.js` and its four helpers import each other in a circle.\n\n**Depends on:** #229\n\n## Do\n- [ ] Split by thing drawn (cave, creatures, objects, effects)\n- [ ] Move the shared shape helpers into their own file to break the circle\n\n## Done when\n- [ ] No file in `src/view` over about 500 lines and no import circle\n- [ ] Both views look the same on desktop and at 390×844\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 233,
+     "title": "Keep each level in its own file, following one template",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/233",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:29Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "tool"
+     ],
+     "body": "## Goal\n`data/levels.json` is 278 KB, over half of all the data. A level is slow to find, and two people editing levels collide. `levels.json` should read separate level files from a level directory, each following the same template.\n\n**Depends on:** #228\n\n## Do\n- [ ] One file per level in `data/levels/`; `levels.json` only lists them, in order\n- [ ] A level template file showing every field, and a check that each level follows it\n- [ ] Update `content.js`, the editor, the checks and `level-fingerprint.mjs`\n\n## Done when\n- [ ] Levels load and play in the same order\n- [ ] All tests pass\n\n**Decided by the dev.**\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 234,
+     "title": "Give levels a permanent id so renaming keeps progress",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/234",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:30Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "levels"
+     ],
+     "body": "## Goal\nSaves, diary pages, level order and best times find a level by `name`, so renaming one can silently lose progress.\n\n**Depends on:** #233\n\n## Do\n- [ ] Give each level a key that is separate from its displayed name, and use it wherever `name` is used to find a level\n- [ ] Read old saves by name and convert them\n\n## Done when\n- [ ] Renaming a level keeps saves, diary and times\n- [ ] A test covers an old save\n\n**Decided by the dev:** the key must differ from the level's actual name.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 235,
+     "title": "Two-player: fail a test when new state is not sent to the second player",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/235",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:32Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "tool"
+     ],
+     "body": "## Goal\n`coop.js` lists by hand every value sent to the second player. Forget one and the second player never sees it, with no test to say so.\n\n**Depends on:** #230\n\n## Do\n- [ ] Declare each sent value where the value is made\n- [ ] Add a test that fails when a value is neither sent nor marked as host-only\n\n## Done when\n- [ ] A forgotten value fails a test\n- [ ] Two-player playtest issue raised\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 236,
+     "title": "Bring README and CLAUDE.md up to date, with \"how to add\" steps",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/236",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:33Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation"
+     ],
+     "body": "## Goal\nThe README says 52 story levels (there are 67). `CLAUDE.md` names `art/art.json`, `art/modules/` and `validate-art.mjs`, which this repo does not have.\n\n**Depends on:** #231, #233\n\n## Do\n- [ ] A full pass over the README and `CLAUDE.md`, not only the known errors\n- [ ] Add step-by-step \"how to add\" a level, monster, behaviour, item, hazard, screen and sound\n\n## Done when\n- [ ] Every path named exists\n\nThe check that keeps them up to date is #238.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 237,
+     "title": "Remove unused settings and make the game run without outside files",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/237",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:34Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "tool"
+     ],
+     "body": "## Goal\nThe settings `tileSize` and `accent` are read by nothing. The menu and version scripts come from the hub site, so a local run shows two not-found errors. A game should work on its own.\n\n## Do\n- [ ] Remove the two settings\n- [ ] Keep a copy of `ddgd-menu.js` and `ddgd-version.js` in the game and load those, so nothing outside the repo is needed to run it\n\n## Done when\n- [ ] A local run shows no errors\n- [ ] The game runs complete with no outside files, and Quit still returns to the hub when there is one\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 238,
+     "title": "Check that README and CLAUDE.md stay up to date",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/238",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T18:30:18Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool"
+     ],
+     "body": "## Goal\nThe README and `CLAUDE.md` drifted from the code without anything noticing.\n\n**Depends on:** #236\n\n## Do\n- [ ] A check that fails when a file or folder named in either document does not exist\n- [ ] The same check for counts the documents state (levels, creatures): read them from `data/`\n- [ ] A check that fails when a code folder or data file is not described\n- [ ] Run it with the quick tests; add it to the DDGD.io template\n\n## Done when\n- [ ] A renamed file or a wrong count fails CI\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
    ],
    "status": "Active",
