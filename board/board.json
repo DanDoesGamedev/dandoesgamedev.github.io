@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T19:12:57.251Z",
- "total": 459,
+ "updated": "2026-12-30T00:44:11.670Z",
+ "total": 499,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5840,26 +5840,26 @@
    "repo": "thetunnels.io",
    "home": "repo",
    "epic": {
-    "n": 102,
-    "title": "[Plan] Implementation order after 2.5",
-    "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/102",
+    "n": 276,
+    "title": "[2.9–2.12] Epic: playtest patch, restructure, biome layouts",
+    "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
     "status": null,
     "epic": true,
-    "updated": "2026-12-29T02:42:36Z",
+    "updated": "2026-12-30T00:03:18Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
-    "body": "> **The dev:** to approve a decision, tick one box per question in the issue and add the `approved` label. Nothing labelled `decision` starts before that.\n\nCollected from the dev's notes of 27 December 2026. Nothing here is built. The order is Claude's proposal.\n\n## Order\nFinish a wave before the next, and work down each list.\n\n### 1. Fixes and menus\nSafe to build now. None of it depends on level changes.\n\n- [x] #103\n- [ ] #104 🔶 decision\n- [x] #105\n- [x] #106\n- [x] #107\n- [x] #108\n\n### 2. Core rules\nThese change how every level plays, so they come before any level is rebuilt or scored.\n\n- [x] #109\n- [x] #110\n- [x] #111\n- [x] #112\n- [x] #113\n- [x] #114\n- [x] #115\n- [ ] #116 🔶 decision\n- [ ] #117 🔶 decision\n- [ ] #145 (after #118)\n\n### 3. Tools and shared pieces\nTools and pieces the levels are built from. Otherwise each level would be built twice.\n\n- [x] #120\n- [x] #118 🔶 decision\n- …"
+    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #205, #254 |\n| 2.11 | #243, #246, #249, #250, #251, #255 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209\n- [ ] #205 (decision)\n\n### Smogs and air\n- [ ] #239\n- [ ] #220\n- [ ] #240 (after #239, #220)\n- [ ] #256\n- [ ] #257\n- [ ] …"
    },
    "issues": [
     {
      "n": 138,
-     "title": "Roguelike mode: endless tiers through the biomes, replacing Endless",
+     "title": "[3.0] Roguelike mode: endless tiers through the biomes, replacing Endless",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/138",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:14Z",
+     "updated": "2026-12-29T23:29:31Z",
      "repo": "thetunnels.io",
      "labels": [
       "approved",
@@ -5870,11 +5870,11 @@
     },
     {
      "n": 139,
-     "title": "Secret biome: the Obsidian Ruins",
+     "title": "[2.13] Secret biome: the Obsidian Ruins",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/139",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:13Z",
+     "updated": "2026-12-29T23:32:26Z",
      "repo": "thetunnels.io",
      "labels": [
       "approved",
@@ -5885,11 +5885,11 @@
     },
     {
      "n": 140,
-     "title": "RimWorld mod: The Tunnels as an Anomaly threat",
+     "title": "[Later] RimWorld mod: The Tunnels as an Anomaly threat",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/140",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T23:04:41Z",
+     "updated": "2026-12-29T23:29:36Z",
      "repo": "thetunnels.io",
      "labels": [
       "wontfix"
@@ -5898,11 +5898,11 @@
     },
     {
      "n": 144,
-     "title": "Roguelike: one random rule per tier, shown at the start",
+     "title": "[3.0] Roguelike: one random rule per tier, shown at the start",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/144",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:12Z",
+     "updated": "2026-12-29T23:56:22Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -5912,11 +5912,11 @@
     },
     {
      "n": 146,
-     "title": "Play data: send it to a server, with a privacy notice",
+     "title": "[Later] Play data: send it to a server, with a privacy notice",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/146",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T01:30:44Z",
+     "updated": "2026-12-29T23:29:35Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
@@ -5925,11 +5925,11 @@
     },
     {
      "n": 147,
-     "title": "Say \"dev\" instead of a name in issues and instructions",
+     "title": "[Later] Say \"dev\" instead of a name in issues and instructions",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/147",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T01:30:45Z",
+     "updated": "2026-12-29T23:29:33Z",
      "repo": "thetunnels.io",
      "labels": [
       "documentation"
@@ -5938,11 +5938,11 @@
     },
     {
      "n": 157,
-     "title": "Endless: far fewer monsters",
+     "title": "[3.0] Endless: far fewer monsters",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/157",
      "status": null,
      "epic": false,
-     "updated": "2026-12-28T23:04:37Z",
+     "updated": "2026-12-29T23:38:13Z",
      "repo": "thetunnels.io",
      "labels": [],
      "body": "**Part of** #102 · **Wave** Later\n\n## Goal\nEndless has as few monsters as the story levels.\n\n## Do\n- [ ] Redo the Endless part of #100 on today's code, on its own (its story level changes are obsolete)\n- [ ] Settle it with the roguelike (#138), which replaces Endless in the end\n\n## Done when\n- [ ] The generator checks pass with the lower limits\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
@@ -6001,17 +6001,17 @@
     },
     {
      "n": 164,
-     "title": "GAME: Parameter Rebalance",
+     "title": "[3.0] Parameter rebalance",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/164",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T01:05:03Z",
+     "updated": "2026-12-29T23:55:53Z",
      "repo": "thetunnels.io",
      "labels": [
       "decision",
       "mechanic"
      ],
-     "body": "**Part of** #EPIC · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Goal\n\n## Do\n-\n\n## Done when\n- [ ]\n\n## Data or code?\n- [ ] Data only (new row in `data/*.json`)\n- [ ] Needs code (new rule or hook): say what in a comment first\n\n**TODO** - Fix body\nNotes:\n- Investigate how fear interacts across the game \n- Reduce sound ring translucency \n- Investigate implementing smell as a proper feature \n- Investigate adding night vision and light vision affecting consumables or effects"
+     "body": "**Part of** #138 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Goal\nRebalance the game's parameters before further Endless and roguelike development.\n\n## Do\n- [ ] Investigate how fear interacts across the game\n- [x] Reduce sound ring translucency\n- [ ] Investigate implementing smell as a proper feature\n- [ ] Investigate adding night vision and light vision affecting consumables or effects\n\n## Done when\n- [ ] Each investigation above has its findings written in a comment, with any work it leads to raised as its own issue\n- [ ] The sound ring change is checked at 390×844 with touch, and on desktop\n\n## Data or code?\nTo be decided per item, after investigating.\n- [ ] Data only (new row in `data/*.json`)\n- [ ] Needs code (new rule or hook): say what in a comment first\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 169,
@@ -6028,11 +6028,11 @@
     },
     {
      "n": 173,
-     "title": "Bug: footsteps sound and make noise when you are not moving",
+     "title": "[2.9] Bug: footsteps sound and make noise when you are not moving",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/173",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:15Z",
+     "updated": "2026-12-29T23:31:15Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6042,11 +6042,11 @@
     },
     {
      "n": 174,
-     "title": "Bug: an item you just dropped cannot be picked up again",
+     "title": "[2.9] Bug: an item you just dropped cannot be picked up again",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/174",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:16Z",
+     "updated": "2026-12-29T23:31:13Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6056,25 +6056,25 @@
     },
     {
      "n": 175,
-     "title": "Hold E to use something while your hands are full",
+     "title": "[2.9] Hold E to use something while your hands are full",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/175",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:16Z",
+     "updated": "2026-12-29T23:31:11Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic",
       "ui"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] Holding an item, next to something usable, show a \"hold E\" prompt\n- [ ] Holding for at least 0.4 s (with a small radial fill) puts the item down and uses the thing\n- [ ] Picking the item back up happens by itself when you stop using it\n- [ ] Same by touch\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nDo the dropped-item bug #174 first.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] Holding an item, next to something usable, show a \"hold E\" prompt\n- [ ] Holding for at least 0.4 s (with a small radial fill) puts the item down and uses the thing\n- [ ] Picking the item back up happens by itself when you stop using it\n- [ ] Same by touch\n\n## Shared ring\n- #242 (moved to 2.9) asks for the same ring on every interactable: build one for both and #186\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nDo the dropped-item bug #174 first.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 176,
-     "title": "Diary page text is overwritten by pickup text",
+     "title": "[2.9] Diary page text is overwritten by pickup text",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/176",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:17Z",
+     "updated": "2026-12-29T23:31:09Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6084,24 +6084,24 @@
     },
     {
      "n": 177,
-     "title": "The Bone Yard: rebuild as a central chamber with sub-chambers",
+     "title": "[2.9] The Bone Yard: rebuild as a central chamber with sub-chambers",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/177",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:18Z",
+     "updated": "2026-12-29T23:31:08Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\nToday one lever opens both ways out. Its wire has `stays: true`, so it never springs back.\n\n## Do\n- [ ] One central chamber with sub-chambers off it, like the chambers of a heart\n- [ ] A lever opposite the entrance opens a gate on a timer\n- [ ] Inside, a second lever or button opens the next gate\n- [ ] A last lever opens both exit paths for good (no timer)\n- [ ] The last lever is the same distance from both exits\n- [ ] Timed levers visibly spring back; check other levels for timed levers that do not\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The Hoarder does not follow the player so much here\n\n## Done when\n- [ ] Clearly harder than now, and both exits are reachable in 1 and 2-player\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nWho the Warden and others attack here is decided in …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\nToday one lever opens both ways out. Its wire has `stays: true`, so it never springs back.\n\n## Do\n- [ ] One central chamber with sub-chambers off it, like the chambers of a heart\n- [ ] A lever opposite the entrance opens a gate on a timer\n- [ ] Inside, a second lever or button opens the next gate\n- [ ] A last lever opens both exit paths for good (no timer)\n- [ ] The last lever is the same distance from both exits\n- [ ] Timed levers visibly spring back; check other levels for timed levers that do not\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The Hoarder does not follow the player so much here\n\n## Biome layout (from 2.11)\n- The Tunnels are a main path with side rooms (#243).\n\n## Done when\n- [ ] Clearly harder than now, and both exits are reachable in 1 and 2-player\n- [ ] Works by touch at …"
     },
     {
      "n": 178,
-     "title": "The Ore Line: fix the track, the cracked wall and the cart",
+     "title": "[2.9] The Ore Line: fix the track, the cracked wall and the cart",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/178",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:12Z",
+     "updated": "2026-12-29T23:31:06Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6111,11 +6111,11 @@
     },
     {
      "n": 179,
-     "title": "Barnacle rot: a spread limit and hardstone it cannot cover",
+     "title": "[2.9] Barnacle rot: a spread limit and hardstone it cannot cover",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/179",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:19Z",
+     "updated": "2026-12-29T23:31:04Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6125,24 +6125,24 @@
     },
     {
      "n": 180,
-     "title": "The Winding Gear: winches, log and locks",
+     "title": "[2.9] The Winding Gear: winches, log and locks",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/180",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:11Z",
+     "updated": "2026-12-30T00:01:16Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #179 (for the hardstone only)\n\n## Found\nBoth winches work the first gate only; the second one is the way back through it. The second gate is worked by the lock.\n\n## Do\n- [ ] Move the log away from in front of the gate\n- [ ] Winch gates stay open 1 s longer on Normal and 2 s longer on Easy\n- [ ] 1-player: no twin lock and no key; the second gate gets its own winch\n- [ ] Two winches in the middle section: an obvious return one by the first gate, and one in the side passage\n- [ ] Hardstone round the winding gear\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #179 (for the hardstone only)\n\n## Found\nBoth winches work the first gate only; the second one is the way back through it. The second gate is worked by the lock.\n\n## Do\n- [ ] Move the log away from in front of the gate\n- [ ] Winch gates stay open 1 s longer on Normal and 2 s longer on Easy\n- [ ] 1-player: no twin lock and no key; the second gate gets its own winch\n- [ ] Two winches in the middle section: an obvious return one by the first gate, and one in the side passage\n- [ ] Hardstone round the winding gear\n\n## Biome layout (from 2.11)\n- This is a Mines level. Ladders and layers (#244) stay in 2.11, so do not build them here\n- Avoid rebuilding the layout in 2.9 if possible. If it is rebuilt, prefer areas joined by small corridors, so they can later be split into layers with ladders\n\n## Done when\n- [ ] …"
     },
     {
      "n": 181,
-     "title": "Small level fixes: Relay, Black Damp, Other Voice, Open Dark, Magnet Vault",
+     "title": "[2.9] Small level fixes: Relay, Black Damp, Other Voice, Open Dark, Magnet Vault",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/181",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:20Z",
+     "updated": "2026-12-29T23:31:01Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6152,11 +6152,11 @@
     },
     {
      "n": 182,
-     "title": "More gates that shut behind you, and two kinds of pressure plate",
+     "title": "[2.9] More gates that shut behind you, and two kinds of pressure plate",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/182",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:10Z",
+     "updated": "2026-12-29T23:30:59Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6166,11 +6166,11 @@
     },
     {
      "n": 183,
-     "title": "Show hard monsters before they can reach you",
+     "title": "[2.9] Show hard monsters before they can reach you",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/183",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:22Z",
+     "updated": "2026-12-29T23:30:57Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
@@ -6179,11 +6179,11 @@
     },
     {
      "n": 184,
-     "title": "Patience: faster when far, floats through walls only when it must, ticks",
+     "title": "[2.9] Patience: faster when far, floats through walls only when it must, ticks",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/184",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:09Z",
+     "updated": "2026-12-29T23:30:56Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6193,24 +6193,24 @@
     },
     {
      "n": 185,
-     "title": "The Long Wait: make it about Patience, and add a second Patience level",
+     "title": "[2.9] The Long Wait: make it about Patience, and add a second Patience level",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/185",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:23Z",
+     "updated": "2026-12-30T00:01:17Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #184\n\n## Found\nPatience is now in The Long Wait (wakes at 40 s), The Deep Hollow (60 s) and The Sleepers (75 s).\n\n## Do\n- [ ] Take out most hounds and Weepers\n- [ ] More gates and puzzles, with Patience steadily advancing\n- [ ] Light or noise puzzles stay, using torch and sound\n- [ ] A second level with Patience as its focus and extra challenges\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nPatience at the end of other levels is decided in #206.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #184\n\n## Found\nPatience is now in The Long Wait (wakes at 40 s), The Deep Hollow (60 s) and The Sleepers (75 s).\n\n## Do\n- [ ] Take out most hounds and Weepers\n- [ ] More gates and puzzles, with Patience steadily advancing\n- [ ] Light or noise puzzles stay, using torch and sound\n- [ ] A second level with Patience as its focus and extra challenges\n\n## Biome layout (from 2.11)\n- This is a Mines level. Ladders and layers (#244) stay in 2.11, so do not build them here\n- Avoid rebuilding the layout in 2.9 if possible. If it is rebuilt, prefer areas joined by small corridors, so they can later be split into layers with ladders\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n## Note\nPatience at the end of other levels is decided in #206.\n\n---\n_Generated by [Claude …"
     },
     {
      "n": 186,
-     "title": "Squeezing: snap into the gap, then hold E to go forward",
+     "title": "[2.9] Squeezing: snap into the gap, then hold E to go forward",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/186",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:09Z",
+     "updated": "2026-12-29T23:30:52Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic"
@@ -6219,53 +6219,53 @@
     },
     {
      "n": 187,
-     "title": "The Lamp Below: a harder Minetaur fight",
+     "title": "[2.9] The Lamp Below: a harder Minetaur fight",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/187",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:08Z",
+     "updated": "2026-12-30T00:01:18Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
       "levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] Rename Mine-a-taur to Minetaur everywhere players see it\n- [ ] Faster charge, with at most 0.3 s delay before it\n- [ ] Keep a warning before each charge: sound and exclamation mark, plus lantern flicker if it reads well\n- [ ] It hunts you faster\n- [ ] The exit door needs several keys\n- [ ] No hounds; Mothrit are fine as background\n\n## Done when\n- [ ] Every charge is still warned before it happens\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] Rename Mine-a-taur to Minetaur everywhere players see it\n- [ ] Faster charge, with at most 0.3 s delay before it\n- [ ] Keep a warning before each charge: sound and exclamation mark, plus lantern flicker if it reads well\n- [ ] It hunts you faster\n- [ ] The exit door needs several keys\n- [ ] No hounds; Mothrit are fine as background\n\n## Biome layout (from 2.11)\n- This is a Mines level. Ladders and layers (#244) stay in 2.11, so do not build them here\n- Avoid rebuilding the layout in 2.9 if possible. If it is rebuilt, prefer areas joined by small corridors, so they can later be split into layers with ladders\n\n## Done when\n- [ ] Every charge is still warned before it happens\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 188,
-     "title": "The Vigil: a level about the Vigil, a statue-still Likeness and a beam puzzle",
+     "title": "[2.9] The Vigil: a level about the Vigil, a statue-still Likeness and a beam puzzle",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/188",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:08:44Z",
+     "updated": "2026-12-29T23:30:49Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
       "levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #211\n\n## Do\n- [ ] The Crystalline Likeness does not move or turn while it is on screen; it moves only when the player cannot see it (no torch, or facing away) and it is out of view\n- [ ] The level is about the Vigil, not the Crystalline Likeness\n- [ ] The mirror wall keeps guiding the player like a funhouse mirror, and reads as a wall up close (misty, frosted)\n- [ ] A sequence: turn receptacle after receptacle into a last one that opens the doors, in place of a key\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #211\n\n## Do\n- [ ] The Crystalline Likeness does not move or turn while it is on screen; it moves only when the player cannot see it (no torch, or facing away) and it is out of view\n- [ ] The level is about the Vigil, not the Crystalline Likeness\n- [ ] The mirror wall keeps guiding the player like a funhouse mirror, and reads as a wall up close (misty, frosted)\n- [ ] A sequence: turn receptacle after receptacle into a last one that opens the doors, in place of a key\n\n## Multi-beam chains (moved from 2.11, #246)\n- [ ] A relay receptacle: it needs a beam hitting it, then sends that beam further, and can be turned. It is one link in a chain\n- [ ] A true receptacle: it does not send the beam on. It ends the chain and works its door (today's light seal does this much)\n- [ ] The turning sequence above is built from …"
     },
     {
      "n": 189,
-     "title": "The Mirror Gallery: crystal walls that matter",
+     "title": "[2.9] The Mirror Gallery: crystal walls that matter",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/189",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:26Z",
+     "updated": "2026-12-29T23:30:47Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #196\n\n## Do\n- [ ] Light off crystal reaches further\n- [ ] Doubled light (torch plus its reflection) has a use, such as on a Vigil\n- [ ] Reflections round corners set off chains of glowpods\n- [ ] The first room teaches this by example: doubled light fills a glowpod at once\n- [ ] No hounds in this level\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #196\n\n## Do\n- [ ] Light off crystal reaches further\n- [ ] Doubled light (torch plus its reflection) has a use, such as on a Vigil\n- [ ] Reflections round corners set off chains of glowpods\n- [ ] The first room teaches this by example: doubled light fills a glowpod at once\n- [ ] No hounds in this level\n\n## Biome layout (from 2.11)\n- The Crystal cavern is the puzzle biome: puzzle sections and heavy use of the surroundings (#245).\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 190,
-     "title": "The Likenesses use the crystal pieces against you",
+     "title": "[2.9] The Likenesses use the crystal pieces against you",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/190",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:27Z",
+     "updated": "2026-12-29T23:30:45Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature"
@@ -6274,11 +6274,11 @@
     },
     {
      "n": 191,
-     "title": "Crystal caves: reuse the crystal pieces, Phanthoms for hounds, no Clickers",
+     "title": "[2.9] Crystal caves: reuse the crystal pieces, Phanthoms for hounds, no Clickers",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/191",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:27Z",
+     "updated": "2026-12-29T23:30:43Z",
      "repo": "thetunnels.io",
      "labels": [
       "biome",
@@ -6288,11 +6288,11 @@
     },
     {
      "n": 192,
-     "title": "Fewer of the common monsters",
+     "title": "[2.9] Fewer of the common monsters",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/192",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:28Z",
+     "updated": "2026-12-29T23:30:42Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
@@ -6301,11 +6301,11 @@
     },
     {
      "n": 193,
-     "title": "The Weaver: bigger web, key on it, nearly blind, short chase off the web",
+     "title": "[2.9] The Weaver: bigger web, key on it, nearly blind, short chase off the web",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/193",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:29Z",
+     "updated": "2026-12-29T23:30:40Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6315,11 +6315,11 @@
     },
     {
      "n": 194,
-     "title": "Clickers drift home, slowly, when they lose you",
+     "title": "[2.9] Clickers drift home, slowly, when they lose you",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/194",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:29Z",
+     "updated": "2026-12-29T23:30:38Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature"
@@ -6328,11 +6328,11 @@
     },
     {
      "n": 195,
-     "title": "Monsters do not overlap, and hounds hunt as a pack",
+     "title": "[2.9] Monsters do not overlap, and hounds hunt as a pack",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/195",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:30Z",
+     "updated": "2026-12-29T23:30:37Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6342,11 +6342,11 @@
     },
     {
      "n": 196,
-     "title": "Light and stun rules: Weeper, stones, glowcaps, Blacksmog",
+     "title": "[2.9] Light and stun rules: Weeper, stones, glowcaps, Blacksmog",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/196",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:31Z",
+     "updated": "2026-12-29T23:30:35Z",
      "repo": "thetunnels.io",
      "labels": [
       "mechanic"
@@ -6355,11 +6355,11 @@
     },
     {
      "n": 197,
-     "title": "Sound levels: heartbeat, bone growl, pit fall",
+     "title": "[2.9] Sound levels: heartbeat, bone growl, pit fall",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/197",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:07Z",
+     "updated": "2026-12-29T23:30:33Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6369,11 +6369,11 @@
     },
     {
      "n": 198,
-     "title": "Human sounds in the chosen player voice",
+     "title": "[2.9] Human sounds in the chosen player voice",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/198",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:06Z",
+     "updated": "2026-12-29T23:30:31Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6382,11 +6382,11 @@
     },
     {
      "n": 199,
-     "title": "Level select: difficulty button, hidden biome names, fork numbering, new backgrounds",
+     "title": "[2.9] Level select: difficulty button, hidden biome names, fork numbering, new backgrounds",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/199",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:33Z",
+     "updated": "2026-12-29T23:30:30Z",
      "repo": "thetunnels.io",
      "labels": [
       "ui"
@@ -6395,11 +6395,11 @@
     },
     {
      "n": 200,
-     "title": "Draw rings under bodies, and make the stamina ring thicker",
+     "title": "[2.9] Draw rings under bodies, and make the stamina ring thicker",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/200",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:33Z",
+     "updated": "2026-12-29T23:30:28Z",
      "repo": "thetunnels.io",
      "labels": [
       "ui",
@@ -6409,11 +6409,11 @@
     },
     {
      "n": 201,
-     "title": "Exits and arrivals: against walls, with real stairs and ladders",
+     "title": "[2.9] Exits and arrivals: against walls, with real stairs and ladders",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/201",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:06Z",
+     "updated": "2026-12-29T23:30:26Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6423,11 +6423,11 @@
     },
     {
      "n": 202,
-     "title": "Models and animation: Warden size, pillars, pit fall, falling beam",
+     "title": "[2.9] Models and animation: Warden size, pillars, pit fall, falling beam",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/202",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:05Z",
+     "updated": "2026-12-29T23:30:24Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6436,11 +6436,11 @@
     },
     {
      "n": 203,
-     "title": "Between levels: a slow first-person climb or walk",
+     "title": "[2.9] Between levels: a slow first-person climb or walk",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/203",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:04Z",
+     "updated": "2026-12-29T23:30:23Z",
      "repo": "thetunnels.io",
      "labels": [
       "ui",
@@ -6450,11 +6450,11 @@
     },
     {
      "n": 204,
-     "title": "Make each biome look and feel different",
+     "title": "[2.9] Make each biome look and feel different",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/204",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:04Z",
+     "updated": "2026-12-29T23:30:21Z",
      "repo": "thetunnels.io",
      "labels": [
       "biome",
@@ -6464,81 +6464,81 @@
     },
     {
      "n": 205,
-     "title": "Decide: which other times change with difficulty",
+     "title": "[2.9] Decide: which other times change with difficulty",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/205",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:09:49Z",
+     "updated": "2026-12-29T23:44:21Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
      "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nStone stun (3/2/1 s), winches (+2 s Easy, +1 s Normal) and glowcaps are already set in #196 and #180. These are proposals for more, all small. Easy / Normal / Hard.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Timed levers (5 s now)\n- [x] 7 / 5.5 / 5 s (recommended)\n- [ ] No change\n\n## Winch fall in other levels\n- [x] Same +2 / +1 / 0 s as The Winding Gear (recommended)\n- [ ] No change\n\n## Weeper wait after light\n- [x] 0.8 / 0.5 / 0.3 s (recommended)\n- [ ] 0.5 s on all\n\n## Calming tonic (20 s now)\n- [x] 25 / 20 / 15 s\n- [ ] No change (recommended)\n\n## Thrown flare burn (14 s now)\n- [x] 18 / 14 / 12 s (recommended)\n- [ ] No change\n\n## Time before Patience wakes\n- [ ] +20 s / as now / -10 s (recommended)\n- [x] No change\n\n## Done when\n- [ ] The picked options are built, logged in …"
     },
     {
      "n": 206,
-     "title": "Decide: Patience as a late arrival in many levels",
+     "title": "[2.9] Decide: Patience as a late arrival in many levels",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/206",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:37Z",
+     "updated": "2026-12-29T23:31:46Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest idea: after its first level, Patience waits at the end of many levels and wakes only after 5 minutes, like the ghost in Spelunky.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Where\n- [ ] Every story level after its first, except bosses (recommended)\n- [ ] Only some chosen levels\n- [ ] Only its own levels, as now\n\n## When it wakes\n- [ ] 5 minutes (recommended)\n- [ ] 3 minutes\n- [ ] Set per level\n\nSee #184 for how it moves.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest idea: after its first level, Patience waits at the end of many levels and wakes only after 5 minutes, like the ghost in Spelunky.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Where\n- [ ] Every story level after its first, except bosses (recommended)\n- [x] Only some chosen levels\n- [ ] Only its own levels, as now\n\n## When it wakes\n- [x] 5 minutes (recommended)\n- [ ] 3 minutes\n- [ ] Set per level\n\nSee #184 for how it moves.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 207,
-     "title": "Decide: what the Warden attacks and what may attack it",
+     "title": "[2.9] Decide: what the Warden attacks and what may attack it",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/207",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:38Z",
+     "updated": "2026-12-29T23:30:16Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: the Warden sometimes does not move or react, ignores monsters attacking it, and Ghoulcubs and hounds in The Bone Yard run at it, not you. Today the rule is that it only attacks what stands on its bones, never leaves them, and others are not told to spare it.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Other monsters\n- [ ] They never attack the Warden (recommended)\n- [ ] They may, and it fights back\n- [ ] As now\n\n## The Warden off its bones\n- [ ] Turns and watches, but stays on the bones (recommended)\n- [ ] May step off briefly\n- [ ] As now\n\nAlso check the report that it attacks a neighbour at first and then stops.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: the Warden sometimes does not move or react, ignores monsters attacking it, and Ghoulcubs and hounds in The Bone Yard run at it, not you. Today the rule is that it only attacks what stands on its bones, never leaves them, and others are not told to spare it.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Other monsters\n- [x] They never attack the Warden (recommended)\n- [ ] They may, and it fights back\n- [ ] As now\n\n## The Warden off its bones\n- [ ] Turns and watches, but stays on the bones (recommended)\n- [x] May step off briefly\n- [ ] As now\n\nAlso check the report that it attacks a neighbour at first and then stops.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude …"
     },
     {
      "n": 208,
-     "title": "Decide: is walking on plain floor heard?",
+     "title": "[2.9] Decide: is walking on plain floor heard?",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/208",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:00:39Z",
+     "updated": "2026-12-29T23:30:14Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: Clickers seem to follow a walking player, who expected noise only on noisy floors. Today ordinary walking does make noise; sneaking is silent on plain floor.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Walking on plain floor\n- [ ] Silent to all monsters; running and noisy floors are heard\n- [ ] Heard only very close by (recommended)\n- [ ] As now, but say so in the diary and hints\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: Clickers seem to follow a walking player, who expected noise only on noisy floors. Today ordinary walking does make noise; sneaking is silent on plain floor.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Walking on plain floor\n- [ ] Silent to all monsters; running and noisy floors are heard\n- [x] Heard only very close by (recommended)\n- [ ] As now, but say so in the diary and hints\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 209,
-     "title": "Decide: what is the mine cart for?",
+     "title": "[2.9] Decide: what is the mine cart for?",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/209",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:18:38Z",
+     "updated": "2026-12-29T23:30:12Z",
      "repo": "thetunnels.io",
      "labels": [
-      "decision",
+      "approved",
       "mechanic"
      ],
      "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: throwing the flare straight at the bad air is simpler than using the cart, so why use it?\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## The Ore Line\n- [x] A cart slammed into the wall also loosens it, as a second way (recommended)\n- [ ] Make a flare throw impossible there, so the cart is needed\n- [x] As now, once #178 is fixed\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 211,
-     "title": "The Crystalline Likeness should not crouch with the player",
+     "title": "[2.9] The Crystalline Likeness should not crouch with the player",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/211",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:08:33Z",
+     "updated": "2026-12-29T23:30:11Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature"
@@ -6547,11 +6547,11 @@
     },
     {
      "n": 212,
-     "title": "The crystal boss Likeness: mirror the player, never lose them, use the room",
+     "title": "[2.9] The crystal boss Likeness: mirror the player, never lose them, use the room",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/212",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:03Z",
+     "updated": "2026-12-29T23:30:09Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6561,11 +6561,11 @@
     },
     {
      "n": 213,
-     "title": "New monster: the Crystal Clicker, which only moves when a sound sends it",
+     "title": "[2.9] New monster: the Crystal Clicker, which only moves when a sound sends it",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/213",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:02Z",
+     "updated": "2026-12-29T23:30:07Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature"
@@ -6574,11 +6574,11 @@
     },
     {
      "n": 214,
-     "title": "Sondehound becomes Sondegarmr: a giant fungus wolf, one at a time",
+     "title": "[2.9] Sondehound becomes Sondegarmr: a giant fungus wolf, one at a time",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/214",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:02Z",
+     "updated": "2026-12-29T23:30:05Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6588,11 +6588,11 @@
     },
     {
      "n": 215,
-     "title": "Sondebulb, Sondebloom and sondeclutch need a floor effect",
+     "title": "[2.9] Sondebulb, Sondebloom and sondeclutch need a floor effect",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/215",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:01Z",
+     "updated": "2026-12-29T23:30:04Z",
      "repo": "thetunnels.io",
      "labels": [
       "art and sound"
@@ -6601,11 +6601,11 @@
     },
     {
      "n": 216,
-     "title": "Crystal caves: a growing field of living glass in place of barnacle rot",
+     "title": "[2.9] Crystal caves: a growing field of living glass in place of barnacle rot",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/216",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:49:00Z",
+     "updated": "2026-12-29T23:30:02Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6615,11 +6615,11 @@
     },
     {
      "n": 217,
-     "title": "The Snatcher takes sneaking and very slow players, and recovers faster",
+     "title": "[2.9] The Snatcher takes sneaking and very slow players, and recovers faster",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/217",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:09:54Z",
+     "updated": "2026-12-29T23:30:00Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6629,11 +6629,11 @@
     },
     {
      "n": 218,
-     "title": "Ghoulcubs: small noise or light sets them off only from closer",
+     "title": "[2.9] Ghoulcubs: small noise or light sets them off only from closer",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/218",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:20:40Z",
+     "updated": "2026-12-29T23:29:58Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6643,11 +6643,11 @@
     },
     {
      "n": 219,
-     "title": "The Bone Yard: Ghoulcubs instead of hounds, and more of them",
+     "title": "[2.9] The Bone Yard: Ghoulcubs instead of hounds, and more of them",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/219",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T03:20:41Z",
+     "updated": "2026-12-29T23:29:56Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
@@ -6656,11 +6656,11 @@
     },
     {
      "n": 220,
-     "title": "New monster: Chokesmog, a fast-growing cloud spat out by sondeclutches",
+     "title": "[2.9] New monster: Chokesmog, a fast-growing cloud spat out by sondeclutches",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/220",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T16:48:59Z",
+     "updated": "2026-12-29T23:29:55Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6696,11 +6696,11 @@
     },
     {
      "n": 228,
-     "title": "Move code into folders by what it does",
+     "title": "[2.10] Move code into folders by what it does",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/228",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:22Z",
+     "updated": "2026-12-29T23:31:36Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
@@ -6709,11 +6709,11 @@
     },
     {
      "n": 229,
-     "title": "Format all code and add the linter",
+     "title": "[2.10] Format all code and add the linter",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/229",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:24Z",
+     "updated": "2026-12-29T23:31:34Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
@@ -6722,11 +6722,11 @@
     },
     {
      "n": 230,
-     "title": "Split sim.js by job",
+     "title": "[2.10] Split sim.js by job",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/230",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:25Z",
+     "updated": "2026-12-29T23:31:32Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
@@ -6735,11 +6735,11 @@
     },
     {
      "n": 231,
-     "title": "One file per monster behaviour, each registering itself",
+     "title": "[2.10] One file per monster behaviour, each registering itself",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/231",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:26Z",
+     "updated": "2026-12-29T23:31:31Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
@@ -6749,11 +6749,11 @@
     },
     {
      "n": 232,
-     "title": "Split the drawing files by what they draw",
+     "title": "[2.10] Split the drawing files by what they draw",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/232",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:28Z",
+     "updated": "2026-12-29T23:31:29Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
@@ -6762,11 +6762,11 @@
     },
     {
      "n": 233,
-     "title": "Keep each level in its own file, following one template",
+     "title": "[2.10] Keep each level in its own file, following one template",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/233",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:29Z",
+     "updated": "2026-12-29T23:31:27Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
@@ -6776,11 +6776,11 @@
     },
     {
      "n": 234,
-     "title": "Give levels a permanent id so renaming keeps progress",
+     "title": "[2.10] Give levels a permanent id so renaming keeps progress",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/234",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:30Z",
+     "updated": "2026-12-29T23:31:25Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6790,11 +6790,11 @@
     },
     {
      "n": 235,
-     "title": "Two-player: fail a test when new state is not sent to the second player",
+     "title": "[2.10] Two-player: fail a test when new state is not sent to the second player",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/235",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:32Z",
+     "updated": "2026-12-29T23:31:24Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6804,11 +6804,11 @@
     },
     {
      "n": 236,
-     "title": "Bring README and CLAUDE.md up to date, with \"how to add\" steps",
+     "title": "[2.10] Bring README and CLAUDE.md up to date, with \"how to add\" steps",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/236",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:33Z",
+     "updated": "2026-12-29T23:31:22Z",
      "repo": "thetunnels.io",
      "labels": [
       "documentation"
@@ -6817,11 +6817,11 @@
     },
     {
      "n": 237,
-     "title": "Remove unused settings and make the game run without outside files",
+     "title": "[2.10] Remove unused settings and make the game run without outside files",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/237",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:34Z",
+     "updated": "2026-12-29T23:31:20Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
@@ -6831,16 +6831,591 @@
     },
     {
      "n": 238,
-     "title": "Check that README and CLAUDE.md stay up to date",
+     "title": "[2.10] Check that README and CLAUDE.md stay up to date",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/238",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T18:30:18Z",
+     "updated": "2026-12-29T23:31:19Z",
      "repo": "thetunnels.io",
      "labels": [
       "tool"
      ],
      "body": "## Goal\nThe README and `CLAUDE.md` drifted from the code without anything noticing.\n\n**Depends on:** #236\n\n## Do\n- [ ] A check that fails when a file or folder named in either document does not exist\n- [ ] The same check for counts the documents state (levels, creatures): read them from `data/`\n- [ ] A check that fails when a code folder or data file is not described\n- [ ] Run it with the quick tests; add it to the DDGD.io template\n\n## Done when\n- [ ] A renamed file or a wrong count fails CI\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 239,
+     "title": "[2.9] New monster: Sulphsmog in the mines, a hallucinating smog that a flare blows up",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/239",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:53Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Do\n- [ ] A new smog in the mines levels\n- [ ] Inside it you see fake monsters, drawn from the level's own monsters\n- [ ] Fakes never bite and ignore their usual behaviour: they walk towards you\n- [ ] They fade 1 to 2 s after you leave the smog\n- [ ] A thrown flare that hits it (also one thrown from inside) makes it explode and shrink back to 1 tile\n- [ ] The explosion reaches 2 tiles past the edge of the smog and wounds any player it reaches. Like any explosion it turns cracked walls into crumbling ones\n- [ ] It does not dim the torch and does not build up cold\n- [ ] Diary pages, Library entry and its own sound\n- [ ] Numbers in data, not code\n\n## Done when\n- [ ] Tests cover: fakes cannot hurt, fakes gone 2 s after leaving, the flare explosion wounding up to 2 tiles past the smog\n- [ ] Works by touch at 390×844 and in …"
+    },
+    {
+     "n": 240,
+     "title": "[2.9] One set of rules for all the smogs",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/240",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:51Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #239 and #220 (for those two smogs)\n\n## Found\n- Nightsmog (the \"Blacksmog\"): follows light, dims the torch, hides the floor, slows 30%, coughs.\n- Wightsmog: **also follows light**, slows 20%, **no coughing**, no screen tint. Its cold does not add to the slow: only the larger counts, so it adds nothing for most of the first 20 s.\n- Chokesmog: not built yet (#220).\n- No smog tints the screen.\n\n## Do\n- [ ] Only the Blacksmog follows light. It goes for any light to snuff it out, and dims wall torches it gets near the same way it dims yours\n- [ ] Only the Blacksmog darkens the view: the rest of the level dims by half (#196)\n- [ ] The others dim the screen very slightly or tint it their own colour\n- [ ] All of them slow you 20% and make you cough. 20% is the base for any smoke (`smoke.slow`), so the Nightsmog …"
+    },
+    {
+     "n": 241,
+     "title": "[2.9] Bad air explosions should hurt beside the haze too",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/241",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:49Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\n- Dev's rule: effects should be consistent, so explosions deal damage.\n- Bad air is the exception: its explosion wounds you only inside the haze. Beside it you are thrown, not hurt (`burn()` in `sim.js`).\n- Chemshrooms already wound players.\n\n## Do\n- [ ] A bad air explosion reaches 2 tiles past the edge of the haze and wounds any player it reaches\n- [ ] Update `specs/design.md`, the Library text and `specs/decisions.md`\n- [ ] Check no level needs you to stand beside a bad air blast\n\n## Done when\n- [ ] Tests cover: wounded 2 tiles past the haze, safe 3 tiles past\n- [ ] Level checks pass, 1-player and 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 242,
+     "title": "[2.9] Interactables: a short ring-fill hold before they work",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/242",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:48Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic",
+      "ui"
+     ],
+     "body": "## Asked for (Dan, 2026-12-29)\nAll interactables need a short radial hold to confirm: like the winch, but the ring fills faster, and the thing happens when it is full. Players then have to prepare if monsters are chasing. Ladders (planned with the new Mines layout) need it too.\n\n## Today (`handAt()` and `sim.js`)\n| Kind | Things |\n|---|---|\n| One press, instant | lever, twin lock, sigil socket, turning stone, judging stone, sluice wheel, beam crystal, mine cart |\n| Held, works while held | winch, crank lamp, air valve, dragging a crate |\n\n## Do\n- [ ] Every \"one press, instant\" thing above needs a full ring first\n- [ ] Letting go or moving away cancels, and the ring empties\n- [ ] One hold time in `data/tunables.json`, clearly shorter than the winch (start at 0.4 s)\n- [ ] Ring shown round the action button on touch, and by the thing or prompt on desktop\n- [ ] Anything added later …"
+    },
+    {
+     "n": 243,
+     "title": "[2.11] Layout identity: one set of layout rules per biome, read by levels, room pieces and the generator",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/243",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:57Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "biome",
+      "levels",
+      "tool"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #233, #138 for room pieces\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nOne data row per biome says how its places are shaped, and everything that builds places reads it.\n\n## Now (checked on main, version 2.8)\n- `data/biomes.json` sets colour, plants, monsters and a few room knobs (`space`, `swim`, `carts`); `gen.js` carves every biome the same way\n- Tunnels levels already fit the basic setup: the smallest maps, mostly passages (17% of floor is in a 5×5 open area, against 29 to 48% elsewhere)\n\n## Do (dev's notes)\n- [ ] Each biome has a layout identity: path shape, chamber size, passage width, loops, layers, preferred doors and traps\n- [ ] The same rules serve hand-made levels, future roguelike room segments (#138) and procedural generation\n- [ ] …"
+    },
+    {
+     "n": 244,
+     "title": "[2.11] Mines layout: land layers joined by ladders",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/244",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:01:20Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "approved",
+      "biome",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243, #242\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nThe Mines are stacked: you climb between layers.\n\n## Now (checked on main, version 2.8)\n- A second layer exists only for water (`under` in `data/levels.json`); one Mines level has it\n- Ladders exist only as a level exit (`data/exits.json`); their looks are #201\n\n## Do (dev's notes)\n- [ ] Ladders take you between layers, like diving in the flooded caves, but the new layer is dry land (a Z-level approach)\n- [ ] A ladder needs a short radial hold to confirm (built in #242), so you prepare if something is chasing\n\n## Decide\n\n**Can monsters use ladders?**\n\n- [x] Some can, shown in the Library; the rest wait at the foot **(recommended)**\n- [ ] None can, a ladder is an escape\n- [ ] All that hunt you can …"
+    },
+    {
+     "n": 245,
+     "title": "[2.11] Crystal cavern layout: puzzle sections and locked crystal doors",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/245",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:54Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "levels"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n## Goal\nThe Crystal cavern is the puzzle biome.\n\n## Now (checked on main, version 2.8)\n- Puzzle pieces exist: lattice, pillars, beam crystal, light seal, chiming stone, magnets, mirror rock\n- Overlaps 2.9 work: #188, #189, #191\n\n## Do (dev's notes)\n- [ ] More puzzle sections than any other biome\n- [ ] Much more use of the environment to get through\n- [ ] More locked crystal doors, opened by working the crystals (the doors are their own issue)\n\n## Done when\n- [ ] The Crystal row says how many puzzle sections a level of each length has\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 246,
+     "title": "[2.11] Crystal doors that open with sound",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/246",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:52Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #245\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nLocked doors in the Crystal cavern that only sound opens. The light door and multi-beam chains moved to #188 (2.9).\n\n## Now (checked on main, version 2.8)\n- A light seal (`ρ`) already opens a way when one beam reaches it\n- No door opens from noise; a chiming stone only draws monsters\n\n## Do (dev's notes)\n- [ ] A sound door that opens with a lot of sound\n\n## Decide\n\n**How does a sound door count sound?**\n\n- [x] A meter fills with loud noise and drains when quiet **(recommended)**\n- [ ] One noise above a set loudness\n\n## Dev's answers (2026-12-29)\n- A meter must be filled. It drains if there has been no sound for 4 s\n- Chiming stones are a good way to fill it\n\n## Done when\n- [ ] Each door has a Library …"
+    },
+    {
+     "n": 247,
+     "title": "[2.11] Flooded cave layout: separate chambers joined by water",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/247",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:50Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "levels"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n## Goal\nThe Flooded cave is chambers with water between them.\n\n## Now (checked on main, version 2.8)\n- All 10 Flooded levels already have an underwater layer and deep water; the work is making \"chambers joined by water\" a rule the generator follows too\n\n## Do (dev's notes)\n- [ ] Separate chambers\n- [ ] Water sections commonly connect them\n\n## Done when\n- [ ] Generated Flooded floors have separate chambers joined by water\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 248,
+     "title": "[2.11] Fungal Creep layout: wide tunnels between a few chambers",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/248",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:49Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "levels"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n## Goal\nThe Fungal Creep favours wide tunnels over open chambers.\n\n## Now (checked on main, version 2.8)\n- Current levels lean the other way: 46% of floor is in a 5×5 open area, close to the Forest (48%), so they would need reshaping if story levels change\n\n## Do (dev's notes)\n- [ ] A few chambers with mid-sized passages between them\n- [ ] Shorter, narrower routes between the main sections\n- [ ] Wide tunnels rather than open chambers\n- [ ] Uses a lot of fungal pieces (fungal interactables are their own issue)\n\n## Done when\n- [ ] The Fungal Creep row sets passage and chamber sizes, and level checks report levels outside them\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n--- …"
+    },
+    {
+     "n": 249,
+     "title": "[2.11] Fungal levers, buttons, crates and doors that only Fungal Clickers can work",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/249",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:01:21Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "creature",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #248\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nYou have to lure a Fungal Clicker to the thing you want worked.\n\n## Do (dev's notes)\n- [ ] Fungal levers, buttons, crates and doors\n- [ ] Only Fungal Clickers can activate them\n- [ ] A Clicker that gets near one does so\n- [ ] So the player lures them there on purpose\n\n## Decide\n\n**Do both Hunters and Scouts work them?**\n\n- [x] Both **(recommended)**\n- [ ] Hunters only\n\n**What does a Clicker do to a fungal crate?**\n\n- [x] Shoves it towards the noise it heard\n\n## Dev's answers (2026-12-29)\n- All Clickers work fungal pieces\n\n## Dev's answers (2026-12-30)\n- A Clicker shoves a fungal crate towards the noise it heard\n\n## Done when\n- [ ] Each piece looks different from the ordinary kind and has a Library …"
+    },
+    {
+     "n": 250,
+     "title": "[2.11] Underground Forest layout: massive open spaces",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/250",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:45Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "biome",
+      "levels"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nThe Underground Forest is very open, and blocked by plants and wood more than by keys.\n\n## Now (checked on main, version 2.8)\n- Partly true already: these are the biggest maps (about 64×50) with the most open-area floor (48%), but only slightly more than the Fungal Creep (46%)\n\n## Do (dev's notes)\n- [ ] Massive open spaces\n- [ ] Plant doors preferred over key doors\n- [ ] Passages barricaded with detritus or fallen petrified wood (their own issue)\n\n## Decide\n\n**How open should the Forest be?**\n\n- [x] Much more: a few huge clearings, with trees to break sight lines **(recommended)**\n- [ ] Keep the current size and widen the passages\n- [ ] As it is now\n\n## Dev's answers (2026-12-29)\n- Huge clearings, and …"
+    },
+    {
+     "n": 251,
+     "title": "[2.11] Forest barriers: plant doors and petrified wood you drag noisily",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/251",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:44Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #250\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nThe Forest is shut by living and fallen things.\n\n## Now (checked on main, version 2.8)\n- The only plant door is the Mantrap Door, which opens only if you are frightened or bleeding\n- Fallen logs can be pushed, and a log pillar can be shoved over\n\n## Do (dev's notes)\n- [ ] Plant doors preferred over key doors\n- [ ] Passages barricaded with detritus or fallen petrified wood\n- [ ] Dragging it out of the way is noisy\n\n## Decide\n\n**What opens a plant door?**\n\n- [x] A new plant door with its own rule, such as a flare, with the Mantrap Door kept as it is **(recommended)**\n- [ ] Only the Mantrap Door, used more often\n\n## Dev's answers (2026-12-29)\n- Plant doors are first of all Mantrap Doors\n- A second one, …"
+    },
+    {
+     "n": 252,
+     "title": "[2.11] Blackstone layout: big looping caves full of traps",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/252",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:42Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "levels"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n## Goal\nThe Blackstone caves are the Tunnels, larger and confusing.\n\n## Now (checked on main, version 2.8)\n- Spike plates exist and work by standing on them; used in few levels\n- Bolts fire only when a wrong rune combination is pressed (dart traps are their own issue)\n\n## Do (dev's notes)\n- [ ] The Tunnels setup, but larger\n- [ ] More passages that loop back on themselves to confuse the player\n- [ ] More traps than any other biome: dart or bolt traps, pressure-sensitive spikes, gas emitters and swinging blades\n\n## Done when\n- [ ] The Blackstone row sets size, loops and a trap budget per level\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 253,
+     "title": "[2.11] Dart traps that fire when a pressure plate is trodden on",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/253",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:31:40Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "approved",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252, #182\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA wall that shoots when you step in the wrong place.\n\n## Now (checked on main, version 2.8)\n- The bolt slot (#143) fires only for a wrong rune combination\n- Touch and weighted plates are #182\n\n## Do (dev's notes)\n- [ ] Dart or bolt traps in Blackstone, alongside pressure-sensitive spikes\n\n## Decide\n\n**What warns the player?**\n\n- [ ] A visible plate and slot, and a click before it fires **(recommended)**\n- [ ] A slot only, the trigger is hidden\n\n## Done when\n- [ ] A dart can be dodged on a phone\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 254,
+     "title": "[2.9] Gas emitters that fill an area with spreading bad air",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/254",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:49:24Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "approved",
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch (moved from 2.11): build with #257 · **Depends on** #240, #257, #256\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nA source that keeps making bad air.\n\n## Now (checked on main, version 2.8)\n- Bad air is a fixed haze today; it does not spread or make you cough\n- The smog rework (#240) covers the smogs and does not mention bad air. Explosions are #241\n\n## Do (dev's notes)\n- [ ] A gas emitter trap makes spreading bad air\n- [ ] A switch connected to it turns it off\n- [ ] It spreads 1 tile every 10 s: up to 60 tiles from a gas vent (large), 30 from a gas pipe (small)\n- [ ] If its bad air explodes, the emitter is damaged, breaks and stops spreading\n- [ ] Some puzzles break an emitter this way: you open a door or break a crumbling wall so its bad air reaches a wall torch\n- [ ] With the smog rework the bad air chokes, and spreads …"
+    },
+    {
+     "n": 255,
+     "title": "[2.11] Swinging blades that drop, sweep a wide line and go back up",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/255",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:01:28Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nA trap you hear before it moves.\n\n## Do (dev's notes)\n- [ ] Set off by coming near\n- [ ] It clicks, waits briefly, then swings in a straight, wide line\n- [ ] It goes back to the ceiling, then repeats after a short time\n- [ ] Used in Blackstone\n\n## Decide\n\n**Do blades hit monsters too?**\n\n- [x] Yes, so they can be a tool **(recommended)**\n- [ ] No\n\n**What does a hit do?**\n\n- [x] One wound and knocked aside, like a bite **(recommended)**\n- [ ] Instant death\n\n## Dev's answers (2026-12-29)\n- Blades hit monsters too\n\n## Dev's answers (2026-12-30)\n- A blade costs one wound and knocks you aside\n\n## Done when\n- [ ] The path it sweeps can be read before stepping in, and it can be dodged on a phone\n- [ ] Works …"
+    },
+    {
+     "n": 256,
+     "title": "[2.9] Smog and bad air make you hold your breath",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/256",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:44Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\n- Underwater you have a lung meter and drown when it empties: about 24 s of air (`o2Max` 100, `o2DrainPerSec` 4.2)\n- Smog only slows you and makes you cough. Bad air does nothing until it explodes\n\n## Do\n- [ ] In any smog or bad air you hold your breath, using the same lung meter and meter display as underwater\n- [ ] It empties at half the underwater rate, so you have twice as long (about 48 s today)\n- [ ] You die if it runs out\n- [ ] You remark that you are struggling to breathe, then at every 25% step (75%, 50%, 25% left) a more worried, then panicked, remark\n- [ ] Words and numbers in data\n\n## Done when\n- [ ] Tests cover: half the underwater rate, death at empty, one remark per step\n- [ ] Level checks pass, 1-player and 2-player: no route needs more air than you have\n- [ ] Works by touch at 390×844\n\n## Note …"
+    },
+    {
+     "n": 257,
+     "title": "[2.9] Bad air spreads to fit the space, and wall torches set it off",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/257",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:43Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\n- Bad air is a fixed set of tiles drawn on the map\n\n## Do\n- [ ] Bad air spreads to fit the space it is in, making hazard zones\n- [ ] It is common in the mines\n- [ ] If it reaches a wall torch, it explodes\n- [ ] Levels never place bad air and a wall torch close enough to meet on their own. A puzzle may let them meet, by opening a door or breaking a crumbling wall\n- [ ] Spread numbers in data\n\n## Note on emitters\n- Gas emitters (#254, now also 2.9) use the same spread. Build one spread rule for both: an emitter spreads 1 tile every 10 s, up to its own limit\n\n## Done when\n- [ ] Tests cover: spread stops at walls, a wall torch sets it off, no level has the two meet without the player doing something\n- [ ] Level checks pass: no level is shut off or explodes on its own at the start\n- [ ] Works by touch at 390×844 and …"
+    },
+    {
+     "n": 258,
+     "title": "[2.9] Cold air mist: low wisps that cut your sight and hearing",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/258",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:41Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Found\n- Cold Air Mist creeps from deep water and cold rooms\n- It shortens the torch by 15% and lets monster eyes show through\n- `mist.eyes` (half distance for eyes) is in `data/tunables.json` but no code reads it\n\n## Do\n- [ ] The mist sits on the floor: floaty and wispy, in patches, not one solid sheet\n- [ ] It is still thick, with some wisps rising high enough to hide enemies\n- [ ] It lowers your sight and hearing, the stats that set how far away you can detect enemies\n- [ ] Numbers in data\n\n## Done when\n- [ ] Tests cover: enemies are detected from less far in mist, by sight and by hearing\n- [ ] An enemy behind a rising wisp is hidden\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 259,
+     "title": "[2.13] Hold Q: lob whatever you are holding a short way",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/259",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:24Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n## Asked for (the dev)\nHolding Q lobs the held item: a very short drop a brief distance away, with a small sound. Nothing lobbed activates, flares included.\n\n## Today\n- Q drops at your feet\n- Only stones, flares and bait can be thrown. A thrown flare or bait is used up\n\n## Do\n- [ ] Holding Q lobs any held item a short way. A tap of Q still drops it\n- [ ] The lob is very short, far less than a throw, and makes a small noise where it lands\n- [ ] A lobbed item does not activate: a flare stays unlit, bait is not spent\n- [ ] The item always lands whole and can be picked up again, keys and sigils too\n- [ ] It goes through wall windows, and never ends up in a wall, shaft or deep water where it is lost\n- [ ] Same by holding the drop button on touch\n- [ ] How long and how far are in `data/tunables.json`\n- [ ] Update How …"
+    },
+    {
+     "n": 260,
+     "title": "[2.13] Essential paths that force a drop: an opening to lob your item through",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/260",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:22Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Depends on** #259, and #186 (the new squeeze)\n\n## Asked for (the dev)\nWherever an **essential path** forces you to drop what you hold (a squeeze gap or anything else), there is a cut-away wall, grate or crystal grate to lob it through. A forced drop on a non-essential path needs none.\n\n## Today\n- Hands must be empty to squeeze\n- Wall windows (`0`) already let thrown things through, but are not placed with squeeze gaps in mind\n\n## Do\n- [ ] Every forced drop on an essential path has an opening (wall window, grate or crystal grate) that reaches the same space on the far side\n- [ ] A very short lob (#259) is enough to get the item through\n- [ ] The landing spot can be reached from the far side (#186 has no going back)\n- [ ] A level check fails an essential forced drop with no opening. Side paths are not checked …"
+    },
+    {
+     "n": 261,
+     "title": "[2.13] Etchings: wall markings that only show in torchlight",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/261",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:21Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n## Asked for (the dev)\nHidden runes, etchings and markings on walls that give the story of the tunnels.\n\n## Do\n- [ ] An etching can be read only while the torch shines on it\n- [ ] Reading one records it in the diary, by the same rules as diary entries (found once, kept, `???` with the level once you have passed it)\n- [ ] Not in every level\n- [ ] Always in a hidden side area, behind a squeeze gap or anything else that forces you to drop what you hold. Never needed to finish\n- [ ] Etchings do not count towards the 100% diary\n- [ ] Words are data, with placeholder text until the story is written\n- [ ] Update the Library and How to play text, `specs/design.md`, `specs/decisions.md`\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 262,
+     "title": "[2.13] Diary subtabs: creatures, environment, yellow notes and etchings",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/262",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:19Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Etchings tab depends on** #261\n\n## Asked for (the dev)\nThe diary tab of the Library gets four subtabs.\n\n## Do\n- [ ] Creatures\n- [ ] Environment\n- [ ] Yellow notes (the two-player ones, \"On older paper\" today)\n- [ ] Etchings\n- [ ] The diary % bar stays above the subtabs, and does not count etchings\n\n## Assumed, correct if wrong\n- Yellow notes and etchings tabs stay hidden until the first one is found, as older paper is not mentioned before then\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] All four fit on a phone at 390×844 without sideways scrolling\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 263,
+     "title": "[2.13] Secret useless item: carry it from the early Tunnels to the hidden ruins",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/263",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:17Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Depends on** the Obsidian Ruins (#139) for its ending\n\n## Asked for (the dev)\nAn item with no purpose, in one of Tunnels levels 1 to 4. Placeholder until decided: **Bestie**, a stuffed dog toy that looks like a West Highland terrier. Bringing it all the way to the hidden ruins level is a secret. In the spirit of the Spelunky eggplant.\n\n## Do\n- [ ] Bestie lies behind a crumbling wall in one of Tunnels 1 to 4\n- [ ] It only appears once the diary is 100% complete (etchings and two-player pages do not count)\n- [ ] It does nothing at all\n- [ ] It only survives a continuous run. Starting from level select never gives it\n- [ ] It can be lobbed past squeeze gaps (#259)\n\n## Already true today\n- A held item goes with you into the next level (keys and sigils do not)\n- Starting from level select gives empty hands\n\n## …"
+    },
+    {
+     "n": 264,
+     "title": "[2.13] Decide: the story the etchings tell",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/264",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:16Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Fills in** #261\n\n> **The dev:** write or approve the story here, then add the `approved` label. Nobody else writes it.\n\n## Asked for (the dev)\nThe only real lore in the game about why things are the way they are. Not to be generated yet.\n\n## Threads it will likely tie together\n- The supernatural side of everything\n- The temple in the Blackstone\n- The tunnels being endless\n- The purgatory-like nature of the place\n\n## Done when\n- [ ] The etching texts are written and in `data/`\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 265,
+     "title": "[2.13] Obsidian Ruins layout: a trap-heavy place whose walls change",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/265",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:14Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "biome",
+      "levels"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #139, #243\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nThe Ruins is a place whose walls change: the player reshapes it, and it moves by itself.\n\n## Today (main, version 2.8)\n- The Ruins is planned as the secret level or biome (#139); nothing is built\n- Each biome's layout rules are one data row (#243)\n\n## Asked for (the dev)\n- [ ] Walls that change\n- [ ] A layout that can be reshaped by working interactable things\n- [ ] Trap heavy\n- [ ] Its pieces: walls you move #266, sliding blocks #267, blocks on tracks #268, fake walls #269, rising pillars #270, falling blocks #271\n- [ ] Its look and older traps: #273. Its monsters: #274\n\n**Ties to other work:** the hidden entrance is #139, the secret item's journey ends here (#263), and the etchings are #261 and #264.\n\n## Decided by dev (2026-12-29)\n- …"
+    },
+    {
+     "n": 266,
+     "title": "[2.13] Obsidian Ruins: walls that move when you work something",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/266",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:12Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265, #242\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nWorking a thing in the room changes the shape of the room.\n\n## Today (main, version 2.8)\n- Levers, winches and plates open gates (`wires` in `data/levels.json`)\n- No wall moves to a new place\n\n## Asked for (the dev)\n- [ ] Interactable things move walls, so the layout can be reshaped to make a way through\n\n## Assumed, correct if wrong\n- Every change can be undone from somewhere the player can reach, as with the sluice wheels\n- A moving wall crushes by the same rule as a sliding block\n\n## Done when\n- [ ] What a lever or plate moved is visible or heard from where it is worked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n--- …"
+    },
+    {
+     "n": 267,
+     "title": "[2.13] Sliding blocks that move on their own and can crush",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/267",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:04:29Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nBlocks that slide by themselves, to be timed and dodged.\n\n## Today (main, version 2.8)\n- Boulders and crates move only when pushed; a boulder flattens spikes\n\n## Asked for (the dev)\n- [ ] Lots of sliding blocks that move on their own\n- [ ] They are dangerous and can squish you\n\n## Decided by dev (2026-12-29)\n- **Being crushed kills outright.** One rule, shared by sliding blocks, moving walls (#266), rising pillars (#270) and falling blocks (#271)\n- **Blocks crush monsters too,** except spectral ones. The Ruins Guardians work hard to avoid it (#274)\n\n## Done when\n- [ ] Crushing kills players and monsters, but not spectral ones\n- [ ] A block's path and timing can be read before stepping in, and it can be dodged on a phone\n- [ ] Works by touch at 390×844 and in …"
+    },
+    {
+     "n": 268,
+     "title": "[2.13] Puzzle blocks that are pushed along tracks",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/268",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:08Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nBlocks that only go where their track goes, and solve a puzzle when they are in place.\n\n## Today (main, version 2.8)\n- Crates are pushed or dragged anywhere\n- The mine cart rides rails, but rolls to the end by itself\n\n## Asked for (the dev)\n- [ ] Blocks that must be pushed along tracks to complete puzzles\n\n## Assumed, correct if wrong\n- A block stays where you leave it, between the ends of its track\n- A block can never be left where the puzzle cannot be finished (it can be pushed or called back)\n\n## Done when\n- [ ] The track is visible on the floor, so the moves can be planned\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n--- …"
+    },
+    {
+     "n": 269,
+     "title": "[2.13] Fake walls that turn into crumbling blackglass when shoved",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/269",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nA wall that looks solid and is not.\n\n## Today (main, version 2.8)\n- Crumbling walls fall after 7 shoves and show what they are\n- There is no blackglass wall\n\n## Asked for (the dev)\n- [ ] Fake walls: when shoved they become crumbling blackglass walls\n- [ ] A few more shoves break them open entirely\n\n## Assumed, correct if wrong\n- Before the first shove a fake wall looks almost like any other, with one faint tell for a careful player\n- 3 more shoves break it, set in data\n- Shoving is loud, and monsters can break them, as with crumbling walls\n\n## Done when\n- [ ] The Library has an entry for the blackglass wall\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs …"
+    },
+    {
+     "n": 270,
+     "title": "[2.13] Pillars that rise and fall on a timer and can crush",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/270",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:05Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nWalls that come and go with time, to be crossed on the beat.\n\n## Today (main, version 2.8)\n- Crystal and log pillars only fall once, when shoved\n- No wall rises or sinks on its own\n\n## Asked for (the dev)\n- [ ] Walls that go up and down with time\n- [ ] As pillars, they can squish you if you are not careful\n\n## Assumed, correct if wrong\n- A pillar rises out of the floor and crushes whoever stands on it\n- A warning (dust, grinding) comes before each rise\n- In 2-player both players see the same timing\n\n## Done when\n- [ ] There is always a safe place to wait\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n--- …"
+    },
+    {
+     "n": 271,
+     "title": "[2.13] Falling blocks: some drop and stay, some cycle",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/271",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:03Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nThe opposite of the rising pillars: blocks that come down from the roof.\n\n## Today (main, version 2.8)\n- Nothing drops from the roof onto the player as a block\n\n## Asked for (the dev)\n- [ ] Some drop when you come near, and stay down\n- [ ] Some go up and down on a cycle\n\n## Assumed, correct if wrong\n- A dropped block is a wall from then on, so it can change the layout\n- A shadow or falling dust shows where one will land\n\n## Done when\n- [ ] A block that stays down never closes the only way on\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New words are in `data/`, and the design docs change in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 272,
+     "title": "[2.9] The Vigil: one light enrages it, only double light stops it",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/272",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:29:39Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Order** build before #188 and #189 (both design puzzles around the Vigil and light)\n\n## Now\n- It chases and bites whatever it sees\n- One light does nothing\n- Two bright lights at once send it into a corner for good\n\n## Do\n- [ ] Calm Vigil: watches a player from a distance, spinning on the spot\n- [ ] Calm Vigil: approaches only if the player comes closer\n- [ ] One mild to bright light on it (a torch) enrages it: it chases and starts charging\n- [ ] Only very bright or double light disables it: torch off mirror crystal, flare plus torch, two players' torches\n- [ ] Update the text that says one light is nothing: creature `rule` (`data/creatures.json`), README, `specs/design.md`, the diary slip \"One lamp made it laugh\", and the test \"one light is nothing to a Vigil\"\n- [ ] Log the change in `specs/decisions.md`\n\n## Assumed …"
+    },
+    {
+     "n": 273,
+     "title": "[2.13] Obsidian Ruins look: older traps and plants rebuilt as ancient machines",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/273",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:32:02Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Goal\nEverything that hurts or grows in the Ruins is a machine some older people built.\n\n## Asked for (the dev)\n- [ ] Most of the older traps return\n- [ ] They and the plants are rebuilt as mechanical versions, in the look below\n\n## The look\n- **Stone:** dark, close-fitted blocks in stepped, terraced shapes, carved with square-cornered glyphs and heavy-browed mask faces\n- **Metal:** tarnished gold, brass and green-stained copper, hammered into flat geometric plates\n- **Workings:** exposed toothed wheels, chains, counterweights, ratchets and pistons, set into the stone; steam hisses from vents\n- **Edges:** jagged blades and shards of black volcanic glass\n- **Power:** a deep red glow in carved channels and sockets, brightening just before something fires\n- **Plants:** …"
+    },
+    {
+     "n": 274,
+     "title": "[2.13] Obsidian Ruins monsters: clever ones that look after themselves",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/274",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:36:17Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "approved",
+      "creature",
+      "levels",
+      "art and sound"
+     ],
+     "body": "**Version** 2.13 · **Depends on** #265, #267\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nFew monsters, and they know the Ruins better than you do.\n\n## Asked for (the dev)\n- [ ] Enemies exist, but the Ruins is driven by puzzles more than by them\n- [ ] They are much more intelligent and self-preserving than in other biomes\n- [ ] Blocks can crush them, so they keep out of the way\n\n## Who lives here (decided by dev, 2026-12-29)\nThe main enemies:\n- **Spectral enemies**, like the Wick (the cold wisp) and the Shade. Blocks do not crush them\n- **Patience**, on every level of the Ruins. It is spectral, and part of the mythology of the tunnels and the ruin\n- **The Ruins Guardians:** four undead-looking humanoids with animal heads (jackal, lion, crocodile, falcon). Each is intelligent, with its own foil and its own behaviour\n- **Each …"
+    },
+    {
+     "n": 275,
+     "title": "Playtest: dodge the needles on a real phone",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/275",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:38:05Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "awaiting playtest"
+     ],
+     "body": "**Follows** #137\n\n## Goal\nCheck needles can be seen and dodged on a real phone. Built in #154, not yet tried on a device.\n\n## Check\n- [ ] Needles are readable on a phone screen\n- [ ] Needles can be dodged with touch controls\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 277,
+     "title": "[3.0] Competitive multiplayer - investigate ghost racing through one large procedural level",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/277",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:04:57Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Part of** #138 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Goal\nInvestigate Phantom Abyss style multiplayer, where players race through the same large procedural level and see each other only as ghosts.\n\n## Do\n- [ ] Each player plays their own copy of one large procedurally generated level, with their own challenges\n- [ ] Other players appear only as ghosts doing things, and cannot affect you\n- [ ] Players compete for best time, first to finish, or not dying\n- [ ] Compare live ghosts (dev's ask: simultaneous) with recorded ghosts ([Phantom Abyss](https://store.steampowered.com/app/989440/) is described as [asynchronous multiplayer](`` https://www.unrealengine.com/en-US/developer-interviews/phantom-abyss-combines-battle-royal-asynchronous-multiplayer-and-procedural-generation ``))\n- [ ] Find what connection or server each needs, what it costs, and what privacy …"
+    },
+    {
+     "n": 278,
+     "title": "[3.0] Decide the route to a Steam release (wrap or Godot rebuild)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/278",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-29T23:59:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision"
+     ],
+     "body": "Findings from the 29 December 2026 evaluation, based on main at c439e0e (2.8). Nothing is built and nothing is decided.\n\n**Goal:** release on Steam.\n\n## Summary\n- **Steam does not need Godot.** Wrapping the current web game (Electron) is far less work. Suggested first.\n- A Godot port rewrites about 1 MB of JavaScript and 0.3 MB of tests. Data, art and recorded sound carry over.\n- AI use is allowed on Steam, but must be disclosed.\n\n## Wrap or rebuild\n| | Wrap the web game | Godot rebuild |\n|---|---|---|\n| Work | Small to medium | Very large |\n| Tests and balance | Kept | Re-proven |\n| Code bases | One | Two |\n| Steam features | steamworks.js | GodotSteam |\n\n## Godot rebuild, if chosen\n- Desktop only (Windows, then Linux / Steam Deck). Web game stays as the free version.\n- GDScript; C# as the fallback if speed fails.\n- Stages: trial (one level), foundations, rules, views, screens and …"
+    },
+    {
+     "n": 279,
+     "title": "[2.11] Flooded cave ice: slippery floor and a sliding block for switch puzzles",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/279",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T00:04:28Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #247\n\n## Goal\nCold rooms in the Flooded cave have ice that you and a pushed block slide on.\n\n## Now (checked on main, version 2.8)\n- Cold rooms slow you and show rime, breath and a remark. No floor is slippery\n- Crates are pushed or dragged and stop where you leave them\n\n## Do (dev's notes)\n- [ ] Icy floor in the cold rooms of the Flooded cave\n- [ ] A block that, once pushed, slides until something stops it, or until it has gone one tile off the slippery floor\n- [ ] Players slide on the ice when they stop moving: they carry on a little\n- [ ] Momentum is partly kept when turning slightly\n- [ ] The sliding block can be a puzzle: push it onto a switch\n- [ ] Monsters that move along the ground slide on it too. Anything that floats does not\n\n## Assumed, correct if wrong\n- The block is a new piece, ordinary crates …"
     }
    ],
    "status": "Active",
