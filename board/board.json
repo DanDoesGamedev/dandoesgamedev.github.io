@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:27:04.409Z",
+ "updated": "2026-12-30T21:36:16.800Z",
  "total": 547,
  "games": [
   {
@@ -5845,12 +5845,12 @@
     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
     "status": null,
     "epic": true,
-    "updated": "2026-12-30T15:22:05Z",
+    "updated": "2026-12-30T21:08:40Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
-    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #280 (crash: first)\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n- [ ] #281\n- [ ] #282\n- [ ] #283\n- [ ] #284\n- [ ] #285\n- [ ] #286 (decision)\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209 …"
+    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313 |\n| 2.12 | #330 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #280 (crash: first)\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n- [ ] #281\n- [ ] #282\n- [ ] #283\n- [ ] #284\n- [ ] #285\n- [ ] #286 (decision)\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] …"
    },
    "issues": [
     {
@@ -7325,13 +7325,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/272",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T14:58:08Z",
+     "updated": "2026-12-30T15:32:27Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #325 (light strength)\n**Order** build before #188 and #189 (both design puzzles around the Vigil and light)\n\n## Now\n- It chases and bites whatever it sees\n- One light does nothing\n- Two bright lights at once send it into a corner for good\n\n## Light on it\n| Summed strength | Vigil |\n|---|---|\n| None | Calm |\n| Above 0, below 1.0 (torch, flare, wall torch, glowcap, crank lamp) | Angry |\n| 1.0 or more (two torches, flare plus dim light) | Disabled for the rest of the level |\n\n## Calm and angry\n| | Calm | Today | Angry |\n|---|---|---|---|\n| Charge starts from (tiles) | 2.0 (-15%) | 2.4 | 2.8 (+15%) |\n| Wait between charges (s) | 1.3 (15% less often) | 1.1 | 0.95 (15% more often) |\n| Windup (s) | 0.45 | 0.45 | 0.45 |\n\n## Do\n- [ ] Calm: watches a player from a distance, spinning on the spot\n- [ ] Calm: approaches …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #325 (light strength)\n**Order** build before #188 and #189 (both design puzzles around the Vigil and light)\n\n## Now\n- It chases and bites whatever it sees\n- One light does nothing\n- Two bright lights at once send it into a corner for good\n\n## Light on it\nThe Vigil is the exception to #325: it **adds up** the lights on it. Other monsters take only the highest.\n\n| Total on it | Vigil |\n|---|---|\n| Under 0.25 | Calm |\n| 0.25 to under 1.0 (torch, flare, wall torch, glowcap, crank lamp) | Angry |\n| 1.0 or more (two torches, flare plus a 0.25, any explosion) | Disabled for the rest of the level |\n\n## Calm and angry\n| | Calm | Today | Angry |\n|---|---|---|---|\n| Charge starts from (tiles) | 2.0 (-15%) | 2.4 | 2.8 (+15%) |\n| Wait between charges (s) | 1.3 (15% less often) | 1.1 | 0.95 (15% more often) |\n| Windup (s) …"
     },
     {
      "n": 273,
@@ -7416,20 +7416,6 @@
       "mechanic"
      ],
      "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #247\n\n## Goal\nCold rooms in the Flooded cave have ice that you and a pushed block slide on.\n\n## Now (checked on main, version 2.8)\n- Cold rooms slow you and show rime, breath and a remark. No floor is slippery\n- Crates are pushed or dragged and stop where you leave them\n\n## Do (dev's notes)\n- [ ] Icy floor in the cold rooms of the Flooded cave\n- [ ] A block that, once pushed, slides until something stops it, or until it has gone one tile off the slippery floor\n- [ ] Players slide on the ice when they stop moving: they carry on a little\n- [ ] Momentum is partly kept when turning slightly\n- [ ] The sliding block can be a puzzle: push it onto a switch\n- [ ] Monsters that move along the ground slide on it too. Anything that floats does not\n\n## Assumed, correct if wrong\n- The block is a new piece, ordinary crates …"
-    },
-    {
-     "n": 280,
-     "title": "[2.9] Bug: the game freezes when noise reaches a sondeclutch",
-     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/280",
-     "status": null,
-     "epic": false,
-     "updated": "2026-12-30T01:52:13Z",
-     "repo": "thetunnels.io",
-     "labels": [
-      "bug",
-      "art and sound"
-     ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Priority: first.** It stops The Hatching and The Gauntlet from being finished, and can happen anywhere there are eggs.\n\n## Found\nReproduced on version 2.8 in both levels. The world stops the moment the eggs start to rattle, and does not come back.\n\n- `sample()` in `audio.js` calls `s.stop()` before `s.start()` whenever a sound is given a length. Browsers refuse that: *cannot call stop without calling start first*\n- The egg rattle is the only sound given a length, so only eggs do it\n- The error is thrown inside the frame, before the next frame is asked for, so the whole game stops\n- `scripts/test-fungal.mjs` passes because it has no sound\n\n## Do\n- [ ] Start the sound before setting when it stops\n- [ ] A sound that fails can never stop the game: catch it and play on\n\n## Done when\n- [ ] Eggs rattle and open in The Hatching and The …"
     },
     {
      "n": 281,
@@ -8022,17 +8008,17 @@
     },
     {
      "n": 325,
-     "title": "[2.9] Light strength: every source has a value, and they add up",
+     "title": "[2.9] Light levels: values for every source, torch beam and Blacksmog dimming",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/325",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T14:58:07Z",
+     "updated": "2026-12-30T21:10:28Z",
      "repo": "thetunnels.io",
      "labels": [
       "bug",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Order** build before #272\n\n## Now\n- A monster is lit or not. There are no strength values\n- Only special cases add up: two torches, flare plus torch, torch plus its crystal reflection\n- A glowcap, a crank lamp and a full torch mostly count the same to a monster\n- Wall torches are only seen by some monsters\n- Each source is drawn with its own reach and brightness\n\n## Values\n| Light | Strength |\n|---|---|\n| Flare | 0.75 |\n| Torch (normal), crank lamp | 0.5 |\n| Dim torch, wall torch, glowcap | 0.25 |\n\n## Do\n- [ ] Each light source has a strength, in data\n- [ ] Where lights overlap, their strengths add (two players' torches = 1.0)\n- [ ] Every monster's light rules read the summed strength where it stands\n- [ ] Wall torches count as light for every monster that reacts to light\n- [ ] Drawing matches strength: any two sources …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Order** build before #272\n\n## Now\n- A monster is lit or not. There are no light levels\n- A torch on its last pip makes a Weeper creep\n- Wall torches are only seen by some monsters\n- Each source is drawn with its own reach and brightness\n\n## Light levels\n| Level | Name |\n|---|---|\n| 0.0 | Dark |\n| 0.15 | Ambient |\n| 0.25 | Dimly lit |\n| 0.33 | Poorly lit |\n| 0.5 | Well lit |\n| 0.75 | Brightly lit |\n| 1.0 | Blinding |\n\n## Sources\n| Source | Level |\n|---|---|\n| Bad air blast and all explosions | 1.0 |\n| Flare | 0.75 |\n| Torch, crank lamp | 0.5 |\n| Wall torch, dimmed torch, last-pip torch, lit glowcap, Faerie Moss | 0.25 |\n| Reedling, sondebulb (ambient lights) | 0.15 |\n\n## Rules\n- [ ] **Lights do not add.** Only the highest level at a spot counts\n- [ ] Exception: the Vigil, and any monster with the same trait, sums them …"
     },
     {
      "n": 326,
@@ -8074,6 +8060,19 @@
       "mechanic"
      ],
      "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #216, which builds the living glass this copies, and #328 for the doors\n\n## Goal\nBrambles creep over the floor and warn you that a thick bramble door is near.\n\n## Do\n- [ ] Living brambles work as living glass does (#216): they spread the way rot does, you can sneak over them safely, and otherwise they cut you\n- [ ] One rule for both, with a look, sound, name and Library entry of its own for each\n- [ ] They grow on the way up to a thick bramble door, so you meet them first\n- [ ] They keep the same spread limit, and leave important pieces clear (#179)\n\n## Done when\n- [ ] Every thick bramble door in the Forest has living brambles before it\n- [ ] Nobody can be shut in, alone or in a pair\n- [ ] New words are in `data/`, and the design docs change in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by …"
+    },
+    {
+     "n": 330,
+     "title": "[2.12] Playtest review: mimic ideas for each biome",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/330",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T21:08:32Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision"
+     ],
+     "body": "**Version** 2.12\n\n> **The dev:** review the idea. Write the codes to keep or rework under *Decide*, or close the issue to drop mimics. No work starts before the `approved` label.\n\n## Goal\nDecide whether mimics belong in The Tunnels, and if so which ones.\n\n## Where it stands\n- The dev (2026-12-30): \"not keen on any of them but the idea needs review\"\n- Nothing is built. These are proposals only\n- Scenery poses (M2, U3, B1) need #313 to #316 first\n\n## The ideas\n\n| Code | Biome | Mimic | Poses as | Tell | What it does | Beat it or use it |\n|---|---|---|---|---|---|---|\n| T1 | Tunnels | Sconce | Wall torch | Mothrits fly into it and never come out. | Eats moths. Snaps at you if you pass within reach. | A thrown stone shuts it for a few seconds. Use it to get rid of Mothrits. |\n| T2 | Tunnels | Grudge | Boulder | Small puffs of dust, like breathing. | Shove it and a second later it rolls back …"
     }
    ],
    "status": "Active",
