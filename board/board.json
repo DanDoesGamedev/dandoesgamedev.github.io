@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T07:22:55.310Z",
- "total": 531,
+ "updated": "2026-12-30T15:27:04.409Z",
+ "total": 547,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5845,12 +5845,12 @@
     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
     "status": null,
     "epic": true,
-    "updated": "2026-12-30T01:53:49Z",
+    "updated": "2026-12-30T15:22:05Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
-    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300 |\n| 2.11 | #243, #246, #249, #250, #251, #255 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #280 (crash: first)\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n- [ ] #281\n- [ ] #282\n- [ ] #283\n- [ ] #284\n- [ ] #285\n- [ ] #286 (decision)\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209\n- [ ] …"
+    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #280 (crash: first)\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n- [ ] #281\n- [ ] #282\n- [ ] #283\n- [ ] #284\n- [ ] #285\n- [ ] #286 (decision)\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209 …"
    },
    "issues": [
     {
@@ -7192,14 +7192,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/263",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T23:32:17Z",
+     "updated": "2026-12-30T15:00:34Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels",
       "mechanic",
       "art and sound"
      ],
-     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Depends on** the Obsidian Ruins (#139) for its ending\n\n## Asked for (the dev)\nAn item with no purpose, in one of Tunnels levels 1 to 4. Placeholder until decided: **Bestie**, a stuffed dog toy that looks like a West Highland terrier. Bringing it all the way to the hidden ruins level is a secret. In the spirit of the Spelunky eggplant.\n\n## Do\n- [ ] Bestie lies behind a crumbling wall in one of Tunnels 1 to 4\n- [ ] It only appears once the diary is 100% complete (etchings and two-player pages do not count)\n- [ ] It does nothing at all\n- [ ] It only survives a continuous run. Starting from level select never gives it\n- [ ] It can be lobbed past squeeze gaps (#259)\n\n## Already true today\n- A held item goes with you into the next level (keys and sigils do not)\n- Starting from level select gives empty hands\n\n## …"
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Depends on** the Obsidian Ruins (#139) for its ending\n\n## Asked for (the dev)\nAn item with no purpose, in one of Tunnels levels 1 to 4. Placeholder until decided: **Bestie**, a stuffed dog toy that looks like a West Highland terrier. Bringing it all the way to the hidden ruins level is a secret. In the spirit of the Spelunky eggplant.\n\n## Do\n- [ ] Bestie only appears on Hard. On Easy and Normal the crumbling wall is still there, with nothing behind it\n- [ ] Bestie lies behind a crumbling wall in one of Tunnels 1 to 4\n- [ ] It only appears once the diary is 100% complete (etchings and two-player pages do not count)\n- [ ] It does nothing at all\n- [ ] It only survives a continuous run. Starting from level select never gives it\n- [ ] It can be lobbed past squeeze gaps (#259)\n\n## The challenge\nCarry Bestie from …"
     },
     {
      "n": 264,
@@ -7321,17 +7321,17 @@
     },
     {
      "n": 272,
-     "title": "[2.9] The Vigil: one light enrages it, only double light stops it",
+     "title": "[2.9] The Vigil: light enrages it, strength 1.0 disables it",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/272",
      "status": null,
      "epic": false,
-     "updated": "2026-12-29T23:29:39Z",
+     "updated": "2026-12-30T14:58:08Z",
      "repo": "thetunnels.io",
      "labels": [
       "creature",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Order** build before #188 and #189 (both design puzzles around the Vigil and light)\n\n## Now\n- It chases and bites whatever it sees\n- One light does nothing\n- Two bright lights at once send it into a corner for good\n\n## Do\n- [ ] Calm Vigil: watches a player from a distance, spinning on the spot\n- [ ] Calm Vigil: approaches only if the player comes closer\n- [ ] One mild to bright light on it (a torch) enrages it: it chases and starts charging\n- [ ] Only very bright or double light disables it: torch off mirror crystal, flare plus torch, two players' torches\n- [ ] Update the text that says one light is nothing: creature `rule` (`data/creatures.json`), README, `specs/design.md`, the diary slip \"One lamp made it laugh\", and the test \"one light is nothing to a Vigil\"\n- [ ] Log the change in `specs/decisions.md`\n\n## Assumed …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #325 (light strength)\n**Order** build before #188 and #189 (both design puzzles around the Vigil and light)\n\n## Now\n- It chases and bites whatever it sees\n- One light does nothing\n- Two bright lights at once send it into a corner for good\n\n## Light on it\n| Summed strength | Vigil |\n|---|---|\n| None | Calm |\n| Above 0, below 1.0 (torch, flare, wall torch, glowcap, crank lamp) | Angry |\n| 1.0 or more (two torches, flare plus dim light) | Disabled for the rest of the level |\n\n## Calm and angry\n| | Calm | Today | Angry |\n|---|---|---|---|\n| Charge starts from (tiles) | 2.0 (-15%) | 2.4 | 2.8 (+15%) |\n| Wait between charges (s) | 1.3 (15% less often) | 1.1 | 0.95 (15% more often) |\n| Windup (s) | 0.45 | 0.45 | 0.45 |\n\n## Do\n- [ ] Calm: watches a player from a distance, spinning on the spot\n- [ ] Calm: approaches …"
     },
     {
      "n": 273,
@@ -7666,18 +7666,18 @@
     },
     {
      "n": 298,
-     "title": "[2.9] Decide: a fungus lance, a plant that strikes at sound and can open the way",
+     "title": "[2.9] Decide: the Listening Lancewillow, a forest plant that lunges at noise",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/298",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T01:52:49Z",
+     "updated": "2026-12-30T15:22:01Z",
      "repo": "thetunnels.io",
      "labels": [
       "decision",
       "creature",
       "mechanic"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nMake sound a tool: you send a noise along the Sondebulbs, and something at the far end acts on it.\n\n## Idea (from the playtest)\nA living plant near a door that lashes out at sound. Today nothing in the biome opens to sound alone; a Fungal Clicker has to be led to a lever.\n\n## Proposed\n- It is rooted, and strikes in a straight line at any noise near it, an echo from a bulb too\n- What it hits breaks: a cracked wall, a growth across the way, a monster. You too, for one wound\n- It takes a few seconds to draw back, which is when you pass\n\n## Decide\n\n**What does it open?**\n\n- [ ] It breaks what it hits, so you aim it by where the noise is **(recommended)**: one rule, and it is both a danger and a tool\n- [ ] It works one door it is wired …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answered. Add the `approved` label to start it. No work starts before that.\n\n**Changed 2026-12-30:** this was a fungus lance for the Fungal Creep. It is now a plant of the **Underground Forest**.\n\n## Goal\nMake sound a tool: enough noise in one place, and something acts on it.\n\n## Dev's answers (2026-12-30)\n- The Listening Lancewillow needs **a lot of noise in its area** before it reacts\n- A meter fills from **how loud it is over time**. Different noises do not count for more, unlike a Sondebloom\n- When it is full: about **0.5 s of warning**, then it lunges and harms what it hits\n- It can break thick bramble doors (#328) and cracked walls\n\n## Proposed (numbers go in `data/tunables.json`)\n- It is rooted, and lunges in a straight line at where the latest noise came from\n- It hits you, your partner and monsters alike. You …"
     },
     {
      "n": 299,
@@ -7685,14 +7685,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/299",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T01:52:51Z",
+     "updated": "2026-12-30T12:56:23Z",
      "repo": "thetunnels.io",
      "labels": [
       "decision",
       "creature",
       "art and sound"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nGlooms do not suit this biome, but something on the wall works well with the vines.\n\n## Idea (from the playtest)\nA flytrap or corpse plant fixed to the wall. It bites, and the vines round it pull you towards it.\n\n## Proposed\n- It never moves. It bites whatever comes within a tile of it, for one wound, then has to open again\n- Wallcreepers (#295) grow round it and pull towards it\n- It bites monsters too, so it can be used\n\n## Decide\n\n**Does it replace the Gloom here?**\n\n- [ ] Yes, in every Fungal Creep level **(recommended)**: Glooms stay in the other biomes\n- [ ] No, use both\n\n**How is it told apart from the Mantrap Door?**\n\n- [ ] A new plant that looks related: same family, always open, on a wall **(recommended)**\n- [ ] The Mantrap …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nGlooms do not suit this biome, but something on the wall works well with the vines.\n\n## Idea (from the playtest)\nA flytrap or corpse plant fixed to the wall. It bites, and the vines round it pull you towards it.\n\n## Proposed\n- It never moves. It bites whatever comes within a tile of it, for one wound, then has to open again\n- Wallcreepers (#295) grow round it and pull towards it\n- It bites monsters too, so it can be used\n\n## Decide\n\n**Does it replace the Gloom here?**\n\n- [x] Yes, in every Fungal Creep level **(recommended)**: Glooms stay in the other biomes\n- [ ] No, use both\n\n**How is it told apart from the Mantrap Door?**\n\n- [x] A new plant that looks related: same family, always open, on a wall **(recommended)**\n- [ ] The Mantrap …"
     },
     {
      "n": 300,
@@ -7700,13 +7700,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/300",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T01:52:53Z",
+     "updated": "2026-12-30T15:22:04Z",
      "repo": "thetunnels.io",
      "labels": [
       "decision",
       "levels"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Found\nThe first five levels each add about one piece and little else. They should be taught early, then made harder by mixing monsters into them.\n\n| Level | New here |\n|---|---|\n| The Quiet Field | Sondebulbs |\n| The Answer | Fungal Clicker, levers it pulls |\n| The Rot Garden | moss with rot and a crate |\n| The First Bloom | Sondebloom, Fungal Scout |\n| The Reeking Doors | Flenser, Gunksprayers |\n| The Hatching | eggs |\n| The Smoke Beds | smokers, chemshrooms, vines |\n| The Bitten Door | Mantrap Door |\n| The Gauntlet | all of it |\n\n## Decide\n\n**How many levels?**\n\n- [ ] Keep nine. Teach every piece in the first three, and make the other six mixes **(recommended)**: the Underground Forest on the other side of the fork also has nine, so …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Found\nThe first five levels each add about one piece and little else. They should be taught early, then made harder by mixing monsters into them.\n\n| Level | New here |\n|---|---|\n| The Quiet Field | Sondebulbs |\n| The Answer | Fungal Clicker, levers it pulls |\n| The Rot Garden | moss with rot and a crate |\n| The First Bloom | Sondebloom, Fungal Scout |\n| The Reeking Doors | Flenser, Gunksprayers |\n| The Hatching | eggs |\n| The Smoke Beds | smokers, chemshrooms, vines |\n| The Bitten Door | Mantrap Door |\n| The Gauntlet | all of it |\n\n## Dev's answer (2026-12-30)\nThe recommended teaching pattern is approved: every piece is taught in the first three levels, and the other six are mixes. **Still needed:** the `approved` label.\n\n## Decide …"
     },
     {
      "n": 301,
@@ -7728,12 +7728,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/302",
      "status": null,
      "epic": false,
-     "updated": "2026-12-30T01:52:57Z",
+     "updated": "2026-12-30T15:22:03Z",
      "repo": "thetunnels.io",
      "labels": [
       "levels"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #293, and #298 for the door\n\n## Found\n22 Sondebulbs and 3 Mothrits. Nothing in it can hurt you. A creepy start, but no puzzle and no danger.\n\n## Do\n- [ ] Keep the quiet, empty beginning\n- [ ] Then a way that opens only when you send a sound along the bulbs from far away\n- [ ] One thing that hears the bulbs, met alone, so that noise has a price\n\n## Done when\n- [ ] It cannot be finished by walking straight through\n- [ ] The first bulbs can still be tried in safety\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #293. The door no longer waits on #298, which moved to the Underground Forest\n\n## Found\n22 Sondebulbs and 3 Mothrits. Nothing in it can hurt you. A creepy start, but no puzzle and no danger.\n\n## Do\n- [ ] Keep the quiet, empty beginning\n- [ ] Then a way that opens only when you send a sound along the bulbs from far away. Proposed: the sound draws a Fungal Clicker past a lever, which it pulls\n- [ ] One thing that hears the bulbs, met alone, so that noise has a price. The same Clicker can be both\n\n## Done when\n- [ ] It cannot be finished by walking straight through\n- [ ] The first bulbs can still be tried in safety\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 303,
@@ -7854,6 +7854,226 @@
       "ui"
      ],
      "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nPicking Story always opens the whole character page first, with the Singleplayer and Multiplayer buttons under it.\n\n## Do\n- [ ] The first time you play, the character page opens as it does today\n- [ ] After that, a small picture with the player's name sits beside the menu, or above it on a phone\n- [ ] Clicking it opens and closes the full choices\n- [ ] Singleplayer and Multiplayer come first and are the biggest things on the page\n\n## Done when\n- [ ] Starting a game takes one step fewer for a returning player\n- [ ] A saved character is never lost, and one imported from settings counts as chosen\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 313,
+     "title": "[2.11] Decide: which decorations each biome gets",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/313",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:21Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "biome",
+      "levels"
+     ],
+     "body": "> **The dev:** tick or change under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nEach biome has its own set of scenery. The sets are also what mimics can pose as.\n\n## Proposed sets (dev's notes: immovable rocks, barrels, floor marks, flowers, growths)\n| Biome | Walk through | Solid |\n|---|---|---|\n| Tunnels | cracks, moss patches, small pale flowers | standing rock, old barrel |\n| Mines | drag marks, spilled ore dust, dropped tools | barrel, stacked timber, spoil heap |\n| Flooded cave | silt stains, shells, weed | wet rock, rotten barrel |\n| Crystal cavern | dust glints, tiny crystal buds | stone lump with crystals |\n| Fungal Creep | spore stains, small caps, webby growth | giant mushroom stump |\n| Underground Forest | leaf litter, flowers, roots | tree stump, mossy rock |\n| Blackstone | scorch marks, ash, claw scratches | black standing stone | …"
+    },
+    {
+     "n": 314,
+     "title": "[2.11] Decoration symbol: scatter walk-through scenery off the grid",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/314",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:55Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "enhancement",
+      "biome",
+      "levels"
+     ],
+     "body": "**Depends on** #313, and #317 (between-tile placement, 2.10)\n\n## Goal\nA level marks a spot, and the game fills the area round it with random scenery that does not sit in rows.\n\n## Now (checked on main)\n- Ferns, rubble, timber frames and trees are placed by each biome's settings; a level cannot say \"put scenery here\"\n\n## Do\n- [ ] A decoration symbol in the level data, usable in the editor\n- [ ] `data/` rows for each decoration (id, biome, size, walk-through or solid, weight)\n- [ ] Around each symbol, pick pieces at random and place them within a radius, off the grid and able to sit close together\n- [ ] Radius and count are in `data/tunables.json`\n- [ ] Seeded by level and tile: the same after a retry and for both players\n- [ ] Nothing lands in rock or on a gate, device, pickup or noisy floor\n- [ ] Drawn in both views; each piece can be drawn on its own, so a mimic can reuse it\n\n## Done …"
+    },
+    {
+     "n": 315,
+     "title": "[2.11] Solid scenery (rocks, barrels) that never blocks a passage",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/315",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:23Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "enhancement",
+      "biome",
+      "levels"
+     ],
+     "body": "**Depends on** #313, #314\n\n## Goal\nSome scenery cannot be walked through or moved, and it never closes or narrows a way past.\n\n## Do\n- [ ] Solid pieces collide for players, monsters and pushed things\n- [ ] A piece is placed only if the passage beside it stays at least 2 tiles wide, and there is room to push a crate, log or boulder past; otherwise it is left out\n- [ ] Monster path-finding goes round them\n- [ ] Short pieces do not block sight or torchlight\n- [ ] `scripts/check-stuck.mjs` and the bot playthrough count solid pieces\n\n## Done when\n- [ ] A test fails if any level or generated map has a way through blocked by scenery, for 1 and 2 players\n- [ ] Level difficulty is re-checked where solid pieces were added\n- [ ] Works by touch at 390×844\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 316,
+     "title": "[2.11] Put scenery into the levels and Endless",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/316",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:24Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "levels"
+     ],
+     "body": "**Depends on** #314, #315. Best done while each biome's levels are reshaped (#244 to #252).\n\n## Do\n- [ ] Place decoration symbols in the story levels, biome by biome\n- [ ] The generator places them in Endless rooms, using each biome's set\n- [ ] Leave hint spots and tight puzzles clear\n\n## Done when\n- [ ] Every biome shows its own set\n- [ ] All tests pass, level tests included\n- [ ] Checked by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 317,
+     "title": "[2.10] Let a level place things off the tile centre or between tiles",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/317",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:37:47Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "tool"
+     ],
+     "body": "## Goal\nEverything a level places sits in the middle of a tile, so levels read as a grid. A level should be able to set a thing off centre, or between two tiles.\n\n**Depends on:** #233 (the level template gets the new field), #230 (the placing code is in `sim.js`)\n\n## What is true now\n- Bodies already move and collide anywhere, not only on tile centres\n- `readMap` puts each map letter at the centre of its tile (`x + .5`, `y + .5`)\n- Walls, floors, gates and hazards **are** the tiles. Moving walls is #322\n\n## Do\n- [ ] A level file field that shifts one placed thing: `\"offset\": [[x, y, dx, dy]]` (tile, then shift in tiles; a fifth value `\"under\"` for the lower map)\n- [ ] Keep `dx` and `dy` within ±0.45, so a thing's centre stays in its own tile and tile lookups still work\n- [ ] Apply to loose things only: monster and player starts, items, pushable objects\n- [ ] Things tied to their tile …"
+    },
+    {
+     "n": 318,
+     "title": "[2.10] Shift loose things off centre by themselves when a level loads",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/318",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:41Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels"
+     ],
+     "body": "## Goal\nEven without hand-set offsets, loose things should not line up in rows. The game shifts them sensibly when a level loads.\n\n**Depends on:** #317\n\n## Do\n- [ ] On load, give loose things without a hand-set offset a small shift: a crate or rock leans against a wall beside it, items and monster starts sit a little off centre\n- [ ] The shift comes from the level and tile, not chance, so retries, both players and the level tests see the same place\n- [ ] A shift that would close a passage, or break a solve step, is dropped\n- [ ] Amounts and which things shift are data (`data/tunables.json` or the thing's own row)\n\n## Done when\n- [ ] The same level loads the same way every time\n- [ ] All tests pass, level tests included\n- [ ] Checked by eye on desktop and at 390×844\n\nThe automatic half (\"moving logically\") of the dev's request; #317 is the hand-set half.\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 319,
+     "title": "[2.10] Rename CLAUDE.md to AGENTS.md",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/319",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:37:51Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation"
+     ],
+     "body": "## Goal\nThe repo may move to Codex, which does not read `CLAUDE.md`.\n\n## Do\n- [ ] `git mv CLAUDE.md AGENTS.md` and leave no `CLAUDE.md`\n- [ ] Update anything that names `CLAUDE.md`\n- [ ] Remove wording that assumes one tool\n\n## Done when\n- [ ] No `CLAUDE.md` in the repo\n- [ ] A new Codex session and a new Claude Code session can each state the rules without being told where they are\n\n## Notes\n- Do this after the restructure (#228 to #238), as the last part of 2.10. It renames the `CLAUDE.md` that #236 and #238 leave behind, including the check from #238.\n- Claude Code 2.1.277 or later reads `AGENTS.md` itself when there is no `CLAUDE.md`: https://code.claude.com/docs/en/memory#agents-md\n- The \"Code: Claude\" line in the credits is not part of this.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 320,
+     "title": "[2.10] Write the rules into the repo, decisions split by category",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/320",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:43:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation"
+     ],
+     "body": "## Goal\nMany working rules and decisions are held in Claude project memory and project files, not in the repo. Another agent would not have them.\n\n**Depends on:** #319\n\n## Format\nRules live in files in the repo, laid out like `specs/decisions.md` (date, decision, why, supersedes; append-only), split into major categories. Proposed, one file each in `.dev/decisions/`:\n\n| File | Holds |\n|---|---|\n| `process.md` | Issues, pull requests, versions, CI, testing |\n| `design.md` | Design direction and rules for every level or monster |\n| `monsters.md` | Creatures and their behaviour |\n| `levels.md` | Levels, biomes, hazards, difficulty |\n| `two-player.md` | Co-op |\n| `interface.md` | Menus, phone layout, controls, story, art, sound |\n\n## Do\n- [ ] Keep all rule and decision files in `.dev/`; only `AGENTS.md` stays in the root\n- [ ] Exclude `.dev` from the published site in `deploy.yml`\n- [ ] …"
+    },
+    {
+     "n": 321,
+     "title": "[2.10] Let a non-Claude agent set up, run and check the game",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/321",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:24:47Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation"
+     ],
+     "body": "## Goal\nCodex or another agent should be able to do the same checks before opening a pull request.\n\n**Depends on:** #319\n\n## Do\n- [ ] In `AGENTS.md`: Node 20, how to serve the game locally, run `npm run test:quick` locally and leave `npm run test:levels` to CI\n- [ ] A setup script that any cloud agent can run (installs what the checks need)\n- [ ] A script that screenshots the game at desktop size and 390×844 touch, for the \"test on mobile\" rule\n- [ ] Say how the agent reads issues and opens pull requests, and the branch and one-issue-per-PR rules\n- [ ] Note what the agent cannot do without network access (Codex turns it off by default while working)\n\n## Done when\n- [ ] One issue is taken from start to pull request by a Codex session, with no Claude help\n\n## Notes\n- The game loads two scripts from the hub site; #237 removes that need.\n- Codex environments: …"
+    },
+    {
+     "n": 322,
+     "title": "[2.10] Let walls move off the tile grid",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/322",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:37:45Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "tool"
+     ],
+     "body": "## Goal\nWalls follow the grid, so every passage is a whole number of tiles wide and every corner is square. A level should be able to move them, so passages can have any width and angle. The game must collide, see and draw what is there, not only draw it differently.\n\n**Depends on:** #230, #233, #317\n\n## Proposed approach (not tried)\nKeep the tile map. Let a level move the **corners** where tiles meet, so a wall edge becomes a slanted line. A level with no moved corners is exactly the grid it is today.\n\nA finer grid (half tiles) would be simpler but still looks square and allows no angles.\n\n## Do\n- [ ] Level file field that moves corners, limited so tiles cannot fold over each other\n- [ ] One shared answer to \"is this point rock, and which tile is it\", used instead of rounding down the position\n- [ ] Collision for players, monsters and pushed things; bodies slide along slanted walls\n- [ …"
+    },
+    {
+     "n": 323,
+     "title": "[2.10] Roughen walls by themselves when a level loads",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/323",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:37:46Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels"
+     ],
+     "body": "## Goal\nWalls that nobody has shaped by hand still look like rock, not squares.\n\n**Depends on:** #322\n\n## Do\n- [ ] On load, move wall corners that have no hand-set value by a small amount\n- [ ] It comes from the level and corner, not chance, so retries, both players and the level tests see the same shape\n- [ ] A move that would close or pinch a passage, or break a solve step, is dropped\n- [ ] Amounts are data, and can differ by biome (mined tunnels straighter than natural caves)\n\n## Done when\n- [ ] The same level has the same shape every time\n- [ ] All tests pass, level tests included\n- [ ] Checked by eye on desktop and at 390×844\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 324,
+     "title": "[2.10] Playtest: review AGENTS.md and the rule files",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/324",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:43:09Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "awaiting playtest"
+     ],
+     "body": "**Follows** #319, #320, #321\n\n## Goal\nDan reads the instructions and rule files once the work is finished, to check they are right and current.\n\n## Check\n- [ ] `AGENTS.md` is short and says when to read each file\n- [ ] Each file in `.dev/decisions/` holds what its name says\n- [ ] No rule is missing, wrong or out of date\n- [ ] Choices Claude made that were never confirmed are marked\n- [ ] The DDGD.io template files too, if dandoesgamedev/ddgd.io#43 and dandoesgamedev/ddgd.io#44 are done\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 325,
+     "title": "[2.9] Light strength: every source has a value, and they add up",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/325",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T14:58:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Order** build before #272\n\n## Now\n- A monster is lit or not. There are no strength values\n- Only special cases add up: two torches, flare plus torch, torch plus its crystal reflection\n- A glowcap, a crank lamp and a full torch mostly count the same to a monster\n- Wall torches are only seen by some monsters\n- Each source is drawn with its own reach and brightness\n\n## Values\n| Light | Strength |\n|---|---|\n| Flare | 0.75 |\n| Torch (normal), crank lamp | 0.5 |\n| Dim torch, wall torch, glowcap | 0.25 |\n\n## Do\n- [ ] Each light source has a strength, in data\n- [ ] Where lights overlap, their strengths add (two players' torches = 1.0)\n- [ ] Every monster's light rules read the summed strength where it stands\n- [ ] Wall torches count as light for every monster that reacts to light\n- [ ] Drawing matches strength: any two sources …"
+    },
+    {
+     "n": 326,
+     "title": "Hard mode: dying loses whatever you were holding",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/326",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T15:00:32Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic"
+     ],
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n## Asked for (the dev)\n**On Hard only**, dying respawns you at the level start with empty hands, Bestie (#263) included. On Easy and Normal you respawn with the items you held, as today.\n\n## Today\nA retry gives back the item you started the level with, on every difficulty.\n\n## Do\n- [ ] On Hard, a retry after death starts with empty hands\n- [ ] On Hard, leaving the game and continuing after a death does not give the item back\n- [ ] Easy and Normal stay as they are\n- [ ] Say so where Hard is described, in How to play, `specs/design.md`, `specs/decisions.md`\n\n## Assumed, correct if wrong\n- This is every held item, not only Bestie\n- On Hard, restarting the level from the pause menu counts the same, so it cannot be used to keep an item\n- In 2-player on Hard, a retry empties both players' hands\n\n## Done when\n- [ ] …"
+    },
+    {
+     "n": 328,
+     "title": "[2.9] Underground Forest: thick bramble doors that break open",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/328",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T15:21:58Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Goal\nA way shut by growth, which only something heavy can open.\n\n## Do\n- [ ] A thick bramble growth that fills a doorway and blocks sight, with its own look and Library entry\n- [ ] It follows the cracked wall's rule: shoving does nothing, a blast or a heavy blow opens it\n- [ ] It **breaks open entirely** at the first such blow. It never becomes a crumbling wall\n- [ ] The Listening Lancewillow (#298) can break it, and cracked walls too\n- [ ] Placed in the forest levels, with living brambles in front (their own issue)\n\n## For whoever builds it\nA cracked wall is gate `y` in `data/gates.json`, and `becomes` names what it turns into. Here that is open floor. `loosen()` in `sim.js` changes the tile but leaves the wall in the list, so an opened one has to be taken out of it.\n\n## Related\n#251 (2.11) adds the Mantrap Door and the light door …"
+    },
+    {
+     "n": 329,
+     "title": "[2.9] Underground Forest: living brambles in front of the bramble doors",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/329",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T15:22:00Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #216, which builds the living glass this copies, and #328 for the doors\n\n## Goal\nBrambles creep over the floor and warn you that a thick bramble door is near.\n\n## Do\n- [ ] Living brambles work as living glass does (#216): they spread the way rot does, you can sneak over them safely, and otherwise they cut you\n- [ ] One rule for both, with a look, sound, name and Library entry of its own for each\n- [ ] They grow on the way up to a thick bramble door, so you meet them first\n- [ ] They keep the same spread limit, and leave important pieces clear (#179)\n\n## Done when\n- [ ] Every thick bramble door in the Forest has living brambles before it\n- [ ] Nobody can be shut in, alone or in a pair\n- [ ] New words are in `data/`, and the design docs change in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by …"
     }
    ],
    "status": "Active",
