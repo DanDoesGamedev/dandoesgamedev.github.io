@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T00:44:11.670Z",
- "total": 499,
+ "updated": "2026-12-30T07:22:55.310Z",
+ "total": 531,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5845,12 +5845,12 @@
     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
     "status": null,
     "epic": true,
-    "updated": "2026-12-30T00:03:18Z",
+    "updated": "2026-12-30T01:53:49Z",
     "repo": "thetunnels.io",
     "labels": [
      "Epic"
     ],
-    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #205, #254 |\n| 2.11 | #243, #246, #249, #250, #251, #255 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209\n- [ ] #205 (decision)\n\n### Smogs and air\n- [ ] #239\n- [ ] #220\n- [ ] #240 (after #239, #220)\n- [ ] #256\n- [ ] #257\n- [ ] …"
+    "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300 |\n| 2.11 | #243, #246, #249, #250, #251, #255 |\n\n## 2.9 Playtest patch\n\n### Bugs and fixes\n- [ ] #280 (crash: first)\n- [ ] #173\n- [ ] #174\n- [ ] #176\n- [ ] #197\n- [ ] #178\n- [ ] #181\n- [ ] #281\n- [ ] #282\n- [ ] #283\n- [ ] #284\n- [ ] #285\n- [ ] #286 (decision)\n\n### Core rules\n- [ ] #175\n- [ ] #186\n- [ ] #242\n- [ ] #182\n- [ ] #196\n- [ ] #195\n- [ ] #194\n- [ ] #217\n- [ ] #218\n- [ ] #179\n- [ ] #206\n- [ ] #207\n- [ ] #208\n- [ ] #209\n- [ ] …"
    },
    "issues": [
     {
@@ -7416,6 +7416,444 @@
       "mechanic"
      ],
      "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #247\n\n## Goal\nCold rooms in the Flooded cave have ice that you and a pushed block slide on.\n\n## Now (checked on main, version 2.8)\n- Cold rooms slow you and show rime, breath and a remark. No floor is slippery\n- Crates are pushed or dragged and stop where you leave them\n\n## Do (dev's notes)\n- [ ] Icy floor in the cold rooms of the Flooded cave\n- [ ] A block that, once pushed, slides until something stops it, or until it has gone one tile off the slippery floor\n- [ ] Players slide on the ice when they stop moving: they carry on a little\n- [ ] Momentum is partly kept when turning slightly\n- [ ] The sliding block can be a puzzle: push it onto a switch\n- [ ] Monsters that move along the ground slide on it too. Anything that floats does not\n\n## Assumed, correct if wrong\n- The block is a new piece, ordinary crates …"
+    },
+    {
+     "n": 280,
+     "title": "[2.9] Bug: the game freezes when noise reaches a sondeclutch",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/280",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:13Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Priority: first.** It stops The Hatching and The Gauntlet from being finished, and can happen anywhere there are eggs.\n\n## Found\nReproduced on version 2.8 in both levels. The world stops the moment the eggs start to rattle, and does not come back.\n\n- `sample()` in `audio.js` calls `s.stop()` before `s.start()` whenever a sound is given a length. Browsers refuse that: *cannot call stop without calling start first*\n- The egg rattle is the only sound given a length, so only eggs do it\n- The error is thrown inside the frame, before the next frame is asked for, so the whole game stops\n- `scripts/test-fungal.mjs` passes because it has no sound\n\n## Do\n- [ ] Start the sound before setting when it stops\n- [ ] A sound that fails can never stop the game: catch it and play on\n\n## Done when\n- [ ] Eggs rattle and open in The Hatching and The …"
+    },
+    {
+     "n": 281,
+     "title": "[2.9] Bug: sprinting into a wall uses up stamina",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/281",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:15Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nStamina drains while the sprint key and a direction are held (`pace()` in `sim.js`). It never checks that you moved. The same cause as #173, where footsteps sound against a wall.\n\n## Do\n- [ ] Stamina drains only for movement that really happened\n- [ ] Sliding along a wall still counts, by how far you slid\n\n## Done when\n- [ ] A test: a second of sprinting into a wall costs nothing\n- [ ] Tearing loose from vines and webs by running still works while they hold you in place\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 282,
+     "title": "[2.9] Bug: Faerie Moss is slow, lights too late and does not go dark",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/282",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:17Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Seen in** The Rot Garden\n\n## Found\n- **Lag:** while any moss tile changes height, every moss and vine shape in the level is built again, up to 20 times a second (`greensUp()` in `iso.js`)\n- **Up and down:** a hiding tile stands tall and sinks when lit. That is the movement\n- **Too slow:** a touch lights one tile every 0.3 s. The glow lasts 8 s, so a patch over about 26 tiles goes dark at one end before the other is lit\n- **Never dark:** monsters light it too, and every touch on a dark tile starts the patch again\n\n## Do\n- [ ] Moss stays flat and still. It hides spikes by covering them, and shows them when lit, the way a torch shows things\n- [ ] One touch lights the whole patch very quickly (proposed: under 0.5 s)\n- [ ] The whole patch goes dark together\n- [ ] Only the tiles that changed are built again\n\n## Done when\n- [ ] The Rot …"
+    },
+    {
+     "n": 283,
+     "title": "[2.9] Chemshrooms: a flare sets them off, and they grow back after 10 s",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/283",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:19Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Seen in** The Smoke Beds\n\n## Found\nOnly a bad air blast, another chemshroom, a step or a thrown stone sets one off. A flare lying beside one does nothing. Once it has gone off it is gone for good, which can waste the one beside a cracked wall.\n\n## Do\n- [ ] A lit flare near one sets it off, thrown or lying there\n- [ ] A burst chemshroom grows back after 10 s, small at first so it can be seen coming\n- [ ] It does not grow back under a player, a monster or a crate\n- [ ] Reach and time in data, Library text updated\n\n## Done when\n- [ ] Tests: flare beside it, flare too far away, back at 10 s\n- [ ] The Smoke Beds' cracked wall can still be opened after a wasted blast\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 284,
+     "title": "[2.9] Diary pages about the same creature are too close together, and a test for it",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/284",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:21Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nSteps between two pages on the same subject, measured on the maps:\n\n| Level | Pages | Steps |\n|---|---|---|\n| The Rotten Span | rotten bridge 1 and 2 | 7 |\n| **The Reeking Doors** | Flenser 1 and 2 | 9 |\n| The Blue Double | Sapphire Likeness 1 and 2 | 9 |\n| Footfalls | Hound 1 and 2 | 10 |\n| The Reek | Flenser 3 and 4 | 12 |\n| The Loom | Weaver 2 and 3 | 13 |\n| The Hollow Dark | Gloom 2 and 3 | 14 |\n| The Magnet Vault (also #181), The Other Voice | first two pages | 15 |\n| The Needle Walk, The Bone Yard, The Thin Blood | first two pages | 16 |\n| The Sluice | Undine 1 and 2 | 17 |\n| **The Answer**, The Relay | first two pages | 19 |\n\nBold: named in the playtest.\n\n## Do\n- [ ] A check in `scripts/check-levels.mjs`: two pages on one subject are at least 25 steps apart (number proposed, in data)\n- [ ] Any two pages are at least 6 …"
+    },
+    {
+     "n": 285,
+     "title": "[2.9] Diary: say plainly what \"older pages were folded inside\" means",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/285",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:23Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nThe line shows when you pick up a later page about something whose earlier pages you missed, for example on the other side of a fork. The game gives you the missed ones too. Nothing on screen says so, or which they are.\n\n## Do\n- [ ] Say what was gained and about what. Proposed: *\"Also found: 1 earlier page about the Flenser.\"*\n- [ ] The words stay in `data/text.json`\n\n## Done when\n- [ ] The line names the subject and the number of pages\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 286,
+     "title": "[2.9] Decide: the old parchment notes in 1-player",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/286",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:25Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "bug",
+      "decision"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Found\n- The nonsense page is in The Quiet Field: *\"every time you laughed, the whole field laughed. I miss that\"*\n- It is one of 16 notes on old parchment, written by one earlier explorer to another. Nothing says that, so alone it reads as nonsense\n- They show in 1-player on purpose (`specs/decisions.md`, 2026-12-28, #116). That was Claude's choice, not the dev's\n- They are not counted in the diary's percentage\n\n## Decide\n\n**Where do they appear?**\n\n- [ ] 2-player only **(recommended)**: they are about being two, and make sense there\n- [ ] Both, but rewritten so that they make sense alone\n\n**And the words?**\n\n- [ ] Rewrite the unclear ones, so each hints at how the creature behaves with two players **(recommended)**\n- [ ] Leave them\n\n## …"
+    },
+    {
+     "n": 287,
+     "title": "[2.9] A sound ring for every noisy step",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/287",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:27Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic",
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nA ring is drawn only for noise of 0.55 or more (`ringMinLoud`). Walking makes 0.35, times the floor:\n\n| Floor | Walking noise | Ring today |\n|---|---|---|\n| Gravel, crystal shards | 0.46 | **none** |\n| Bones, rotten bridge | 0.42 | **none** |\n| Puddle, ore | 0.56 | yes |\n\nSo gravel is louder than plain floor to monsters, and nothing shows it.\n\n## Do\n- [ ] Any step louder than one on plain floor shows a ring as wide as the noise really carries\n- [ ] Sneaking silently shows none\n- [ ] Rings are drawn as in #200\n\n## Done when\n- [ ] A test covers each noisy floor, walking and sneaking\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 288,
+     "title": "[2.9] Keep every replaced sound in an archive for review",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/288",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:29Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "tool",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Do this before any other sound issue**, #197 and #198 too.\n\n## Goal\nWhen a sound is made again, the old one is kept, so a person can compare them later and bring one back.\n\n## Do\n- [ ] A folder `assets/audio/archive/` with one file for each replaced sound, named by sound and version\n- [ ] A list beside it: sound, version it was replaced in, prompt it was made with, and why it was replaced\n- [ ] Sounds made in code and not recorded are saved as a recording before they are replaced\n- [ ] The game never loads the archive\n\n## Done when\n- [ ] A check fails if a file in `assets/audio/` changes and the old one is not in the archive\n- [ ] The rule is in `README.md`\n\n## Note\nThe first recordings and their prompts are kept from 2.8, so nothing is lost yet.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 289,
+     "title": "[2.9] Sound levels: balance the defaults",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/289",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:31Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288 only where a file itself is changed\n\n## Do\n| Sound | Change | Measured today (average, after its level) |\n|---|---|---|\n| Footstep, stone | **to a quarter**: level 0.44 to 0.11 | -30 dB, on every step |\n| Menu click | louder | made in code |\n| Siltclaw claw snap | louder | -36 dB |\n| Needle volley | louder | -25 dB: the file is not quiet, so look at how it fades with distance |\n| Brightseeker charge | louder | -28 dB |\n| Monsters in general | even out | from -21 dB (Pearlsiren, Hoarder) to -39 dB (Crystalline Likeness) |\n\n- [ ] The table above\n- [ ] Every monster's voice within 3 dB of the middle one, unless it is loud on purpose (roars, the Ghoulcub's scream)\n\n## Done when\n- [ ] A script prints this table, so it can be checked again\n- [ ] The dev has listened: raise a new playtest issue for it\n\n## Note\n- \"Drop to …"
+    },
+    {
+     "n": 290,
+     "title": "[2.9] Make again the sounds that do not fit",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/290",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:33Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288\n\n## Do\n| Sound | Where it plays | What is wrong |\n|---|---|---|\n| Door | any door opening | far too long (2.6 s) |\n| Explosion | bad air, chemshrooms | bitty, low quality |\n| Echo pipes | the echo in The Echo Hall | sounds off |\n| Seal note | a light beam reaches the blue stone eye it opens | does not fit |\n| Level finished | on to the next level | daft (four beeps made in code) |\n| Glowcap lighting | a glowcap filling up | does not fit (made in code) |\n| Creature in pain | a monster in pain, such as the Sondehound blinded by light | hammy |\n| Call to the others | a monster alerting others | sounds like a slam |\n| Horn hits rock | the Mine-a-taur or a Razorback running into a wall | a clown horn |\n| Brightseeker, wings and charge | Brightseeker | not realistic |\n\n- [ ] Send samples and the cost before recording\n- [ ] …"
+    },
+    {
+     "n": 291,
+     "title": "[2.9] Frightened muttering and other scared sounds: real voices, matched to the player",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/291",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:35Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288 · **Goes with** #198\n\n## Found\n- **Frightened muttering** plays when fear passes 55%, every 2.6 to 5 s, along with your character's frightened thoughts on screen. It is not a voice: it is one buzz made in code for each syllable, so it sounds like nonsense\n- **Nothing you breathe or shout follows the chosen body or voice.** There is one recording each for breathing, frightened breathing, the gasp, the cough, being hurt and falling down a shaft\n\n## Do\n- [ ] Replace the muttering with real frightened whispering or mumbling, in both player voices\n- [ ] Falling down a shaft, being hurt and the gasp in both voices\n- [ ] Breathing and coughing in both voices are already in #198. Do them together, from the same two voices\n- [ ] In 2-player each player sounds like their own character\n- [ ] Send samples and the cost before …"
+    },
+    {
+     "n": 292,
+     "title": "[2.9] More than one version of the sounds you hear most",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/292",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:37Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288, #290 and #289: vary the sound that is kept\n\n## Found\nOnly the Warden has versions: three footsteps and two charging steps. Every other sound is one file, played a little faster or slower.\n\n## Do\n- [ ] Any sound can list several files in `data/audio.json`, and never plays the same one twice running\n- [ ] Two or three versions for: footsteps on each floor, breathing, and the voices of the common monsters (Weeper, Hound, Clickers)\n- [ ] The sound test plays each version\n- [ ] Send samples and the cost before recording\n- [ ] Every file that is replaced goes into the archive first (#288)\n\n## Done when\n- [ ] A test: the same file never plays twice in a row\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 293,
+     "title": "[2.9] Sondebulbs close enough together to pass a sound on",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/293",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:39Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nThe rules are fine, the spacing is not. Measured over every Fungal Creep level:\n\n- Two bulbs count as one patch within 4 tiles. **The closest two anywhere are 4.1 apart**, so every bulb is alone and a bloom needs five different noises at the same bulb, then a 30% chance\n- Walking wakes a bulb within 3.5 tiles, and its echo is weaker still. **Walking never passes from bulb to bulb**\n- Running passes on, about four bulbs\n- In The First Bloom the bulbs are 5 to 8 tiles apart, which is why they hardly bloom\n\n**Can its eggs hatch?** No. That level has hatching switched off, so nothing you do there opens them.\n\n## Do\n- [ ] Bulbs in clusters 1 to 3 tiles apart, with clear gaps between clusters\n- [ ] Walking through a cluster repeats along it. Sneaking stays silent\n- [ ] More bulbs in the levels that teach them\n- [ ] A bloom stays a …"
+    },
+    {
+     "n": 294,
+     "title": "[2.9] Verdantsmokers close enough to matter",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/294",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:41Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Seen in** The Smoke Beds\n\n## Found\nA cloud reaches 1.9 tiles. The plants are at least 5.1 tiles apart, so clouds never touch and there is always a clear way round.\n\n## Do\n- [ ] Grow them in beds, so one cloud runs into the next\n- [ ] Leave a clean way that has to be found, not one that is always there\n- [ ] Setting one off by accident is easy when hurrying and avoidable when careful\n\n## Done when\n- [ ] In The Smoke Beds at least one crossing cannot be made without smoke, or without a trick\n- [ ] Nobody runs out of breath on it (#256)\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 295,
+     "title": "[2.9] Wallcreepers: look like vines, reach over the floor, and take hold faster",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/295",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:43Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "mechanic",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Seen in** The Smoke Beds\n\n## Found\n- They take hold only within 0.3 tiles of the wall's face, so walking one tile out is always safe\n- They pull at 30% of your speed at first, and it takes 1.2 s for each further lash. Once built up the pull is strong\n- They grow along the wall only, never on the floor\n\n## Do\n- [ ] They look like vines: long, leafy, hanging and trailing\n- [ ] They spread from the wall on to the floor in front of it, one to two tiles, and hold you there too\n- [ ] New vines take hold faster\n- [ ] A Gloom or a maw plant near them is a real danger\n\n## Done when\n- [ ] Walking past close by is a risk, and running through still tears you loose\n- [ ] The vines never fill the only way through\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 296,
+     "title": "[2.9] Crates flatten spikes like boulders do, and more spike puzzles",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/296",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:45Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nOnly a boulder flattens spikes. Boulders and spikes are together in 3 of 67 levels: Loose Stones, The Sleepers and The Lair.\n\n## Do\n- [ ] A crate pushed over spikes or thornspikes flattens them, with the same sound\n- [ ] Check that this opens no short cut in levels with both\n- [ ] Use boulders or crates over spikes in more levels, as the way through and not only as decoration\n- [ ] Library text for the crate\n\n## Done when\n- [ ] A test: a crate clears spikes and thornspikes\n- [ ] The Rot Garden uses it, and two or more other levels\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 297,
+     "title": "[2.9] Fungal Creep: more spores in the air, and easier to see",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/297",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:47Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "biome",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Goes with** #204, which gives each biome its own particles\n\n## Found\nThe biome has drifting spores, but only close to its plants, and small and faint. In most of a level there are none to see.\n\n## Do\n- [ ] Spores drift through the whole level, thicker near bulbs and blooms\n- [ ] Bright enough to notice, without hiding anything dangerous\n- [ ] Fewer with calmer motion or low picture detail switched on\n\n## Done when\n- [ ] A still picture of any Fungal Creep room shows them\n- [ ] It does not slow a phone down\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 298,
+     "title": "[2.9] Decide: a fungus lance, a plant that strikes at sound and can open the way",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/298",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:49Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "creature",
+      "mechanic"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nMake sound a tool: you send a noise along the Sondebulbs, and something at the far end acts on it.\n\n## Idea (from the playtest)\nA living plant near a door that lashes out at sound. Today nothing in the biome opens to sound alone; a Fungal Clicker has to be led to a lever.\n\n## Proposed\n- It is rooted, and strikes in a straight line at any noise near it, an echo from a bulb too\n- What it hits breaks: a cracked wall, a growth across the way, a monster. You too, for one wound\n- It takes a few seconds to draw back, which is when you pass\n\n## Decide\n\n**What does it open?**\n\n- [ ] It breaks what it hits, so you aim it by where the noise is **(recommended)**: one rule, and it is both a danger and a tool\n- [ ] It works one door it is wired …"
+    },
+    {
+     "n": 299,
+     "title": "[2.9] Decide: a maw plant on the wall, in place of Glooms in the Fungal Creep",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/299",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:51Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "creature",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Goal\nGlooms do not suit this biome, but something on the wall works well with the vines.\n\n## Idea (from the playtest)\nA flytrap or corpse plant fixed to the wall. It bites, and the vines round it pull you towards it.\n\n## Proposed\n- It never moves. It bites whatever comes within a tile of it, for one wound, then has to open again\n- Wallcreepers (#295) grow round it and pull towards it\n- It bites monsters too, so it can be used\n\n## Decide\n\n**Does it replace the Gloom here?**\n\n- [ ] Yes, in every Fungal Creep level **(recommended)**: Glooms stay in the other biomes\n- [ ] No, use both\n\n**How is it told apart from the Mantrap Door?**\n\n- [ ] A new plant that looks related: same family, always open, on a wall **(recommended)**\n- [ ] The Mantrap …"
+    },
+    {
+     "n": 300,
+     "title": "[2.9] Decide: teach the fungal pieces sooner, then mix them",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/300",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:53Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "decision",
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Found\nThe first five levels each add about one piece and little else. They should be taught early, then made harder by mixing monsters into them.\n\n| Level | New here |\n|---|---|\n| The Quiet Field | Sondebulbs |\n| The Answer | Fungal Clicker, levers it pulls |\n| The Rot Garden | moss with rot and a crate |\n| The First Bloom | Sondebloom, Fungal Scout |\n| The Reeking Doors | Flenser, Gunksprayers |\n| The Hatching | eggs |\n| The Smoke Beds | smokers, chemshrooms, vines |\n| The Bitten Door | Mantrap Door |\n| The Gauntlet | all of it |\n\n## Decide\n\n**How many levels?**\n\n- [ ] Keep nine. Teach every piece in the first three, and make the other six mixes **(recommended)**: the Underground Forest on the other side of the fork also has nine, so …"
+    },
+    {
+     "n": 301,
+     "title": "[2.9] Fungal Creep: fungal monsters instead of the common ones",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/301",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:59Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Goes with** #192, which cuts common monsters in every biome\n\n## Found\n| Level | Does not belong | Proposed instead |\n|---|---|---|\n| The Answer | 2 Weepers | nothing, or a Fungal Clicker |\n| The Rot Garden | 2 Weepers, 1 Gloom | none, and a maw plant (#299) |\n| The First Bloom | Hounds | Mongilesis |\n| The Reeking Doors | Hounds, at the last sprayer door | Mongilesis: they should come for the smell as they do for blood |\n| The Smoke Beds | 1 Blacksmog, 2 Glooms | none, and maw plants (#299) |\n| The Bitten Door | 2 Weepers | more Mongilesis (#304) |\n\nWeepers are in 33 of the 67 story levels, 74 in all.\n\n## Do\n- [ ] The swaps above. The names under *Proposed* are Claude's and may change\n- [ ] The door before the exit in The Reeking Doors keeps its trick: you cannot avoid being sprayed, and then something comes\n\n## Done when\n- [ ] No …"
+    },
+    {
+     "n": 302,
+     "title": "[2.9] The Quiet Field: something to solve and something to fear",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/302",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:57Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #293, and #298 for the door\n\n## Found\n22 Sondebulbs and 3 Mothrits. Nothing in it can hurt you. A creepy start, but no puzzle and no danger.\n\n## Do\n- [ ] Keep the quiet, empty beginning\n- [ ] Then a way that opens only when you send a sound along the bulbs from far away\n- [ ] One thing that hears the bulbs, met alone, so that noise has a price\n\n## Done when\n- [ ] It cannot be finished by walking straight through\n- [ ] The first bulbs can still be tried in safety\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 303,
+     "title": "[2.9] The Reeking Doors: a cracked wall that only the Flenser can break",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/303",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:52:59Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nThe wall behind the Flenser is a crumbling wall, so you can shove it down yourself and never need the Flenser. A cracked wall ignores shoving, and a Flenser's blow already loosens one, so only the map has to change.\n\n## Do\n- [ ] Make it a cracked wall\n- [ ] Two blows open it: the first cracks it loose, the second brings it down. Check that you cannot finish it by hand after the first\n- [ ] The player can see why: claw marks, or a page\n\n## Done when\n- [ ] A test: shoving never opens the way, and a Flenser that is made to swing at it does\n- [ ] Nobody can be shut in if the Flenser is lost or dead (`scripts/check-stuck.mjs`)\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 304,
+     "title": "[2.9] The Bitten Door: more Mongilesis, and make them matter",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/304",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:01Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "creature",
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nOnly 2 Mongilesis, and they are brave only while you bleed. The door needs blood or fear to open, so they could be the heart of the level, but they hardly come into it.\n\nThis reads \"the little velociraptor hunter things\" as the Mongilesis.\n\n## Do\n- [ ] More of them, in a pack that is harmless until you bleed\n- [ ] Opening the door by bleeding sets them on you, so when and where you bleed is the choice\n- [ ] A bandage or another way to open the door is the other answer\n\n## Done when\n- [ ] Getting through without bleeding is possible but harder to work out\n- [ ] They are never dangerous to a player who is not bleeding\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 305,
+     "title": "[2.9] The Gauntlet: a sneaking challenge that forces you to make noise",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/305",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:03Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #280, #293 and #217\n\n## Found\nIt is not fun. It has 18 bulbs, 2 blooms, 2 clutches and 5 Fungal Clickers, and all of them ask for the same thing: be quiet. So the answer is always to sneak.\n\n## Do\n- [ ] A gauntlet of Sondeblooms to sneak through\n- [ ] Monsters there to force you to make noise, not to avoid it. Proposed: the Snatcher, which takes players who sneak or stand still (#217)\n- [ ] The player chooses where to be loud, and what it wakes\n- [ ] The eggs follow #214 and #220\n\n## Done when\n- [ ] Sneaking all the way fails, and so does running all the way\n- [ ] A new playtest issue asks whether it is fun\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 306,
+     "title": "[2.9] The \"hole\" exit is so bright it looks like a portal",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/306",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:05Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "levels",
+      "art and sound"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Goes with** #201, which puts every exit against a wall\n\n## Found\nSeen in The First Bloom, where the exit stands two tiles out from the wall. The hole is drawn as a flat glowing patch of sky colour.\n\n## Do\n- [ ] It reads as a hole in rock with some light beyond it: darker, with depth, brightest at the far end\n- [ ] It can still be found in the dark\n\n## Done when\n- [ ] A picture of it in each biome that uses it (Tunnels, Crystal, Fungal) looks like a way through\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 307,
+     "title": "[2.9] Level review: does each level make the player decide something?",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/307",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "documentation",
+      "levels"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Goal\nAfter a few runs, levels feel alike: monsters are not used in ways that force a choice. Large rooms also make it easy to walk round whatever is in them.\n\n## Do\n- [ ] A rule in `specs/level-rules.md`: after a piece is taught, every level has one moment where two dangers want opposite things, such as light against quiet, or speed against care\n- [ ] A table of all 67 levels: what the choice is, or \"none\"\n- [ ] Mark levels where a room can simply be walked round\n- [ ] Hand the \"none\" levels to the biome layout issues in 2.11 (#243 to #252), or raise a new issue where the fix is small\n\n## Done when\n- [ ] The dev has read the table\n\n## Note\nThis is a review, not a rebuild. Room sizes and tile-shaped rooms are what 2.11 is for, #248 for the Fungal Creep.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 308,
+     "title": "[2.9] Library: easier to read, and a scrollbar that fits",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/308",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:08Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nEntries have no background of their own, only a thin line between them. The list uses the browser's own scrollbar.\n\n## Do\n- [ ] A scrollbar in the paper and ink style, on every scrolling menu\n- [ ] A faint background behind each entry, so it stands apart from the next\n- [ ] More space between entries. Smaller entries and slightly smaller text to make room\n- [ ] Darker text and calmer stains behind it, so the paper does not fight the words\n- [ ] The same for diary entries\n\n## Question for the dev\nThe note \"The diary entries should have a\" was cut off. What should they have?\n\n## Done when\n- [ ] Text meets a contrast of 4.5 to 1 on the brightest and darkest part of the paper\n- [ ] Text is no smaller than 14 px on a phone\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 309,
+     "title": "[2.9] Library: the boss stamp says DANGEROUS",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/309",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:10Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nThe stamp reads \"Boss: more dangerous than the others. It never stops to eat, and it strikes again in half the time\".\n\n## Do\n- [ ] The stamp says only **DANGEROUS**\n- [ ] What it means moves into the entry's text: it never stops to eat, and strikes again in half the time\n- [ ] \"Boss\" appears nowhere a player can read it\n\n## Done when\n- [ ] Every boss entry shows it, checked by a test\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 310,
+     "title": "[2.9] Title background: hold still behind the Library, and move less elsewhere",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/310",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:13Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nThree things move it: opening any menu travels further down the tunnel for 1.5 s, it leans after the mouse, and it sways when idle. Opening the Library does all three.\n\n## Do\n- [ ] Behind large panels (Library, settings, credits, level select) it stays still, and dims\n- [ ] Elsewhere it moves less: a shorter travel and a smaller lean\n- [ ] The numbers are in `data/tunables.json`\n\n## Done when\n- [ ] Nothing moves behind an open Library except torchlight\n- [ ] The calmer motion setting still stops all of it\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 311,
+     "title": "[2.9] Character: full screen the first time only, then a small picture you can open",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/311",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-30T01:53:14Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ui"
+     ],
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Found\nPicking Story always opens the whole character page first, with the Singleplayer and Multiplayer buttons under it.\n\n## Do\n- [ ] The first time you play, the character page opens as it does today\n- [ ] After that, a small picture with the player's name sits beside the menu, or above it on a phone\n- [ ] Clicking it opens and closes the full choices\n- [ ] Singleplayer and Multiplayer come first and are the biggest things on the page\n\n## Done when\n- [ ] Starting a game takes one step fewer for a returning player\n- [ ] A saved character is never lost, and one imported from settings counts as chosen\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
    ],
    "status": "Active",
