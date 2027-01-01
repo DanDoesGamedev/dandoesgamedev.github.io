@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T22:46:24.301Z",
- "total": 634,
+ "updated": "2027-01-01T03:32:42.585Z",
+ "total": 655,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -5847,14 +5847,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/138",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:57:49Z",
+     "updated": "2027-01-01T01:09:44Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #118, #120, #126, #136, #137\n\n> **The dev:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- A roguelike, not a roguelite: nothing carries over between runs\n- It replaces Endless in the end\n- Biomes branch and rejoin. Passing the full set raises the tier by 1 and starts again\n- Tiers may add rules to rooms, stronger enemies, or change the player's resources\n- Rooms are less square, with random connections, and mark valid spots for what can be placed\n- Floors are hand-made pieces joined at random openings, and grown caves with hand-made rooms dropped in (ticked)\n- A new tier means more enemies in marked spots, then fewer supplies (ticked)\n- First version: 6 floors, one player, one branch, played by the dev before more …"
+     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #118, #120, #126, #136, #137\n\n> **The dev:** tick one box per question under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- A roguelike, not a roguelite: nothing carries over between runs\n- It replaces Endless in the end\n- Biomes branch and rejoin. Passing the full set raises the tier by 1 and starts again\n- Tiers may add rules to rooms, stronger enemies, or change the player's resources\n- Rooms are less square, with random connections, and mark valid spots for what can be placed\n- Floors are hand-made pieces joined at random openings, and grown caves with hand-made rooms dropped in (ticked)\n- A new tier means more enemies in marked spots, then fewer supplies (ticked)\n- First version: 6 floors, one player, one branch, played by the dev before …"
     },
     {
      "n": 139,
@@ -5862,14 +5862,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/139",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:57:51Z",
+     "updated": "2027-01-01T01:09:43Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-biomes",
       "game-levels"
      ],
-     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #116, #134\n\n> **The dev:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- Collecting every diary entry makes a charred entry findable, which opens a secret entrance in the Blackstone\n- The entrance can be found but not opened without the puzzle button trick\n- The Ruins are a hard remix of every biome's puzzles with few enemies, and have new enemies of their own (ticked)\n\nFrom the dev, 2026-12-31:\n- The entrance goes in 7-10, The Deep Hollow, before the Jabberwocky's lair. This replaces \"found in the last level\"\n\n## Goal\nAn optional reward for finding the whole diary.\n\n## Do (The dev's notes)\n- [ ] Collecting every diary entry makes a charred entry findable\n- [ ] It allows a secret entrance to be opened inside the …"
+     "body": "**Part of** #102 · **Wave** 6. Roguelike and secrets (3.0) · **Depends on** #116, #134\n\n> **The dev:** tick one box per question under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- Collecting every diary entry makes a charred entry findable, which opens a secret entrance in the Blackstone\n- The entrance can be found but not opened without the puzzle button trick\n- The Ruins are a hard remix of every biome's puzzles with few enemies, and have new enemies of their own (ticked)\n\nFrom the dev, 2026-12-31:\n- The entrance goes in 7-10, The Deep Hollow, before the Jabberwocky's lair. This replaces \"found in the last level\"\n\n## Goal\nAn optional reward for finding the whole diary.\n\n## Do (The dev's notes)\n- [ ] Collecting every diary entry makes a charred entry findable\n- [ ] It allows a secret entrance to be opened inside the …"
     },
     {
      "n": 140,
@@ -5877,12 +5877,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/140",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:57:52Z",
+     "updated": "2027-01-01T01:09:42Z",
      "repo": "thetunnels.io",
      "labels": [
-      "ai-suspended"
+      "ai-suspended",
+      "ai-needs-decision"
      ],
-     "body": "**Part of** #102 · **Wave** Later\n\n> **The dev:** tick one box per question under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- A RimWorld mod could work as marketing: find out which content transfers well\n\n## Goal\nA small mod that brings these creatures to RimWorld and points players to the game.\n\n## Do (The dev's notes)\n- [ ] Work out which content transfers well\n- [ ] Use it as marketing for the game\n\n## Decide\n\n**How big is the first version?**\n\n- [ ] 3 creatures and one event **(recommended)**\n- [ ] One creature, to learn the tools\n- [ ] A full set with an underground map\n\n## Claude's suggestions (tick the ones you want)\n- [ ] **Weeper:** only moves when no colonist is looking at it\n- [ ] **Likeness:** joins the colony as someone you already know\n- [ ] **Hoarder:** steals from stockpiles at night, and its lair holds …"
+     "body": "**Part of** #102 · **Wave** Later\n\n> **The dev:** tick one box per question under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-27:\n- A RimWorld mod could work as marketing: find out which content transfers well\n\n## Goal\nA small mod that brings these creatures to RimWorld and points players to the game.\n\n## Do (The dev's notes)\n- [ ] Work out which content transfers well\n- [ ] Use it as marketing for the game\n\n## Decide\n\n**How big is the first version?**\n\n- [ ] 3 creatures and one event **(recommended)**\n- [ ] One creature, to learn the tools\n- [ ] A full set with an underground map\n\n## Claude's suggestions (tick the ones you want)\n- [ ] **Weeper:** only moves when no colonist is looking at it\n- [ ] **Likeness:** joins the colony as someone you already know\n- [ ] **Hoarder:** steals from stockpiles at night, and its lair …"
     },
     {
      "n": 144,
@@ -6280,12 +6281,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/192",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:58:39Z",
+     "updated": "2026-12-31T23:10:57Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-levels"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Common enemies are too common. Biomes may share enemies, but a level with light play does not need another Weeper\n\nFrom the dev, 2026-12-31:\n- Weepers get rarer in later levels. They are allowed in the Blackstone, where they fit the bad lighting better\n- Basic enemies such as Hounds are boring this late in the game\n\n## Do\n- [ ] Pass over every story level and cut repeats of common monsters (Weepers above all)\n- [ ] A level that already has light play does not need another Weeper\n\n## Done when\n- [ ] Difficulty and pacing checks still pass\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n## Note\nBiomes may share monsters; they should not fill every level.\n\n---\n_Generated by [Claude …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Common enemies are too common. Biomes may share enemies, but a level with light play does not need another Weeper\n\nFrom the dev, 2026-12-31:\n- Weepers get rarer in later levels. They are allowed in the Blackstone, where they fit the bad lighting better\n- Basic enemies such as Hounds are boring this late in the game\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Too many Weepers: it was fine on earlier levels but it is getting silly by Borrowed Air\n- The Weeper in The Tide Hall is unnecessary and overused\n\n## Do\n- [ ] Pass over every story level and cut repeats of common monsters (Weepers above all)\n- [ ] A level that already has light play does not need another Weeper\n\n## Done when\n- [ ] Difficulty and pacing checks still pass\n- [ ] Works by touch at 390×844 and in …"
     },
     {
      "n": 193,
@@ -6307,12 +6308,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/194",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:58:42Z",
+     "updated": "2026-12-31T23:11:07Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-creatures"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- A Clicker Hunter that hears nothing more retreats slowly to its zone\n- It moves slower when not hunting\n\n## Do\n- [ ] With no new noise, a Clicker Hunter goes slowly back to its zone\n- [ ] It moves slower when not hunting\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n## Note\nWhether walking on plain floor should be heard at all is decided in #208. Fix #173 first, it may explain some following.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- A Clicker Hunter that hears nothing more retreats slowly to its zone\n- It moves slower when not hunting\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Clicker Hunters ambushed the door. See the new issue on monsters camping doors\n\n## Do\n- [ ] With no new noise, a Clicker Hunter goes slowly back to its zone\n- [ ] It moves slower when not hunting\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n## Note\nWhether walking on plain floor should be heard at all is decided in #208. Fix #173 first, it may explain some following.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 195,
@@ -6401,13 +6402,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/201",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:58:52Z",
+     "updated": "2026-12-31T23:11:12Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-levels",
       "game-art"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Exits and stairs are always against a wall\n- Stairs block on three sides, so you walk up them\n- Arriving shows stairs or a ladder going down, in the wall and not the floor\n- Cave entrances take the biome's colour\n\nFrom the dev, 2026-12-31:\n- The stairs need to look better, see #375\n\n## Do\n- [ ] Better-looking level exits\n- [ ] Every exit and stair is against a wall; stairs are solid on three sides, so you walk up them\n- [ ] Arriving shows the way you came: an opening in the wall with stairs going down, or a ladder going down\n- [ ] Cave entrances in the crystal caves take the biome's colour\n\n## Done when\n- [ ] Every box above is ticked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n---\n_Generated by …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Exits and stairs are always against a wall\n- Stairs block on three sides, so you walk up them\n- Arriving shows stairs or a ladder going down, in the wall and not the floor\n- Cave entrances take the biome's colour\n\nFrom the dev, 2026-12-31:\n- The stairs need to look better, see #375\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Stairs and slopes (level entrances and exits) do not raise the player, who clips through them\n- They do not line up with the wall often enough\n\n## Do\n- [ ] Better-looking level exits\n- [ ] Every exit and stair is against a wall; stairs are solid on three sides, so you walk up them\n- [ ] Arriving shows the way you came: an opening in the wall with stairs going down, or a ladder going down\n- [ ] Cave entrances in the crystal caves take the biome's …"
     },
     {
      "n": 202,
@@ -6456,13 +6457,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/205",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:58:58Z",
+     "updated": "2027-01-01T01:09:41Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nStone stun (3/2/1 s), winches (+2 s Easy, +1 s Normal) and glowcaps are already set in #196 and #180. These are proposals for more, all small. Easy / Normal / Hard.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Some times differ slightly by difficulty: minor changes only\n- Timed levers 7 / 5.5 / 5 s (ticked)\n- Winches fall 2 / 1 / 0 s later everywhere (ticked)\n- Weeper wait after light 0.8 / 0.5 / 0.3 s (ticked). This replaces the flat 0.5 s in #196\n- Calming tonic 25 / 20 / 15 s (ticked)\n- Thrown flare 18 / 14 / 12 s (ticked)\n- Patience's waking time does not change (ticked)\n\n## Timed levers (5 s now)\n- [x] 7 / 5.5 / 5 s (recommended)\n- [ ] No change\n\n## Winch fall in other levels\n- [x] Same +2 / +1 / 0 s as The Winding Gear (recommended)\n- …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nStone stun (3/2/1 s), winches (+2 s Easy, +1 s Normal) and glowcaps are already set in #196 and #180. These are proposals for more, all small. Easy / Normal / Hard.\n\nTick one box in each question, then add `ai-approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Some times differ slightly by difficulty: minor changes only\n- Timed levers 7 / 5.5 / 5 s (ticked)\n- Winches fall 2 / 1 / 0 s later everywhere (ticked)\n- Weeper wait after light 0.8 / 0.5 / 0.3 s (ticked). This replaces the flat 0.5 s in #196\n- Calming tonic 25 / 20 / 15 s (ticked)\n- Thrown flare 18 / 14 / 12 s (ticked)\n- Patience's waking time does not change (ticked)\n\n## Timed levers (5 s now)\n- [x] 7 / 5.5 / 5 s (recommended)\n- [ ] No change\n\n## Winch fall in other levels\n- [x] Same +2 / +1 / 0 s as The Winding Gear (recommended) …"
     },
     {
      "n": 206,
@@ -6470,13 +6471,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/206",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:00Z",
+     "updated": "2027-01-01T01:09:40Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest idea: after its first level, Patience waits at the end of many levels and wakes only after 5 minutes, like the ghost in Spelunky.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- After its first level, Patience waits at the end of some chosen levels, like the ghost in Spelunky (ticked)\n- It wakes after 5 minutes (ticked)\n\n## Where\n- [ ] Every story level after its first, except bosses (recommended)\n- [x] Only some chosen levels\n- [ ] Only its own levels, as now\n\n## When it wakes\n- [x] 5 minutes (recommended)\n- [ ] 3 minutes\n- [ ] Set per level\n\nSee #184 for how it moves.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest idea: after its first level, Patience waits at the end of many levels and wakes only after 5 minutes, like the ghost in Spelunky.\n\nTick one box in each question, then add `ai-approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- After its first level, Patience waits at the end of some chosen levels, like the ghost in Spelunky (ticked)\n- It wakes after 5 minutes (ticked)\n\n## Where\n- [ ] Every story level after its first, except bosses (recommended)\n- [x] Only some chosen levels\n- [ ] Only its own levels, as now\n\n## When it wakes\n- [x] 5 minutes (recommended)\n- [ ] 3 minutes\n- [ ] Set per level\n\nSee #184 for how it moves.\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in …"
     },
     {
      "n": 207,
@@ -6484,13 +6485,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/207",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:01Z",
+     "updated": "2027-01-01T01:09:39Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: the Warden sometimes does not move or react, ignores monsters attacking it, and Ghoulcubs and hounds in The Bone Yard run at it, not you. Today the rule is that it only attacks what stands on its bones, never leaves them, and others are not told to spare it.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Other monsters never attack the Warden (ticked)\n- The Warden may step off its bones briefly (ticked)\n\n## Other monsters\n- [x] They never attack the Warden (recommended)\n- [ ] They may, and it fights back\n- [ ] As now\n\n## The Warden off its bones\n- [ ] Turns and watches, but stays on the bones (recommended)\n- [x] May step off briefly\n- [ ] As now\n\nAlso check the report that it attacks a neighbour at first and then stops.\n\n## Done when …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: the Warden sometimes does not move or react, ignores monsters attacking it, and Ghoulcubs and hounds in The Bone Yard run at it, not you. Today the rule is that it only attacks what stands on its bones, never leaves them, and others are not told to spare it.\n\nTick one box in each question, then add `ai-approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Other monsters never attack the Warden (ticked)\n- The Warden may step off its bones briefly (ticked)\n\n## Other monsters\n- [x] They never attack the Warden (recommended)\n- [ ] They may, and it fights back\n- [ ] As now\n\n## The Warden off its bones\n- [ ] Turns and watches, but stays on the bones (recommended)\n- [x] May step off briefly\n- [ ] As now\n\nAlso check the report that it attacks a neighbour at first and then stops.\n\n## Done …"
     },
     {
      "n": 208,
@@ -6498,13 +6499,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/208",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:03Z",
+     "updated": "2027-01-01T01:09:39Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: Clickers seem to follow a walking player, who expected noise only on noisy floors. Today ordinary walking does make noise; sneaking is silent on plain floor.\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walking on plain floor is heard only from very close by (ticked)\n\n## Walking on plain floor\n- [ ] Silent to all monsters; running and noisy floors are heard\n- [x] Heard only very close by (recommended)\n- [ ] As now, but say so in the diary and hints\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: Clickers seem to follow a walking player, who expected noise only on noisy floors. Today ordinary walking does make noise; sneaking is silent on plain floor.\n\nTick one box in each question, then add `ai-approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walking on plain floor is heard only from very close by (ticked)\n\n## Walking on plain floor\n- [ ] Silent to all monsters; running and noisy floors are heard\n- [x] Heard only very close by (recommended)\n- [ ] As now, but say so in the diary and hints\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 209,
@@ -6512,13 +6513,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/209",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:04Z",
+     "updated": "2027-01-01T01:09:38Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: throwing the flare straight at the bad air is simpler than using the cart, so why use it?\n\nTick one box in each question, then add `approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- A cart slammed into the wall also loosens it, as a second way (ticked)\n- Otherwise the level stays as it is once #178 is fixed (ticked)\n\n## The Ore Line\n- [x] A cart slammed into the wall also loosens it, as a second way (recommended)\n- [ ] Make a flare throw impossible there, so the cart is needed\n- [x] As now, once #178 is fixed\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\nPlaytest: throwing the flare straight at the bad air is simpler than using the cart, so why use it?\n\nTick one box in each question, then add `ai-approved`. Building happens on this issue.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- A cart slammed into the wall also loosens it, as a second way (ticked)\n- Otherwise the level stays as it is once #178 is fixed (ticked)\n\n## The Ore Line\n- [x] A cart slammed into the wall also loosens it, as a second way (recommended)\n- [ ] Make a flare throw impossible there, so the cart is needed\n- [x] As now, once #178 is fixed\n\n## Done when\n- [ ] The picked options are built, logged in `specs/decisions.md`, and work by touch and in 2-player\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 211,
@@ -6848,13 +6849,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/240",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:43Z",
+     "updated": "2026-12-31T23:10:59Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-creatures",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #239 and #220 (for those two smogs)\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Only the Blacksmog seeks light, and only it darkens the outside view\n- Other smogs dim the screen very slightly or tint it their own colour\n- Every smog slows you a little and makes you choke\n- Wightsmog's cold stacks up gradually, as in cold rooms\n- Chokesmog is the only one that hurts directly; Sulphsmog can hurt through its explosion\n- Smogs are hazards of the environment more than monsters\n\n## Found\n- Nightsmog (the \"Blacksmog\"): follows light, dims the torch, hides the floor, slows 30%, coughs.\n- Wightsmog: **also follows light**, slows 20%, **no coughing**, no screen tint. Its cold does not add to the slow: only the larger counts, so it adds nothing for most of the first 20 s.\n- Chokesmog: not built yet (#220).\n- No smog …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n**Depends on** #239 and #220 (for those two smogs)\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Only the Blacksmog seeks light, and only it darkens the outside view\n- Other smogs dim the screen very slightly or tint it their own colour\n- Every smog slows you a little and makes you choke\n- Wightsmog's cold stacks up gradually, as in cold rooms\n- Chokesmog is the only one that hurts directly; Sulphsmog can hurt through its explosion\n- Smogs are hazards of the environment more than monsters\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The cold smog enemy does not grow bigger\n\n## Found\n- Nightsmog (the \"Blacksmog\"): follows light, dims the torch, hides the floor, slows 30%, coughs.\n- Wightsmog: **also follows light**, slows 20%, **no coughing**, no screen tint. Its cold does not add to the slow: only the larger …"
     },
     {
      "n": 241,
@@ -6889,7 +6890,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/243",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:07:26Z",
+     "updated": "2027-01-01T01:09:37Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -6897,7 +6898,7 @@
       "game-levels",
       "dev-tool"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #233, #138 for room pieces\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Biomes have layout identities, used by hand-made levels, roguelike rooms and generation\n- Tunnels is the basic setup: a main path with side rooms\n- Story levels are reshaped to match their biome\n- Levels already being rebuilt in 2.9 (#177, #180, #185, #187, #188, #189) take the shape there; this covers the rest\n\nFrom the dev, 2026-12-31:\n- Tiles must look natural, not like a grid (#317, #318, #322, #323)\n\n## Goal\nOne data row per biome says how its places are shaped, and everything that builds places reads it.\n\n## Now (checked on main, version 2.8)\n- `data/biomes.json` sets colour, plants, monsters and a few room knobs (`space`, `swim`, `carts`); …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #233, #138 for room pieces\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Biomes have layout identities, used by hand-made levels, roguelike rooms and generation\n- Tunnels is the basic setup: a main path with side rooms\n- Story levels are reshaped to match their biome\n- Levels already being rebuilt in 2.9 (#177, #180, #185, #187, #188, #189) take the shape there; this covers the rest\n\nFrom the dev, 2026-12-31:\n- Tiles must look natural, not like a grid (#317, #318, #322, #323)\n\n## Goal\nOne data row per biome says how its places are shaped, and everything that builds places reads it.\n\n## Now (checked on main, version 2.8)\n- `data/biomes.json` sets colour, plants, monsters and a few room knobs (`space`, `swim`, …"
     },
     {
      "n": 244,
@@ -6905,7 +6906,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/244",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:49Z",
+     "updated": "2027-01-01T01:09:36Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -6913,7 +6914,7 @@
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243, #242\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Ladders join land layers, a Z-level approach like the flooded caves' water sections\n- Ladders need a short radial hold\n- Some monsters use ladders, clearly marked in the Library. Those are slow to climb\n- A monster that follows does so after a delay. Near the ladder, the player remarks that they hear something following\n- Monsters off screen do not follow up the ladder\n- Monsters that cannot climb wander off back to their zone. They do not wait at the foot or ambush the player\n- Two layers. Only noise passes between them\n\nFrom the dev, 2026-12-30:\n- Ladders stay in 2.11. 2.9 work on Mines levels keeps areas joined by small corridors where it rebuilds (#180, #185, …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243, #242\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Ladders join land layers, a Z-level approach like the flooded caves' water sections\n- Ladders need a short radial hold\n- Some monsters use ladders, clearly marked in the Library. Those are slow to climb\n- A monster that follows does so after a delay. Near the ladder, the player remarks that they hear something following\n- Monsters off screen do not follow up the ladder\n- Monsters that cannot climb wander off back to their zone. They do not wait at the foot or ambush the player\n- Two layers. Only noise passes between them\n\nFrom the dev, 2026-12-30:\n- Ladders stay in 2.11. 2.9 work on Mines levels keeps areas joined by small corridors where it rebuilds (#180, …"
     },
     {
      "n": 245,
@@ -6935,14 +6936,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/246",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:07:08Z",
+     "updated": "2027-01-01T01:09:36Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #245\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Sound doors open with lots of sound\n- A meter must be filled. It drains if there has been no sound for 4 s\n- Chiming stones are a good way to fill it\n\n## Goal\nLocked doors in the Crystal cavern that only sound opens. The light door and multi-beam chains moved to #188 (2.9).\n\n## Now (checked on main, version 2.8)\n- A light seal (`ρ`) already opens a way when one beam reaches it\n- No door opens from noise; a chiming stone only draws monsters\n\n## Do (dev's notes)\n- [ ] A sound door that opens with a lot of sound\n\n## Decide\n\n**How does a sound door count sound?**\n\n- [x] A meter fills with loud noise and drains when quiet **(recommended)**\n- [ ] One noise above a set …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #245\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Sound doors open with lots of sound\n- A meter must be filled. It drains if there has been no sound for 4 s\n- Chiming stones are a good way to fill it\n\n## Goal\nLocked doors in the Crystal cavern that only sound opens. The light door and multi-beam chains moved to #188 (2.9).\n\n## Now (checked on main, version 2.8)\n- A light seal (`ρ`) already opens a way when one beam reaches it\n- No door opens from noise; a chiming stone only draws monsters\n\n## Do (dev's notes)\n- [ ] A sound door that opens with a lot of sound\n\n## Decide\n\n**How does a sound door count sound?**\n\n- [x] A meter fills with loud noise and drains when quiet **(recommended)**\n- [ ] One noise above a set …"
     },
     {
      "n": 247,
@@ -6978,7 +6979,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/249",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:06:51Z",
+     "updated": "2027-01-01T01:09:35Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -6986,7 +6987,7 @@
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #248\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Fungal levers, buttons, crates and doors that only Fungal Clickers can work, so players lure them there on purpose\n- All Clickers work fungal pieces\n\nFrom the dev, 2026-12-30:\n- A Clicker shoves a fungal crate towards the noise it heard\n\n## Goal\nYou have to lure a Fungal Clicker to the thing you want worked.\n\n## Do (dev's notes)\n- [ ] Fungal levers, buttons, crates and doors\n- [ ] Only Fungal Clickers can activate them\n- [ ] A Clicker that gets near one does so\n- [ ] So the player lures them there on purpose\n\n## Decide\n\n**Do both Hunters and Scouts work them?**\n\n- [x] Both **(recommended)**\n- [ ] Hunters only\n\n**What does a Clicker do to a fungal crate?**\n\n- [x] Shoves …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #248\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Fungal levers, buttons, crates and doors that only Fungal Clickers can work, so players lure them there on purpose\n- All Clickers work fungal pieces\n\nFrom the dev, 2026-12-30:\n- A Clicker shoves a fungal crate towards the noise it heard\n\n## Goal\nYou have to lure a Fungal Clicker to the thing you want worked.\n\n## Do (dev's notes)\n- [ ] Fungal levers, buttons, crates and doors\n- [ ] Only Fungal Clickers can activate them\n- [ ] A Clicker that gets near one does so\n- [ ] So the player lures them there on purpose\n\n## Decide\n\n**Do both Hunters and Scouts work them?**\n\n- [x] Both **(recommended)**\n- [ ] Hunters only\n\n**What does a Clicker do to a fungal crate?**\n\n- [x] …"
     },
     {
      "n": 250,
@@ -6994,14 +6995,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/250",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:41Z",
+     "updated": "2027-01-01T01:09:34Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-biomes",
       "game-levels"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Massive open spaces, with plant doors preferred over key doors\n- Huge clearings, and many trees that block sight\n\nFrom the dev, 2026-12-31:\n- It still feels like a cave with some trees. Many more big trees and other scenery, placed automatically round the level without blocking anything, not left to level design\n- Open is fine, but this late the exit must not be reachable without a single challenge or puzzle (#387)\n- Huge clearings, yes. Vary the trees: some clearings sparse, others very dense, leaning towards moderate to dense\n- Do not skip doors. Larger levels need several conflict points (#397), so themed doors (#328, #251) still split forest sections. Skip basic key …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #243\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Massive open spaces, with plant doors preferred over key doors\n- Huge clearings, and many trees that block sight\n\nFrom the dev, 2026-12-31:\n- It still feels like a cave with some trees. Many more big trees and other scenery, placed automatically round the level without blocking anything, not left to level design\n- Open is fine, but this late the exit must not be reachable without a single challenge or puzzle (#387)\n- Huge clearings, yes. Vary the trees: some clearings sparse, others very dense, leaning towards moderate to dense\n- Do not skip doors. Larger levels need several conflict points (#397), so themed doors (#328, #251) still split forest sections. Skip basic …"
     },
     {
      "n": 251,
@@ -7009,14 +7010,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/251",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:49:06Z",
+     "updated": "2027-01-01T01:09:33Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #250\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Passages can be barricaded with detritus or fallen petrified wood that is noisy to drag\n- Plant doors are first of all Mantrap Doors\n- A second one, the Photaicshrub (light door): it is wound round a doorway, and grows out towards a torch or flare shone on it, which opens the way\n- Full growth takes 6 s of focused light. Without it, it goes back over the same time\n- Once fully grown out it withers and the door stays open\n\nFrom the dev, 2026-12-31:\n- Log pillars become petrified trees that can bar an area or a log's path (#392, #393)\n\n## Goal\nThe Forest is shut by living and fallen things.\n\n## Now (checked on main, version 2.8)\n- The only plant door is the Mantrap Door, …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #250\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Passages can be barricaded with detritus or fallen petrified wood that is noisy to drag\n- Plant doors are first of all Mantrap Doors\n- A second one, the Photaicshrub (light door): it is wound round a doorway, and grows out towards a torch or flare shone on it, which opens the way\n- Full growth takes 6 s of focused light. Without it, it goes back over the same time\n- Once fully grown out it withers and the door stays open\n\nFrom the dev, 2026-12-31:\n- Log pillars become petrified trees that can bar an area or a log's path (#392, #393)\n\n## Goal\nThe Forest is shut by living and fallen things.\n\n## Now (checked on main, version 2.8)\n- The only plant door is the Mantrap …"
     },
     {
      "n": 252,
@@ -7038,14 +7039,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/253",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:03Z",
+     "updated": "2027-01-01T01:09:33Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252, #182\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Dart or bolt traps are among the Blackstone's traps\n- The dev approved this without ticking a warning style, so that choice is still open\n\nFrom the dev, 2026-12-31:\n- Bolt traps suit The Black Gallery, where nothing makes you stop on the floor spikes (#371)\n\n## Goal\nA wall that shoots when you step in the wrong place.\n\n## Now (checked on main, version 2.8)\n- The bolt slot (#143) fires only for a wrong rune combination\n- Touch and weighted plates are #182\n\n## Do (dev's notes)\n- [ ] Dart or bolt traps in Blackstone, alongside pressure-sensitive spikes\n\n## Decide\n\n**What warns the player?**\n\n- [ ] A visible plate and slot, and a click before it fires …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252, #182\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Dart or bolt traps are among the Blackstone's traps\n- The dev approved this without ticking a warning style, so that choice is still open\n\nFrom the dev, 2026-12-31:\n- Bolt traps suit The Black Gallery, where nothing makes you stop on the floor spikes (#371)\n\n## Goal\nA wall that shoots when you step in the wrong place.\n\n## Now (checked on main, version 2.8)\n- The bolt slot (#143) fires only for a wrong rune combination\n- Touch and weighted plates are #182\n\n## Do (dev's notes)\n- [ ] Dart or bolt traps in Blackstone, alongside pressure-sensitive spikes\n\n## Decide\n\n**What warns the player?**\n\n- [ ] A visible plate and slot, and a click before it fires …"
     },
     {
      "n": 254,
@@ -7053,14 +7054,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/254",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:04Z",
+     "updated": "2027-01-01T01:09:32Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch (moved from 2.11): build with #257 · **Depends on** #240, #257, #256\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Gas emitters make spreading bad air\n- A switch turns one off\n- 1 tile every 10 s, up to 60 tiles from a large vent and 30 from a small pipe\n- If its air explodes, the emitter breaks and stops\n- **An emitter can be stopped:** by its switch, or by blowing up its own gas.\n- Emitters can also be stopped with crates\n- Some emitters are massive, above all where there are several: the player may have to stop them to get through a corridor before their air runs out (#256)\n\n## Goal\nA source that keeps making bad air.\n\n## Now (checked on main, version 2.8)\n- Bad air is a fixed haze today; it does not spread or make you cough\n- The smog rework (#240) covers the smogs and does not mention …"
+     "body": "**Wave** 2.9 patch (moved from 2.11): build with #257 · **Depends on** #240, #257, #256\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Gas emitters make spreading bad air\n- A switch turns one off\n- 1 tile every 10 s, up to 60 tiles from a large vent and 30 from a small pipe\n- If its air explodes, the emitter breaks and stops\n- **An emitter can be stopped:** by its switch, or by blowing up its own gas.\n- Emitters can also be stopped with crates\n- Some emitters are massive, above all where there are several: the player may have to stop them to get through a corridor before their air runs out (#256)\n\n## Goal\nA source that keeps making bad air.\n\n## Now (checked on main, version 2.8)\n- Bad air is a fixed haze today; it does not spread or make you cough\n- The smog rework (#240) covers the smogs and does not mention …"
     },
     {
      "n": 255,
@@ -7068,7 +7069,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/255",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:48:32Z",
+     "updated": "2027-01-01T01:09:31Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -7076,7 +7077,7 @@
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Blades hang, click when you come near, wait briefly, swing in a wide straight line, go back up, and repeat after a short time\n- Blades hit monsters too\n\nFrom the dev, 2026-12-30:\n- A blade costs one wound and knocks you aside\n\n## Goal\nA trap you hear before it moves.\n\n## Do (dev's notes)\n- [ ] Set off by coming near\n- [ ] It clicks, waits briefly, then swings in a straight, wide line\n- [ ] It goes back to the ceiling, then repeats after a short time\n- [ ] Used in Blackstone\n\n## Decide\n\n**Do blades hit monsters too?**\n\n- [x] Yes, so they can be a tool **(recommended)**\n- [ ] No\n\n**What does a hit do?**\n\n- [x] One wound and knocked aside, like a bite **(recommended)**\n- [ …"
+     "body": "**Wave** 2.11 (proposed): start after the 2.10 restructure · **Depends on** #252\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Blades hang, click when you come near, wait briefly, swing in a wide straight line, go back up, and repeat after a short time\n- Blades hit monsters too\n\nFrom the dev, 2026-12-30:\n- A blade costs one wound and knocks you aside\n\n## Goal\nA trap you hear before it moves.\n\n## Do (dev's notes)\n- [ ] Set off by coming near\n- [ ] It clicks, waits briefly, then swings in a straight, wide line\n- [ ] It goes back to the ceiling, then repeats after a short time\n- [ ] Used in Blackstone\n\n## Decide\n\n**Do blades hit monsters too?**\n\n- [x] Yes, so they can be a tool **(recommended)**\n- [ ] No\n\n**What does a hit do?**\n\n- [x] One wound and knocked aside, like a bite **(recommended)** …"
     },
     {
      "n": 256,
@@ -7110,12 +7111,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/258",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:11Z",
+     "updated": "2026-12-31T23:11:17Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The mist is wispy, patchy and on the floor, with some wisps high enough to hide enemies\n- It lowers sight and hearing\n\n## Found\n- Cold Air Mist creeps from deep water and cold rooms\n- It shortens the torch by 15% and lets monster eyes show through\n- `mist.eyes` (half distance for eyes) is in `data/tunables.json` but no code reads it\n\n## Do\n- [ ] The mist sits on the floor: floaty and wispy, in patches, not one solid sheet\n- [ ] It is still thick, with some wisps rising high enough to hide enemies\n- [ ] It lowers your sight and hearing, the stats that set how far away you can detect enemies\n- [ ] Numbers in data\n\n## Done when\n- [ ] Tests cover: enemies are detected from less far in mist, by sight and by hearing\n- [ ] An enemy behind a rising wisp is hidden\n- [ ] Works by touch at …"
+     "body": "**Wave** 2.9 patch: start after all open 2.8 issues are finished\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The mist is wispy, patchy and on the floor, with some wisps high enough to hide enemies\n- It lowers sight and hearing\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The mist around water edges does not really telegraph what it does\n- Wondering if it is necessary for it to have effects, or if it should just be environmental\n\n## Found\n- Cold Air Mist creeps from deep water and cold rooms\n- It shortens the torch by 15% and lets monster eyes show through\n- `mist.eyes` (half distance for eyes) is in `data/tunables.json` but no code reads it\n\n## Do\n- [ ] The mist sits on the floor: floaty and wispy, in patches, not one solid sheet\n- [ ] It is still thick, with some wisps rising high enough to hide enemies\n- [ ] It lowers your sight and hearing, the stats that set how far away …"
     },
     {
      "n": 259,
@@ -7193,12 +7195,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/264",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:40Z",
+     "updated": "2027-01-01T01:09:30Z",
      "repo": "thetunnels.io",
      "labels": [
-      "ai-suspended"
+      "ai-suspended",
+      "ai-needs-decision"
      ],
-     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Fills in** #261\n\n> **The dev:** write or approve the story here, then add the `approved` label. Nobody else writes it.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The only real lore about why things are as they are. Not to be generated yet\n- It will involve the temple in the Blackstone, the endless tunnels, and the purgatory-like nature of the place\n\nFrom the dev, 2026-12-31:\n- Suspended: not a priority, being worked on piecemeal\n- Lore themes: trapped in purgatory; never escaping; resetting constantly; patience killing in one hit, or being present more often near the Ruins\n\n## Asked for (the dev)\nThe only real lore in the game about why things are the way they are. Not to be generated yet.\n\n## Threads it will likely tie together\n- The supernatural side of everything\n- The temple in the Blackstone\n- The tunnels …"
+     "body": "**Milestone** 2.13, earliest part: after 2.12 (the playtest notes of 2.11)\n\n**Fills in** #261\n\n> **The dev:** write or approve the story here, then add the `ai-approved` label. Nobody else writes it.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The only real lore about why things are as they are. Not to be generated yet\n- It will involve the temple in the Blackstone, the endless tunnels, and the purgatory-like nature of the place\n\nFrom the dev, 2026-12-31:\n- Suspended: not a priority, being worked on piecemeal\n- Lore themes: trapped in purgatory; never escaping; resetting constantly; patience killing in one hit, or being present more often near the Ruins\n\n## Asked for (the dev)\nThe only real lore in the game about why things are the way they are. Not to be generated yet.\n\n## Threads it will likely tie together\n- The supernatural side of everything\n- The temple in the Blackstone\n- The …"
     },
     {
      "n": 265,
@@ -7206,14 +7209,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/265",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:46:20Z",
+     "updated": "2027-01-01T01:09:29Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-biomes",
       "game-levels"
      ],
-     "body": "**Version** 2.13 · **Depends on** #139, #243\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walls that change, a layout reshaped by interactables, and many traps\n- **4 large levels**\n- **Ruins variants of other biomes' puzzles**, mixed with its own blocks\n- **Much more puzzle driven than enemy driven,** though enemies exist\n- **Most older traps** return, as mechanical versions (#273)\n\nFrom the dev, 2026-12-31:\n- Its entrance is in 7-10, The Deep Hollow, before the Jabberwocky's lair\n\n## Goal\nThe Ruins is a place whose walls change: the player reshapes it, and it moves by itself.\n\n## Today (main, version 2.8)\n- The Ruins is planned as the secret level or biome (#139); nothing is built\n- Each biome's layout rules are one data row (#243)\n\n## Asked for (the dev)\n- [x] Walls that change\n- [x] A …"
+     "body": "**Version** 2.13 · **Depends on** #139, #243\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walls that change, a layout reshaped by interactables, and many traps\n- **4 large levels**\n- **Ruins variants of other biomes' puzzles**, mixed with its own blocks\n- **Much more puzzle driven than enemy driven,** though enemies exist\n- **Most older traps** return, as mechanical versions (#273)\n\nFrom the dev, 2026-12-31:\n- Its entrance is in 7-10, The Deep Hollow, before the Jabberwocky's lair\n\n## Goal\nThe Ruins is a place whose walls change: the player reshapes it, and it moves by itself.\n\n## Today (main, version 2.8)\n- The Ruins is planned as the secret level or biome (#139); nothing is built\n- Each biome's layout rules are one data row (#243)\n\n## Asked for (the dev)\n- [x] Walls that change\n- [x] A …"
     },
     {
      "n": 266,
@@ -7221,13 +7224,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/266",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:23Z",
+     "updated": "2027-01-01T01:09:28Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265, #242\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The layout can be morphed through interactable elements\n\n## Goal\nWorking a thing in the room changes the shape of the room.\n\n## Today (main, version 2.8)\n- Levers, winches and plates open gates (`wires` in `data/levels.json`)\n- No wall moves to a new place\n\n## Asked for (the dev)\n- [ ] Interactable things move walls, so the layout can be reshaped to make a way through\n\n## Assumed, correct if wrong\n- Every change can be undone from somewhere the player can reach, as with the sluice wheels\n- A moving wall crushes by the same rule as a sliding block\n\n## Done when\n- [ ] What a lever or plate moved is visible or heard from where it is worked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
+     "body": "**Version** 2.13 · **Depends on** #265, #242\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- The layout can be morphed through interactable elements\n\n## Goal\nWorking a thing in the room changes the shape of the room.\n\n## Today (main, version 2.8)\n- Levers, winches and plates open gates (`wires` in `data/levels.json`)\n- No wall moves to a new place\n\n## Asked for (the dev)\n- [ ] Interactable things move walls, so the layout can be reshaped to make a way through\n\n## Assumed, correct if wrong\n- Every change can be undone from somewhere the player can reach, as with the sluice wheels\n- A moving wall crushes by the same rule as a sliding block\n\n## Done when\n- [ ] What a lever or plate moved is visible or heard from where it is worked\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
     },
     {
      "n": 267,
@@ -7235,7 +7239,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/267",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:38Z",
+     "updated": "2027-01-01T01:09:27Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -7243,7 +7247,7 @@
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Lots of sliding blocks that move on their own and can squish you\n- **Being crushed kills outright.** One rule, shared by sliding blocks, moving walls (#266), rising pillars (#270) and falling blocks (#271)\n- **Blocks crush monsters too,** except spectral ones. The Ruins Guardians work hard to avoid it (#274)\n\nFrom the dev, 2026-12-31:\n- **Some** sliding blocks move on their own, not lots. Others are set off by a trap, lever or timer. Some are hazards that sense a player\n\n## Goal\nBlocks that slide by themselves, to be timed and dodged.\n\n## Today (main, version 2.8)\n- Boulders and crates move only when pushed; a boulder flattens spikes\n\n## Asked for (the dev)\n- [x] Lots of sliding blocks that move on their own\n- [x] They are …"
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Lots of sliding blocks that move on their own and can squish you\n- **Being crushed kills outright.** One rule, shared by sliding blocks, moving walls (#266), rising pillars (#270) and falling blocks (#271)\n- **Blocks crush monsters too,** except spectral ones. The Ruins Guardians work hard to avoid it (#274)\n\nFrom the dev, 2026-12-31:\n- **Some** sliding blocks move on their own, not lots. Others are set off by a trap, lever or timer. Some are hazards that sense a player\n\n## Goal\nBlocks that slide by themselves, to be timed and dodged.\n\n## Today (main, version 2.8)\n- Boulders and crates move only when pushed; a boulder flattens spikes\n\n## Asked for (the dev)\n- [x] Lots of sliding blocks that move on their own\n- [x] They are …"
     },
     {
      "n": 268,
@@ -7251,14 +7255,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/268",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:26Z",
+     "updated": "2027-01-01T01:09:26Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Blocks that must be pushed along tracks to complete puzzles\n\n## Goal\nBlocks that only go where their track goes, and solve a puzzle when they are in place.\n\n## Today (main, version 2.8)\n- Crates are pushed or dragged anywhere\n- The mine cart rides rails, but rolls to the end by itself\n\n## Asked for (the dev)\n- [ ] Blocks that must be pushed along tracks to complete puzzles\n\n## Assumed, correct if wrong\n- A block stays where you leave it, between the ends of its track\n- A block can never be left where the puzzle cannot be finished (it can be pushed or called back)\n\n## Done when\n- [ ] The track is visible on the floor, so the moves can be planned\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Blocks that must be pushed along tracks to complete puzzles\n\n## Goal\nBlocks that only go where their track goes, and solve a puzzle when they are in place.\n\n## Today (main, version 2.8)\n- Crates are pushed or dragged anywhere\n- The mine cart rides rails, but rolls to the end by itself\n\n## Asked for (the dev)\n- [ ] Blocks that must be pushed along tracks to complete puzzles\n\n## Assumed, correct if wrong\n- A block stays where you leave it, between the ends of its track\n- A block can never be left where the puzzle cannot be finished (it can be pushed or called back)\n\n## Done when\n- [ ] The track is visible on the floor, so the moves can be planned\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
     },
     {
      "n": 269,
@@ -7266,14 +7271,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/269",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:28Z",
+     "updated": "2027-01-01T01:09:24Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Fake walls become crumbling blackglass when shoved, and need a few more shoves to break\n\n## Goal\nA wall that looks solid and is not.\n\n## Today (main, version 2.8)\n- Crumbling walls fall after 7 shoves and show what they are\n- There is no blackglass wall\n\n## Asked for (the dev)\n- [ ] Fake walls: when shoved they become crumbling blackglass walls\n- [ ] A few more shoves break them open entirely\n\n## Assumed, correct if wrong\n- Before the first shove a fake wall looks almost like any other, with one faint tell for a careful player\n- 3 more shoves break it, set in data\n- Shoving is loud, and monsters can break them, as with crumbling walls\n\n## Done when\n- [ ] The Library has an entry for the blackglass wall\n- [ ] Works by touch at …"
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Fake walls become crumbling blackglass when shoved, and need a few more shoves to break\n\n## Goal\nA wall that looks solid and is not.\n\n## Today (main, version 2.8)\n- Crumbling walls fall after 7 shoves and show what they are\n- There is no blackglass wall\n\n## Asked for (the dev)\n- [ ] Fake walls: when shoved they become crumbling blackglass walls\n- [ ] A few more shoves break them open entirely\n\n## Assumed, correct if wrong\n- Before the first shove a fake wall looks almost like any other, with one faint tell for a careful player\n- 3 more shoves break it, set in data\n- Shoving is loud, and monsters can break them, as with crumbling walls\n\n## Done when\n- [ ] The Library has an entry for the blackglass wall\n- [ ] Works by touch …"
     },
     {
      "n": 270,
@@ -7281,14 +7287,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/270",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:29Z",
+     "updated": "2027-01-01T01:09:23Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walls that go up and down with time: pillars that can squish you\n\n## Goal\nWalls that come and go with time, to be crossed on the beat.\n\n## Today (main, version 2.8)\n- Crystal and log pillars only fall once, when shoved\n- No wall rises or sinks on its own\n\n## Asked for (the dev)\n- [ ] Walls that go up and down with time\n- [ ] As pillars, they can squish you if you are not careful\n\n## Assumed, correct if wrong\n- A pillar rises out of the floor and crushes whoever stands on it\n- A warning (dust, grinding) comes before each rise\n- In 2-player both players see the same timing\n\n## Done when\n- [ ] There is always a safe place to wait\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
+     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Walls that go up and down with time: pillars that can squish you\n\n## Goal\nWalls that come and go with time, to be crossed on the beat.\n\n## Today (main, version 2.8)\n- Crystal and log pillars only fall once, when shoved\n- No wall rises or sinks on its own\n\n## Asked for (the dev)\n- [ ] Walls that go up and down with time\n- [ ] As pillars, they can squish you if you are not careful\n\n## Assumed, correct if wrong\n- A pillar rises out of the floor and crushes whoever stands on it\n- A warning (dust, grinding) comes before each rise\n- In 2-player both players see the same timing\n\n## Done when\n- [ ] There is always a safe place to wait\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in …"
     },
     {
      "n": 271,
@@ -7296,14 +7303,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/271",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:31Z",
+     "updated": "2027-01-01T01:09:21Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Falling blocks, the inverse of the pillars: some drop when you come near and stay, some cycle\n\n## Goal\nThe opposite of the rising pillars: blocks that come down from the roof.\n\n## Today (main, version 2.8)\n- Nothing drops from the roof onto the player as a block\n\n## Asked for (the dev)\n- [ ] Some drop when you come near, and stay down\n- [ ] Some go up and down on a cycle\n\n## Assumed, correct if wrong\n- A dropped block is a wall from then on, so it can change the layout\n- A shadow or falling dust shows where one will land\n\n## Done when\n- [ ] A block that stays down never closes the only way on\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] New …"
+     "body": "**Version** 2.13 · **Depends on** #265, #267 (the crush rule)\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Falling blocks, the inverse of the pillars: some drop when you come near and stay, some cycle\n\n## Goal\nThe opposite of the rising pillars: blocks that come down from the roof.\n\n## Today (main, version 2.8)\n- Nothing drops from the roof onto the player as a block\n\n## Asked for (the dev)\n- [ ] Some drop when you come near, and stay down\n- [ ] Some go up and down on a cycle\n\n## Assumed, correct if wrong\n- A dropped block is a wall from then on, so it can change the layout\n- A shadow or falling dust shows where one will land\n\n## Done when\n- [ ] A block that stays down never closes the only way on\n- [ ] Works by touch at 390×844 and in 2-player\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] …"
     },
     {
      "n": 272,
@@ -7325,14 +7333,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/273",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:35Z",
+     "updated": "2027-01-01T01:09:20Z",
      "repo": "thetunnels.io",
      "labels": [
+      "ai-needs-decision",
       "game-levels",
       "game-mechanics",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Most older traps return, as mechanical versions in the Ruins look\n\nFrom the dev, 2026-12-31:\n- **No** separate Library entries for Ruins versions of mechanical traps\n- Library entries are fine for Ruins versions of natural traps, hazards and interactables, such as crystals and plants\n\n## Goal\nEverything that hurts or grows in the Ruins is a machine some older people built.\n\n## Asked for (the dev)\n- [ ] Most of the older traps return\n- [ ] They and the plants are rebuilt as mechanical versions, in the look below\n\n## The look\n- **Stone:** dark, close-fitted blocks in stepped, terraced shapes, carved with square-cornered glyphs and heavy-browed mask faces\n- **Metal:** tarnished gold, brass and green-stained copper, hammered into …"
+     "body": "**Version** 2.13 · **Depends on** #265\n\n> **The dev:** add the `ai-approved` label when ready. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Most older traps return, as mechanical versions in the Ruins look\n\nFrom the dev, 2026-12-31:\n- **No** separate Library entries for Ruins versions of mechanical traps\n- Library entries are fine for Ruins versions of natural traps, hazards and interactables, such as crystals and plants\n\n## Goal\nEverything that hurts or grows in the Ruins is a machine some older people built.\n\n## Asked for (the dev)\n- [ ] Most of the older traps return\n- [ ] They and the plants are rebuilt as mechanical versions, in the look below\n\n## The look\n- **Stone:** dark, close-fitted blocks in stepped, terraced shapes, carved with square-cornered glyphs and heavy-browed mask faces\n- **Metal:** tarnished gold, brass and green-stained copper, hammered …"
     },
     {
      "n": 274,
@@ -7340,7 +7349,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/274",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:36Z",
+     "updated": "2027-01-01T01:09:18Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
@@ -7348,7 +7357,7 @@
       "game-levels",
       "game-art"
      ],
-     "body": "**Version** 2.13 · **Depends on** #265, #267\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Monsters here are far more intelligent and self-preserving\n- Four Guardians: undead-looking humanoids with animal heads\n- Spectral enemies are not crushed. Patience is in every Ruins level\n\nFrom the dev, 2026-12-30:\n- No bosses in the Guardians' mixes\n\n## Goal\nFew monsters, and they know the Ruins better than you do.\n\n## Asked for (the dev)\n- [ ] Enemies exist, but the Ruins is driven by puzzles more than by them\n- [ ] They are much more intelligent and self-preserving than in other biomes\n- [ ] Blocks can crush them, so they keep out of the way\n\n## Who lives here (decided by dev, 2026-12-29)\nThe main enemies:\n- **Spectral enemies**, like the Wick (the cold wisp) and the Shade. Blocks do not crush them\n- …"
+     "body": "**Version** 2.13 · **Depends on** #265, #267\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-29:\n- Monsters here are far more intelligent and self-preserving\n- Four Guardians: undead-looking humanoids with animal heads\n- Spectral enemies are not crushed. Patience is in every Ruins level\n\nFrom the dev, 2026-12-30:\n- No bosses in the Guardians' mixes\n\n## Goal\nFew monsters, and they know the Ruins better than you do.\n\n## Asked for (the dev)\n- [ ] Enemies exist, but the Ruins is driven by puzzles more than by them\n- [ ] They are much more intelligent and self-preserving than in other biomes\n- [ ] Blocks can crush them, so they keep out of the way\n\n## Who lives here (decided by dev, 2026-12-29)\nThe main enemies:\n- **Spectral enemies**, like the Wick (the cold wisp) and the Shade. Blocks do not crush them …"
     },
     {
      "n": 275,
@@ -7369,12 +7378,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:28:49Z",
+     "updated": "2027-01-01T01:09:17Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-roadmap"
      ],
-     "body": "> Work down the versions in order. Nothing labelled `decision` starts until the dev adds `approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Decisions\nFrom the dev, 2026-12-29:\n- 2.9 is the playtest patch, 2.10 the restructure and nothing else, 2.11 the biome layouts, 2.12 the playtest of 2.11, then 2.13 pushes towards 3.0\n\nFrom the dev, 2026-12-31:\n- Every issue has a Decisions section, and code built from an issue logs its decisions in `specs/decisions.md`\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300, #349 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313, #396, #401 |\n| 2.12 | #330 |\n| 2.13 | #403 |\n\n## …"
+     "body": "> Work down the versions in order. Nothing labelled `ai-needs-decision` starts until the dev adds `ai-approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Decisions\nFrom the dev, 2026-12-29:\n- 2.9 is the playtest patch, 2.10 the restructure and nothing else, 2.11 the biome layouts, 2.12 the playtest of 2.11, then 2.13 pushes towards 3.0\n\nFrom the dev, 2026-12-31:\n- Every issue has a Decisions section, and code built from an issue logs its decisions in `specs/decisions.md`\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300, #349 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313, #396, #401 |\n| 2.12 | #330 |\n| 2.13 | …"
     },
     {
      "n": 277,
@@ -7464,13 +7473,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/284",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:00:50Z",
+     "updated": "2026-12-31T23:10:44Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-bug",
       "game-levels"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Two entries on one subject must not be close together, and a test must stop it\n\nFrom the dev, 2026-12-31:\n- The Thorn Run and others still have entries near each other. Where entries go is in #372\n\n## Found\nSteps between two pages on the same subject, measured on the maps:\n\n| Level | Pages | Steps |\n|---|---|---|\n| The Rotten Span | rotten bridge 1 and 2 | 7 |\n| **The Reeking Doors** | Flenser 1 and 2 | 9 |\n| The Blue Double | Sapphire Likeness 1 and 2 | 9 |\n| Footfalls | Hound 1 and 2 | 10 |\n| The Reek | Flenser 3 and 4 | 12 |\n| The Loom | Weaver 2 and 3 | 13 |\n| The Hollow Dark | Gloom 2 and 3 | 14 |\n| The Magnet Vault (also #181), The Other Voice | first two pages | 15 |\n| The Needle Walk, The Bone Yard, The Thin Blood | first two pages | 16 |\n| The Sluice | Undine 1 and 2 | 17 |\n| **The …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Two entries on one subject must not be close together, and a test must stop it\n\nFrom the dev, 2026-12-31:\n- The Thorn Run and others still have entries near each other. Where entries go is in #372\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Diary entries are too close together at the start of the second Flooded level (The Rotten Span)\n\n## Found\nSteps between two pages on the same subject, measured on the maps:\n\n| Level | Pages | Steps |\n|---|---|---|\n| The Rotten Span | rotten bridge 1 and 2 | 7 |\n| **The Reeking Doors** | Flenser 1 and 2 | 9 |\n| The Blue Double | Sapphire Likeness 1 and 2 | 9 |\n| Footfalls | Hound 1 and 2 | 10 |\n| The Reek | Flenser 3 and 4 | 12 |\n| The Loom | Weaver 2 and 3 | 13 |\n| The Hollow Dark | Gloom 2 and 3 | 14 |\n| The Magnet Vault (also #181), The Other …"
     },
     {
      "n": 285,
@@ -7491,13 +7500,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/286",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:36Z",
+     "updated": "2027-01-01T01:09:17Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-bug",
       "ai-approved"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- The Mothrit note is nonsense, and turned up in 1-player\n\nFrom the dev, 2026-12-31:\n- Another one turned up in The Held Breath. The words are in #360\n- The notes should be in-game explanations, like today's diary entries, of a way to deal with the creature as a pair. For example: \"I made a noise and my partner ran for the lever whilst it was chasing me\"\n\n## Found\n- The nonsense page is in The Quiet Field: *\"every time you laughed, the whole field laughed. I miss that\"*\n- It is one of 16 notes on old parchment, written by one earlier explorer to another. Nothing says that, so alone it reads as nonsense\n- They show in 1-player on purpose (`specs/decisions.md`, 2026-12-28, #116). That was Claude's …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- The Mothrit note is nonsense, and turned up in 1-player\n\nFrom the dev, 2026-12-31:\n- Another one turned up in The Held Breath. The words are in #360\n- The notes should be in-game explanations, like today's diary entries, of a way to deal with the creature as a pair. For example: \"I made a noise and my partner ran for the lever whilst it was chasing me\"\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Flooded level 1 (Drowned Passage) has an old parchment note, a two-player one\n\n## Found\n- The nonsense page is in The Quiet Field: *\"every time you laughed, the whole field laughed. I miss that\"*\n- It is one of 16 notes on old parchment, written by one earlier explorer to another. Nothing …"
     },
     {
      "n": 287,
@@ -7559,12 +7568,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/291",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T14:13:25Z",
+     "updated": "2026-12-31T23:10:52Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-sound"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288 · **Goes with** #198\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Frightened muttering sounds like nonsense, and the scared sounds like vibrations\n- Breaths and shouts match the chosen body\n\n## Found\n- **Frightened muttering** plays when fear passes 55%, every 2.6 to 5 s, along with your character's frightened thoughts on screen. It is not a voice: it is one buzz made in code for each syllable, so it sounds like nonsense\n- **Nothing you breathe or shout follows the chosen body or voice.** There is one recording each for breathing, frightened breathing, the gasp, the cough, being hurt and falling down a shaft\n\n## Do\n- [ ] Replace the muttering with real frightened whispering or mumbling, in both player voices\n- [ ] Falling down a shaft, being hurt and the gasp in both voices\n- [ ] Breathing and coughing in both voices …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n**Depends on** #288 · **Goes with** #198\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Frightened muttering sounds like nonsense, and the scared sounds like vibrations\n- Breaths and shouts match the chosen body\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The scared sound effects continue to be wrong and ridiculous sounding\n\n## Found\n- **Frightened muttering** plays when fear passes 55%, every 2.6 to 5 s, along with your character's frightened thoughts on screen. It is not a voice: it is one buzz made in code for each syllable, so it sounds like nonsense\n- **Nothing you breathe or shout follows the chosen body or voice.** There is one recording each for breathing, frightened breathing, the gasp, the cough, being hurt and falling down a shaft\n\n## Do\n- [ ] Replace the muttering with real frightened whispering or mumbling, in both …"
     },
     {
      "n": 292,
@@ -7655,14 +7664,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/298",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:42:38Z",
+     "updated": "2027-01-01T01:09:16Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-creatures",
       "game-mechanics"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answered. Add the `approved` label to start it. No work starts before that.\n\n**Changed 2026-12-30:** this was a fungus lance for the Fungal Creep. It is now a plant of the **Underground Forest**.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- A living plant that lashes out at sound is wanted. It is the Listening Lancewillow of the Underground Forest\n- The Listening Lancewillow needs **a lot of noise in its area** before it reacts\n- A meter fills from **how loud it is over time**. Different noises do not count for more, unlike a Sondebloom\n- When it is full: about **0.5 s of warning**, then it lunges and harms what it hits\n- It can break thick bramble doors (#328) and cracked walls\n\n## Goal\nMake sound a tool: enough noise in one place, and something acts on it.\n\n## Proposed (numbers go in `data/tunables.json`)\n- It is rooted, …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answered. Add the `ai-approved` label to start it. No work starts before that.\n\n**Changed 2026-12-30:** this was a fungus lance for the Fungal Creep. It is now a plant of the **Underground Forest**.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- A living plant that lashes out at sound is wanted. It is the Listening Lancewillow of the Underground Forest\n- The Listening Lancewillow needs **a lot of noise in its area** before it reacts\n- A meter fills from **how loud it is over time**. Different noises do not count for more, unlike a Sondebloom\n- When it is full: about **0.5 s of warning**, then it lunges and harms what it hits\n- It can break thick bramble doors (#328) and cracked walls\n\n## Goal\nMake sound a tool: enough noise in one place, and something acts on it.\n\n## Proposed (numbers go in `data/tunables.json`)\n- It is …"
     },
     {
      "n": 299,
@@ -7670,14 +7679,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/299",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:42:09Z",
+     "updated": "2027-01-01T01:09:15Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-creatures",
       "game-art"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Glooms do not suit the Fungal Creep, though they go well with the wall vines\n- The idea of a maw plant on the wall is good: a flytrap or corpse plant that bites, with vines pulling you to it. It is not built\n\n## Goal\nGlooms do not suit this biome, but something on the wall works well with the vines.\n\n## Idea (from the playtest)\nA flytrap or corpse plant fixed to the wall. It bites, and the vines round it pull you towards it.\n\n## Proposed\n- It never moves. It bites whatever comes within a tile of it, for one wound, then has to open again\n- Wallcreepers (#295) grow round it and pull towards it\n- It bites monsters too, so it can be used\n\n## Decide\n\n**Does it replace the Gloom here?**\n\n- [x] Yes, in …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Glooms do not suit the Fungal Creep, though they go well with the wall vines\n- The idea of a maw plant on the wall is good: a flytrap or corpse plant that bites, with vines pulling you to it. It is not built\n\n## Goal\nGlooms do not suit this biome, but something on the wall works well with the vines.\n\n## Idea (from the playtest)\nA flytrap or corpse plant fixed to the wall. It bites, and the vines round it pull you towards it.\n\n## Proposed\n- It never moves. It bites whatever comes within a tile of it, for one wound, then has to open again\n- Wallcreepers (#295) grow round it and pull towards it\n- It bites monsters too, so it can be used\n\n## Decide\n\n**Does it replace the Gloom here?**\n\n- [x] Yes, in …"
     },
     {
      "n": 300,
@@ -7685,13 +7694,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/300",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:41:54Z",
+     "updated": "2027-01-01T01:09:14Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels"
      ],
-     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Fungal pieces are introduced too slowly. Teach them sooner, then escalate by mixing in enemies\n- Each mechanic does not need its own level\n- The recommended teaching pattern is approved: every piece is taught in the first three levels, and the other six are mixes. **Still needed:** the `approved` label.\n\nFrom the dev, 2026-12-31:\n- The Underground Forest has the same problem (#385)\n\n## Found\nThe first five levels each add about one piece and little else. They should be taught early, then made harder by mixing monsters into them.\n\n| Level | New here |\n|---|---|\n| The Quiet Field | Sondebulbs |\n| The Answer | Fungal Clicker, levers it pulls |\n| The Rot Garden | moss with rot and a crate |\n| The First …"
+     "body": "**Wave** 2.9 patch · from the 2026-12-30 playtest\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- Fungal pieces are introduced too slowly. Teach them sooner, then escalate by mixing in enemies\n- Each mechanic does not need its own level\n- The recommended teaching pattern is approved: every piece is taught in the first three levels, and the other six are mixes.\n\nFrom the dev, 2026-12-31:\n- The Underground Forest has the same problem (#385)\n\n## Found\nThe first five levels each add about one piece and little else. They should be taught early, then made harder by mixing monsters into them.\n\n| Level | New here |\n|---|---|\n| The Quiet Field | Sondebulbs |\n| The Answer | Fungal Clicker, levers it pulls |\n| The Rot Garden | moss with rot and a crate |\n| The First Bloom | Sondebloom, Fungal Scout |\n| …"
     },
     {
      "n": 301,
@@ -7846,14 +7855,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/313",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:33Z",
+     "updated": "2027-01-01T01:09:14Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-biomes",
       "game-levels"
      ],
-     "body": "> **The dev:** tick or change under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- More environmental objects per biome: immovable rocks, barrels, floor marks, flowers and growths\n- They also support the mimic idea (#330)\n\nFrom the dev, 2026-12-31:\n- The Underground Forest needs many more big trees\n- Decorations are placed by seeded procedural generation, not by a marked symbol (#314). Fixed-seed story levels are always the same\n- Hard mode gets a random seed, so decoration differs each playthrough and obstacles add challenge\n- **Needs strict checks for blocking: a generated level must be completable.** Maybe a headless bot check while loading\n\n## Goal\nEach biome has its own set of scenery. The sets are also what mimics can pose as.\n\n## Proposed sets (dev's notes: immovable rocks, barrels, floor marks, flowers, growths)\n| …"
+     "body": "> **The dev:** tick or change under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- More environmental objects per biome: immovable rocks, barrels, floor marks, flowers and growths\n- They also support the mimic idea (#330)\n\nFrom the dev, 2026-12-31:\n- The Underground Forest needs many more big trees\n- Decorations are placed by seeded procedural generation, not by a marked symbol (#314). Fixed-seed story levels are always the same\n- Hard mode gets a random seed, so decoration differs each playthrough and obstacles add challenge\n- **Needs strict checks for blocking: a generated level must be completable.** Maybe a headless bot check while loading\n\n## Goal\nEach biome has its own set of scenery. The sets are also what mimics can pose as.\n\n## Proposed sets (dev's notes: immovable rocks, barrels, floor marks, flowers, growths) …"
     },
     {
      "n": 315,
@@ -7933,7 +7942,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/320",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T13:56:03Z",
+     "updated": "2027-01-01T01:09:13Z",
      "repo": "thetunnels.io",
      "labels": [
       "dev-docs",
@@ -8059,14 +8068,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/330",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:35:16Z",
+     "updated": "2027-01-01T01:09:12Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-suspended",
+      "ai-needs-decision",
       "game-creatures",
       "game-mechanics"
      ],
-     "body": "**Version** 2.12\n\n> **The dev:** review the idea. Write the codes to keep or rework under *Decide*, or close the issue to drop mimics. No work starts before the `approved` label.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- \"Not keen on any of them but the idea needs review\"\n- Reviewed in the 2.8 playtest, suspended until 2.11 playtest\n\n## Goal\nDecide whether mimics belong in The Tunnels, and if so which ones.\n\n## Where it stands\n- The dev (2026-12-30): \"not keen on any of them but the idea needs review\"\n- Nothing is built. These are proposals only\n- Scenery poses (M2, U3, B1) need #313 to #316 first\n\n## The ideas\n\n| Code | Biome | Mimic | Poses as | Tell | What it does | Beat it or use it |\n|---|---|---|---|---|---|---|\n| T1 | Tunnels | Sconce | Wall torch | Mothrits fly into it and never come out. | Eats moths. Snaps at you if you pass within reach. | A thrown stone shuts it for a few …"
+     "body": "**Version** 2.12\n\n> **The dev:** review the idea. Write the codes to keep or rework under *Decide*, or close the issue to drop mimics. No work starts before the `ai-approved` label.\n\n## Decisions\nFrom the dev, 2026-12-30:\n- \"Not keen on any of them but the idea needs review\"\n- Reviewed in the 2.8 playtest, suspended until 2.11 playtest\n\n## Goal\nDecide whether mimics belong in The Tunnels, and if so which ones.\n\n## Where it stands\n- The dev (2026-12-30): \"not keen on any of them but the idea needs review\"\n- Nothing is built. These are proposals only\n- Scenery poses (M2, U3, B1) need #313 to #316 first\n\n## The ideas\n\n| Code | Biome | Mimic | Poses as | Tell | What it does | Beat it or use it |\n|---|---|---|---|---|---|---|\n| T1 | Tunnels | Sconce | Wall torch | Mothrits fly into it and never come out. | Eats moths. Snaps at you if you pass within reach. | A thrown stone shuts it for a few …"
     },
     {
      "n": 331,
@@ -8323,13 +8333,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/349",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:28Z",
+     "updated": "2027-01-01T01:09:11Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-creatures"
      ],
-     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The One Mind\n\n**Depends on** #348\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- It needs a big revisit. There was very little evidence it did anything\n- The dev’s idea (\"maybe\"): the whole map is controlled from the start. When it, or anything it controls, sees the player, a wavy mind ring spreads over the map and every monster’s own thinking is replaced with \"hunt the player\"\n- Using enemies that normally do not come directly for you, like the Flenser and the snake, is a good idea. The Flenser coming straight at the dev was the one good sign that it worked\n- Both ways end the hunt: time with nothing seeing you, and hitting it\n- Hit with a stone, it unlinks everything and normal AI returns for **15 seconds**, while it runs around dazed …"
+     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The One Mind\n\n**Depends on** #348\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- It needs a big revisit. There was very little evidence it did anything\n- The dev’s idea (\"maybe\"): the whole map is controlled from the start. When it, or anything it controls, sees the player, a wavy mind ring spreads over the map and every monster’s own thinking is replaced with \"hunt the player\"\n- Using enemies that normally do not come directly for you, like the Flenser and the snake, is a good idea. The Flenser coming straight at the dev was the one good sign that it worked\n- Both ways end the hunt: time with nothing seeing you, and hitting it\n- Hit with a stone, it unlinks everything and normal AI returns for **15 seconds**, while it runs around …"
     },
     {
      "n": 350,
@@ -8363,12 +8373,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/352",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:53:09Z",
+     "updated": "2026-12-31T23:11:05Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-creatures"
      ],
-     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The Black Breath\n\n**Depends on** #173, #194, #208 and #287 first: they may fix part of it\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Clicker Hunters are too sensitive and too hard to shake\n- They seem to hunt you constantly, because it is not obvious when the player’s footsteps are making noise\n- They are on too many earlier levels (#363 covers where)\n\n## Found\n- It hears 1.5 times as far as normal, and an ordinary walking step is a noise to it\n- Nothing shows the player which steps were heard. Related: #173, #194, #208, #287\n\n## Do\n- [ ] Lower its hearing so that walking is safe at a fair distance\n- [ ] It loses you when you stop making noise and move away\n- [ ] Show clearly when it has heard **you**\n\n## Done when\n- [ ] A test: walking off quietly loses it within a set time\n- [ ] The dev agrees in a playtest\n- [ ] The decisions …"
+     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The Black Breath\n\n**Depends on** #173, #194, #208 and #287 first: they may fix part of it\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Clicker Hunters are too sensitive and too hard to shake\n- They seem to hunt you constantly, because it is not obvious when the player’s footsteps are making noise\n- They are on too many earlier levels (#363 covers where)\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Clicker Hunters are too strong in The Tide Hall\n\n## Found\n- It hears 1.5 times as far as normal, and an ordinary walking step is a noise to it\n- Nothing shows the player which steps were heard. Related: #173, #194, #208, #287\n\n## Do\n- [ ] Lower its hearing so that walking is safe at a fair distance\n- [ ] It loses you when you stop making noise and move away\n- [ ] Show clearly when it has heard **you**\n\n## Done when\n- [ ] A …"
     },
     {
      "n": 353,
@@ -8404,12 +8414,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/355",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:51:16Z",
+     "updated": "2026-12-31T23:10:49Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-creatures"
      ],
-     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Depends on** #325\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Hounds are not supposed to charge at light\n- They have bad night sight, and see better in light, so they can see the player in light\n\n## Found\nA Hound no longer charges at light (#111). It still **walks** to any light it can see, through the trait `seeksLight`, and its rule says so.\n\n## Do\n- [ ] Light does not draw it\n- [ ] It sees a player who is lit from further away than one in the dark (distances in data)\n- [ ] Rule, Library and diary updated\n\n## Done when\n- [ ] A test: a flare on its own does not move it; a lit player is noticed from further than a dark one\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Depends on** #325\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Hounds are not supposed to charge at light\n- They have bad night sight, and see better in light, so they can see the player in light\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Hounds seem to get distracted and freeze at flares\n- They should not be that light obsessed: light is just a way they see, not something they hunt. That is an old mechanic\n\n## Found\nA Hound no longer charges at light (#111). It still **walks** to any light it can see, through the trait `seeksLight`, and its rule says so.\n\n## Do\n- [ ] Light does not draw it\n- [ ] It sees a player who is lit from further away than one in the dark (distances in data)\n- [ ] Rule, Library and diary updated\n- [ ] A flare never takes a Hound off a player it can see (today `seekLight()` puts the flare first)\n\n## …"
     },
     {
      "n": 356,
@@ -8637,13 +8647,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/372",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:51:53Z",
+     "updated": "2026-12-31T23:10:46Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-levels",
       "dev-tool"
      ],
-     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The Sleepers, The Thorn Run, The Long Shade\n\n**Depends on** #284 (spacing), #307\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Near the start, but **never more than 1** at the start or in the first two rooms\n- Any beyond the first go in side rooms, passages or hidden areas: \"behind puzzles, it’s a puzzle game\"\n- If there are not enough levels, hide them in earlier ones\n- The moss page came way too late\n\n## Found\nSteps from the start, measured on the maps. Two pages early: **The Sleepers 4 and 5**, **The Thorn Run 7 and 11**. Also early pairs in The Blue Double (7, 8), The First Bloom (6, 9), The Hatching (6, 9), The Reeking Doors and The Bitten Door (7, 10), and others.\n\nMoss had been in many levels before its page turned up in The Long Shade.\n\n## Do\n- [ ] A check: at most 1 page in the first two rooms\n- [ ] Every further page lies …"
+     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n**Seen in** The Sleepers, The Thorn Run, The Long Shade\n\n**Depends on** #284 (spacing), #307\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Near the start, but **never more than 1** at the start or in the first two rooms\n- Any beyond the first go in side rooms, passages or hidden areas: \"behind puzzles, it’s a puzzle game\"\n- If there are not enough levels, hide them in earlier ones\n- The moss page came way too late\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Diary entries are too close together at the start of the second Flooded level (The Rotten Span)\n\n## Found\nSteps from the start, measured on the maps. Two pages early: **The Sleepers 4 and 5**, **The Thorn Run 7 and 11**. Also early pairs in The Blue Double (7, 8), The First Bloom (6, 9), The Hatching (6, 9), The Reeking Doors and The Bitten Door (7, 10), and others.\n\nMoss had …"
     },
     {
      "n": 373,
@@ -8677,13 +8687,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/375",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:52:00Z",
+     "updated": "2026-12-31T23:11:10Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-bug",
       "game-levels"
      ],
-     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n## Decisions\nFrom the dev, 2026-12-31:\n- You can still go up stairs on any side. The others should be blocked\n\n## Found\nAsked for before in #201, which is about the look of exits as a whole. This is only the blocking, so it can be fixed first.\n\n## Do\n- [ ] The back and both sides of every stair are solid. Only the front can be walked up\n- [ ] The other kinds of exit too, where it makes sense\n\n## Done when\n- [ ] A test: walking at each side of an exit\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Version** 2.9 · from the 2026-12-31 playtest\n\n## Decisions\nFrom the dev, 2026-12-31:\n- You can still go up stairs on any side. The others should be blocked\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Stairs and slopes: you can still enter from the side\n\n## Found\nAsked for before in #201, which is about the look of exits as a whole. This is only the blocking, so it can be fixed first.\n\n## Do\n- [ ] The back and both sides of every stair are solid. Only the front can be walked up\n- [ ] The other kinds of exit too, where it makes sense\n\n## Done when\n- [ ] A test: walking at each side of an exit\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 376,
@@ -8968,13 +8978,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/396",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:30Z",
+     "updated": "2027-01-01T01:09:10Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-creatures"
      ],
-     "body": "**Version** 2.11 · from the 2026-12-31 playtest\n\n**Depends on** #354\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- If no enemy makes noise as it walks, a lumbering one with big footsteps would be good\n- Asked: is there a chameleon enemy that blends into the background and hides?\n- \"Maybe this could be the lumbering enemy, **Chamgus**\"\n- A rare appearance before the Underground Forest, and more dangerous there, because the moss hides its noisy footsteps\n- Monsters out of sight should also make slight noise as they move. Small, and only once the fainter, see-through sound rings are in\n\n## Found\n**Is there one already?** No. The Snow-wight cannot be seen until lit, and the Snatcher and the Crystalline Likeness hide or pose. None takes on the look of what is behind it, and no monster makes noise on …"
+     "body": "**Version** 2.11 · from the 2026-12-31 playtest\n\n**Depends on** #354\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- If no enemy makes noise as it walks, a lumbering one with big footsteps would be good\n- Asked: is there a chameleon enemy that blends into the background and hides?\n- \"Maybe this could be the lumbering enemy, **Chamgus**\"\n- A rare appearance before the Underground Forest, and more dangerous there, because the moss hides its noisy footsteps\n- Monsters out of sight should also make slight noise as they move. Small, and only once the fainter, see-through sound rings are in\n\n## Found\n**Is there one already?** No. The Snow-wight cannot be seen until lit, and the Snatcher and the Crystalline Likeness hide or pose. None takes on the look of what is behind it, and no monster makes noise …"
     },
     {
      "n": 397,
@@ -8982,7 +8992,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/397",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:32Z",
+     "updated": "2026-12-31T23:11:15Z",
      "repo": "thetunnels.io",
      "labels": [
       "dev-docs",
@@ -9037,13 +9047,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/401",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T20:34:28Z",
+     "updated": "2027-01-01T01:09:09Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-mechanics"
      ],
-     "body": "**Version** 2.11 · from the 2026-12-31 playtest\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Should rune symbols and positions be tied to the seed in Endless, and fixed in the story?\n- \"Or maybe in Hard mode they’re seed related too for story\"\n\n## Found\nToday the right **runes** are random in each new run, and stay the same on a retry. The **places** of clues and sigils are fixed on the map, in every mode.\n\n## Do\n- [ ] Build what is picked below\n\n## Decide\n\n**In the story, where are clues and sigils?**\n\n- [x] Fixed on Easy and Normal, picked by the seed from several set places on Hard **(recommended, the dev’s idea)**\n- [ ] Always fixed\n- [ ] Always by seed\n\n**In Endless?**\n\n- [x] Runes and places both come from the seed **(recommended)**\n- [ ] Only the runes\n\n## Done when\n- [ ] A retry never …"
+     "body": "**Version** 2.11 · from the 2026-12-31 playtest\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Should rune symbols and positions be tied to the seed in Endless, and fixed in the story?\n- \"Or maybe in Hard mode they’re seed related too for story\"\n\n## Found\nToday the right **runes** are random in each new run, and stay the same on a retry. The **places** of clues and sigils are fixed on the map, in every mode.\n\n## Do\n- [ ] Build what is picked below\n\n## Decide\n\n**In the story, where are clues and sigils?**\n\n- [x] Fixed on Easy and Normal, picked by the seed from several set places on Hard **(recommended, the dev’s idea)**\n- [ ] Always fixed\n- [ ] Always by seed\n\n**In Endless?**\n\n- [x] Runes and places both come from the seed **(recommended)**\n- [ ] Only the runes\n\n## Done when\n- [ ] A retry …"
     },
     {
      "n": 402,
@@ -9065,14 +9075,15 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/403",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:33:31Z",
+     "updated": "2027-01-01T01:09:08Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-suspended",
+      "ai-needs-decision",
       "game-creatures",
       "game-levels"
      ],
-     "body": "**Version** 2.13 · from the 2026-12-31 playtest\n\n**Seen in** The Lair\n\n**Depends on** #361, #362\n\n> **The dev:** answer under *Decide*, then add the `approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- It may need to be rethought. Heads come out of holes near where you want to be, and are tricked with stone, light or bait. The whole beast does not come out until the end\n- Collect runes from under snapping heads, or read runes on the floor, using bait, flares, torchlight, stones and sprinting to move the heads\n- At most **3 heads** out of holes at any time\n- Elements of earlier biomes return: water sections to get past close heads in a tunnel, with patches like interlocking teeth; crystal and plant puzzle objects\n- Maybe one dark section driven by sound, avoiding puddles so as not to lure heads, while most of the lair is lit by wall torches\n- At the …"
+     "body": "**Version** 2.13 · from the 2026-12-31 playtest\n\n**Seen in** The Lair\n\n**Depends on** #361, #362\n\n> **The dev:** answer under *Decide*, then add the `ai-approved` label. No work starts before that.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- It may need to be rethought. Heads come out of holes near where you want to be, and are tricked with stone, light or bait. The whole beast does not come out until the end\n- Collect runes from under snapping heads, or read runes on the floor, using bait, flares, torchlight, stones and sprinting to move the heads\n- At most **3 heads** out of holes at any time\n- Elements of earlier biomes return: water sections to get past close heads in a tunnel, with patches like interlocking teeth; crystal and plant puzzle objects\n- Maybe one dark section driven by sound, avoiding puddles so as not to lure heads, while most of the lair is lit by wall torches\n- At the …"
     },
     {
      "n": 404,
@@ -9161,14 +9172,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/412",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:59:34Z",
+     "updated": "2027-01-01T01:08:25Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-creatures",
       "game-levels"
      ],
-     "body": "_Requested by **Dan** · [project thread](https://claude.ai/code/project/chan_01Y1pvhZpCTT6JYqAJUxeVn3?thread=cmsg_01Y1pvhZpCTT6JYqAJUxeVn3EzwKVz86BbGzoZAVNzVvkW)_\n\n~~**Version** 2.11 · no game code before the 2.10 restructure~~\n\n## Goal\nEvery enemy lists, in its JSON data, how many of it belong in a level.\n\n```json\n{\n  \"population_minimum\": 2,\n  \"population_baseline\": 5,\n  \"population_weight\": 0.5,\n  \"population_maximum\": -1\n}\n```\nThe numbers are arbitrary examples.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Enemies list these four fields in their JSON data\n- The fields set the spawning rules for procedural generation, and the suggested numbers for the fixed story levels\n- **`population_minimum`:** the number in a level when the enemy is introduced to the player for the first time. Usually 1-2; 3-4 in some rare cases for non-dangerous enemies\n- **`population_baseline`:** the expected …"
+     "body": "_Requested by **Dan** · [project thread](https://claude.ai/code/project/chan_01Y1pvhZpCTT6JYqAJUxeVn3?thread=cmsg_01Y1pvhZpCTT6JYqAJUxeVn3EzwKVz86BbGzoZAVNzVvkW)_\n\n**Version** 2.10 · part of the restructure\n\n## Goal\nEvery enemy lists, in its JSON data, how many of it belong in a level.\n\n```json\n{\n  \"population_minimum\": 2,\n  \"population_baseline\": 5,\n  \"population_weight\": 0.5,\n  \"population_maximum\": -1\n}\n```\nThe numbers are arbitrary examples.\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Enemies list these four fields in their JSON data\n- The fields set the spawning rules for procedural generation, and the suggested numbers for the fixed story levels\n- **`population_minimum`:** the number in a level when the enemy is introduced to the player for the first time. Usually 1-2; 3-4 in some rare cases for non-dangerous enemies\n- **`population_baseline`:** the expected number in an …"
     },
     {
      "n": 413,
@@ -9176,14 +9187,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/413",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:55:49Z",
+     "updated": "2026-12-31T23:10:54Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-approved",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Version** 2.9 · from the 2.8 playtest, normal difficulty\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Air sacks are overused\n- \"They have never been used\": water sections are always really short, and underwater air sections are present in different places\n- Tested on normal difficulty\n\n\"They have never been used\" is read here as: the dev never needed an air sack in play.\n\n## Found\nFrom the 2.8 story maps and `data/tunables.json`, 1-player. Calculated, not played.\n\n- **16 air sacks in 11 levels.** 15 levels have water.\n- **A full breath lasts about 24 seconds** (less while kicking). A sack gives back 75 of 100, about 18 seconds, and only works under water.\n- **In 14 of the 15 water levels, no water is more than 5 seconds' swim from air** (a way up or an air pocket, at most 13 tiles).\n- **The exception is Borrowed Air:** up to 56 tiles, about 21 seconds.\n\n| Level | Sacks | Furthest water …"
+     "body": "**Version** 2.9 · from the 2.8 playtest, normal difficulty\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Air sacks are overused\n- \"They have never been used\": water sections are always really short, and underwater air sections are present in different places\n- Tested on normal difficulty\n\n\"They have never been used\" is read here as: the dev never needed an air sack in play.\n\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Water sections are not big enough (Borrowed Air)\n\n## Found\nFrom the 2.8 story maps and `data/tunables.json`, 1-player. Calculated, not played.\n\n- **16 air sacks in 11 levels.** 15 levels have water.\n- **A full breath lasts about 24 seconds** (less while kicking). A sack gives back 75 of 100, about 18 seconds, and only works under water.\n- **In 14 of the 15 water levels, no water is more than 5 seconds' swim from air** (a way up or an air pocket, at most 13 tiles). …"
     },
     {
      "n": 414,
@@ -9205,12 +9216,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/415",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:23:30Z",
+     "updated": "2027-01-01T01:13:55Z",
      "repo": "thetunnels.io",
      "labels": [
       "dev-tool"
      ],
-     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Run more in-depth tests when the version goes up, to ensure playability\n- Confirm every level can be completed on every difficulty\n- The in-depth tests run for every difficulty. On hard they run on a fixed seed\n- The pipeline may be built with an LLM, but has no LLM checks\n\n## Goal\nA version increase proves that every level can be completed on every difficulty.\n\n## Today\n- `scripts/playtest.mjs` plays every level with a bot on normal only\n- `scripts/test-difficulty.mjs` plays every level on every difficulty and checks win rates\n\n## Do\n- [ ] Play every level on every difficulty without a screen\n- [ ] Use a fixed seed on hard\n- [ ] Run it from the version increase pipeline\n- [ ] Name every level and difficulty that could not be completed\n\n## Open questions for the dev\n- …"
+     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Run more in-depth tests when the version goes up, to ensure playability\n- Confirm every level can be completed on every difficulty\n- The in-depth tests run for every difficulty. On hard they run on a fixed seed\n- The pipeline may be built with an LLM, but has no LLM checks\n\nFrom the dev, 2027-01-01:\n- The completion test covers two players\n\n## Goal\nA version increase proves that every level can be completed on every difficulty.\n\n## Today\n- `scripts/playtest.mjs` plays every level with a bot on normal only\n- `scripts/test-difficulty.mjs` plays every level on every difficulty and checks win rates\n\n## Do\n- [ ] Play every level on every difficulty without a screen\n- [ ] Use a fixed seed on hard\n- [ ] Cover one player and two players\n- [ ] Run it from the version increase …"
     },
     {
      "n": 416,
@@ -9245,13 +9256,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/418",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:23:32Z",
+     "updated": "2027-01-01T01:14:32Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-creatures",
       "dev-tool"
      ],
-     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- A threat matrix per enemy, from pairing and from a story run\n- It uses headless runs\n- Test threat matrices are spread over several project threads. This needs to be standardised\n- It uses fixed seeds and parameters, and defined test scenarios\n- Such as: a pairing matrix with 2 different rooms, compared with pairing of duplicates\n- Such as: bite and damage counts from a headless run of story mode\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\n## Goal\nOne standard threat matrix says how dangerous each enemy is, alone in the story and in pairs.\n\n## Today\n- A one-off pair test from 2026-12-30 is in the project files (`v2.13/work/monster-pairs/`). It removes monsters from story levels\n\n## Do …"
+     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- A threat matrix per enemy, from pairing and from a story run\n- It uses headless runs\n- Test threat matrices are spread over several project threads. This needs to be standardised\n- It uses fixed seeds and parameters, and defined test scenarios\n- Such as: a pairing matrix with 2 different rooms, compared with pairing of duplicates\n- Such as: bite and damage counts from a headless run of story mode\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\nFrom the dev, 2027-01-01:\n- The threat matrix is a series of challenges for each pairing\n- Can the player get to point A or B without harm, and how dangerous and how close do the enemies get\n- Room ideas: open room or chambers, tight corridor, puzzle …"
     },
     {
      "n": 419,
@@ -9269,16 +9280,16 @@
     },
     {
      "n": 420,
-     "title": "[2.10] Benchmarks compared with the version before",
+     "title": "[2.10] Rolling benchmarks of every output across all versions",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/420",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:23:34Z",
+     "updated": "2027-01-01T01:13:56Z",
      "repo": "thetunnels.io",
      "labels": [
       "dev-tool"
      ],
-     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Continuous benchmarking: a comparison against the benchmarks of earlier versions\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\n## Goal\nEach version shows what changed since the version before.\n\n## Today\n- No benchmark results are kept from one version to the next\n\n## Do\n- [ ] Keep the benchmark results of each version\n- [ ] Compare a new version with the one before and write the differences\n\n## Open questions for the dev\n- Which measurements count as benchmarks: the difficulty, threat and count results, or also speed?\n\n## Done when\n- [ ] A version increase makes the comparison\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n## Data or code?\n- [ ] Data only\n- …"
+     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Continuous benchmarking: a comparison against the benchmarks of earlier versions\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\nFrom the dev, 2027-01-01:\n- Benchmark all the outputs against all versions, on a rolling comparison\n\n## Goal\nEach version shows how every output has changed across all versions.\n\n## Today\n- No benchmark results are kept from one version to the next\n\n## Do\n- [ ] Keep the results of every output for each version\n- [ ] Compare a new version with all earlier versions, as a rolling comparison\n\n## Done when\n- [ ] A version increase makes the comparison\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n\n## Data or code?\n- [ ] Data only\n- [x] …"
     },
     {
      "n": 421,
@@ -9292,6 +9303,293 @@
       "game-ui"
      ],
      "body": "**Version** 3.0 · from the dev's comment on #379\n\n**Depends on** #379\n\n## Decisions\nFrom the dev, 2026-12-31:\n- The share button is reintroduced as part of 3.0 (#379 takes it out until then)\n\n## Do\n- [ ] Bring back a way to share a result, on the ending and after an Endless run (or the mode that replaces it, #138)\n\n## Done when\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 422,
+     "title": "[2.9] Bug: phone controls do not work well held sideways",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/422",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:09:55Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "ai-pending-question",
+      "game-ui"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Mobile controls don't work well horizontal\n\n## Found\nA screenshot at 844×390 shows the buttons on screen. The fault itself has not been reproduced.\n\n## Open question\nWhat goes wrong: the move stick, aiming the torch, the buttons, or something covering the view?\n\n## Do\n- [ ] Find what fails with the phone sideways, and fix it\n\n## Done when\n- [ ] The dev is happy with it on their phone, held sideways\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 423,
+     "title": "[2.9] Bug: no full screen option on a phone",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/423",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:09:57Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "game-ui"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- No mobile full screen option\n\n## Found\nThe hub menu (`ddgd-menu.js`) has a Fullscreen row under its **Settings** button, only where the browser allows it. The Tunnels swaps that Settings button for its own options (`dressPause()` in `game.js`), so the row is lost.\n\n## Do\n- [ ] A Fullscreen button the player can reach from the title screen and the pause menu\n- [ ] Where the browser has no full screen (some phone browsers), say how to get it, or hide the button\n\n## Done when\n- [ ] Full screen can be turned on and off by touch\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 424,
+     "title": "[2.9] Touch stick: sneaking is too easy and sprinting too hard",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/424",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:00Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-mechanics",
+      "game-ui"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- It is too easy to sneak on a phone: the sneak radius is a bit generous (not by much)\n- It should maybe be adjustable\n- Sprinting on a phone is hard to do, harder than sneaking\n\n## Found\n`data/tunables.json` → `stick`: `radius` 68 px, `sneak` 0.45 (about 31 px from where the thumb lands), `run` 1.25 (about 85 px).\n\n## Do\n- [ ] Make the sneak circle of the move stick a little smaller\n- [ ] Make running easier to reach\n- [ ] A setting for the size of the sneak circle\n\n## Done when\n- [ ] The dev agrees on their phone\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 425,
+     "title": "[2.9] Bug: monsters ambush you as you surface or dive",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/425",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:02Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "game-levels",
+      "game-mechanics"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- A Weeper ambushed me on surfacing. There should never be enemies near surfacing points, or submerging points where the player cannot react well (tested on mobile)\n- It happened again with a Shade and a Clicker\n- Enemies should not react the moment you surface: a very short delay before their AI starts, e.g. 0.4 s\n- And they should be further away\n- \"Or player has invulnerability/nondetection on surfacing\"\n\n## Found\n- There is no grace at all: monsters on a layer stand still while nobody is there, and act on the first step after you arrive\n- Straight-line distance from a way up to a monster's start: the closest are Drowned Passage (Clicker Hunter 2.0 tiles, Weeper 2.2), The Valve Rooms (Weeper 2.8), Borrowed Air (Weeper 2.2), The Tide Hall …"
+    },
+    {
+     "n": 426,
+     "title": "[2.9] Bug: under water after a bridge falls, the surface is still drawn",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/426",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:04Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Rotten Span\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- When the bridge gave way and dropped me in the water, the level picture did not change but I was in water mode\n- I could move to the edge to surface; on land the swimming animation floated above the river\n\n## Found\nLikely cause, read in the code and not reproduced: while everyone is under water, `stepAll()` in `sim.js` sets the player's layer to `surf` for a moment so planks keep falling. Each falling plank redraws the cave (`emitAll('texture')`) during that moment, so the surface is drawn and stays.\n\n## Do\n- [ ] Draw the underwater cave while the planks are still falling overhead\n\n## Done when\n- [ ] A test: a bridge that is still falling never rebuilds the view as the surface for a player under it\n- [ ] The …"
+    },
+    {
+     "n": 427,
+     "title": "[2.9] Flooded cave: more creatures of its own",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/427",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:07Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-creatures",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** Drowned Passage, The Rotten Span\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- There are not enough Flooded biome enemies so far: it just feels like the Tunnels\n\n## Found\nThe first four levels are mostly Weepers, Shades, Hounds and Clickers. Related: #192 (fewer common monsters).\n\n## Do\n- [ ] More of the Flooded creatures from the first levels, in place of the common ones\n- [ ] Count per level before and after\n\n## Done when\n- [ ] Each Flooded level has at least one creature of the biome\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 428,
+     "title": "[2.9] Wall torches mark the important objects",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/428",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:09Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Split Dive\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The crate was not easy to find near the start: wall torches should be used to denote important objects\n\n## Do\n- [ ] A wall torch by each object a level needs (crate, lever, wheel, key)\n- [ ] Write it in the level rules (#414)\n\n## Done when\n- [ ] The Split Dive's crate can be found at a glance\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 429,
+     "title": "[2.9] Crate puzzles: further pushes and corners in later biomes",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/429",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:12Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Split Dive\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Crates are very often not far from their pressure plates: pushing in a straight line is boring\n- By the later biomes (not the first) they should have to go further and round corners\n- Crates can be pulled, so they cannot get stuck\n\n## Found\nRelated: #397 (bigger levels, 2.11).\n\n## Do\n- [ ] Outside the first biome, lengthen crate routes and add corners\n- [ ] A check in `scripts/check-levels.mjs` for straight, short crate runs\n\n## Done when\n- [ ] The check passes outside the first biome\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 430,
+     "title": "[2.9] Pushing: a visible shoulder barge, and a slower walk",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/430",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:14Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-mechanics",
+      "game-art"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Players should slow down when pushing objects (20% is enough)\n- Animate a shoulder barge\n\n## Found\nPushing already slows you: `push` in `data/objects.json` is 0.62 for a crate (38% slower), 0.5 for logs, 0.42 for a boulder. Nothing animates it, so it may not be noticed.\n\n## Open question\nSet every object to 0.8 (20% slower, faster than today), or keep today's speeds and only add the animation?\n\n## Do\n- [ ] A shoulder barge animation while pushing\n- [ ] Settle the speed (see the question)\n\n## Done when\n- [ ] Pushing looks and feels like effort on a phone\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 431,
+     "title": "[2.9] Monsters that cannot reach a sound do not camp the door",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/431",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:17Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-creatures"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Split Dive\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Clicker Hunters ambushed the door: enemies should not camp doors if they cannot reach the source of their goal, e.g. a sound\n- They should skitter about near the closed path a bit, then return to their zone\n- More tethering where the enemy is not a boss or exceptionally determined (like Patience or the Dread)\n- When you go into water, enemies should navigate back to their zones, slowly\n\n## Found\nRelated: #194 (Clickers drift home).\n\n## Do\n- [ ] A monster whose goal is shut off searches near the shut way, then goes home\n- [ ] Monsters whose player has dived go home slowly\n- [ ] Bosses, Patience and the Dread are left out\n\n## Done when\n- [ ] Tests: a noise behind a shut door; a player who dives\n- [ ] The decisions above …"
+    },
+    {
+     "n": 432,
+     "title": "[2.9] An aggression stat: lesser monsters give up",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/432",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:19Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-creatures"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- Aggression stats from 0.0 to 1.0 would be a good way to do tethering\n- Some lower tier enemies should lose interest in a player they have not caught\n- A Shade following me for the entire level after my torch ran out is boring\n\n## Found\nRelated: #412 (population numbers per creature), #231 (one file per behaviour, 2.10).\n\n## Do\n- [ ] An `aggression` value from 0.0 to 1.0 for each creature in `data/creatures.json`\n- [ ] It sets how long and how far a creature follows before it gives up and goes home\n- [ ] The dev approves the values\n\n## Done when\n- [ ] A test: a low value gives up, a high one does not\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by …"
+    },
+    {
+     "n": 433,
+     "title": "[2.9] Shades: flee a dimmed torch, slower in light, and go home",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/433",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:22Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-creatures"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- A Shade did not flee from a dimmed torch when it should have\n- Shades should move slower in any light, a bit faster in the dark\n- Shades should not chase the player constantly\n- Light should make them flee elsewhere in the level; 4 s after reaching that place they start pathing back to their spawn zone\n\n## Found\nToday a Shade flees only a full-strength torch. A weak (last-pip) torch only slows it, to 30% (`weakTorch.creep`). That was Claude's choice, not yet confirmed; this note replaces it. \"Dimmed\" is read here as any weakened torch. Light levels are set in #325.\n\n## Do\n- [ ] A dimmed torch drives a Shade off\n- [ ] Slower in any light, a bit faster in the dark\n- [ ] Driven off by light, it goes to a far spot, waits 4 s, then goes home\n- [ ] …"
+    },
+    {
+     "n": 434,
+     "title": "[2.9] Bug: Siltclaws go for ordinary swimming",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/434",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:24Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "game-creatures"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** Borrowed Air\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The Siltclaws chase and attack you when you swim normally: they should only do so on a sprint\n\n## Found\nThe rule text says they feel fast swimming. In `hears()` in `sim.js`, a feels-motion creature also takes every ordinary stroke (`ripple` events).\n\n## Do\n- [ ] A Siltclaw notices only fast swimming\n- [ ] Rule and Library say the same\n\n## Done when\n- [ ] A test: swimming slowly past one does not move it\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 435,
+     "title": "[2.9] Borrowed Air: wider passages and bigger water for the Siltclaws",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/435",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:26Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** Borrowed Air\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The passages are too thin: the Siltclaws take up the whole thing\n- Water sections are not big enough\n- There are not enough Siltclaws in the biome: this was fine as an introduction, but are they seen again?\n\n## Found\nSiltclaws are in two story levels: Borrowed Air (2) and The Cold Throat (3).\n\n## Do\n- [ ] Widen the water passages so a Siltclaw can be swum round\n- [ ] Bigger water (with #413)\n- [ ] More Siltclaws later in the biome\n\n## Done when\n- [ ] A Siltclaw can be passed in every passage\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 436,
+     "title": "[2.9] The Valve Rooms: the far wheel should clear the way to the key",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/436",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:29Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Valve Rooms\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The sluice wheel in the hidden cave at the top passage, with the Weeper (where the key was), did nothing but lock you in that space\n- It would be cooler if it drained a watery segment blocking access to the key in that room\n\n## Found\nThat wheel, at (6, 3), fills the room beside the cave (`wires` and `basins` in the level), which is the way back.\n\n## Do\n- [ ] Put water between the player and the key, and let that wheel drain it\n\n## Done when\n- [ ] The wheel visibly opens the way to the key\n- [ ] Nobody can be shut in (`scripts/check-stuck.mjs`)\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 437,
+     "title": "[2.9] The Tide Hall: the Pearlsiren in the middle of the level",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/437",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:31Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Tide Hall\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- The Pearlsiren is cool\n- She should be more central, in a level that makes you pass her repeatedly, so she gets chances to hide more\n- Clicker Hunters are too strong here and the Weeper is unnecessary\n\n## Do\n- [ ] Rebuild the level round her pool, so the route passes it several times\n- [ ] Take out the Weepers; fewer Clicker Hunters (#352)\n\n## Done when\n- [ ] The route passes her at least three times\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 438,
+     "title": "[2.11] Quiet levels with no monsters: one per biome, one in ten Endless floors",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/438",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:34Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-levels"
+     ],
+     "body": "**Version** 2.11 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Long Breath\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- I like an environmental, non-monster level\n- This should be a trope: one per story biome, and one every 10 levels in Endless\n\n## Found\nThe Long Breath is the model. #402 puts a boss every 10 Endless floors, so the two need different floors. Placed in 2.11 with the biome layouts and the Endless rules.\n\n## Do\n- [ ] One story level per biome with no monsters, built on its traps and places\n- [ ] Endless: one floor in every 10 has no monsters\n- [ ] Write it in the level rules (#414)\n\n## Done when\n- [ ] A check lists the quiet level of each biome\n- [ ] A test on the generator\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by …"
+    },
+    {
+     "n": 439,
+     "title": "[2.9] Bug: a triangle stretches from the coat to the hand while swimming",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/439",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:36Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "game-art"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n**Seen in** The Long Breath\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- There is a visual bug in the swimming animation: a triangle from the coat stretches to the hand repeatedly\n\n## Do\n- [ ] Fix the mesh or weights and re-render the `survivor-swim` sheet, for every body\n\n## Done when\n- [ ] No frame shows it, on any body\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 440,
+     "title": "[2.9] Bug: Quit game and Return to title need a confirmation",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/440",
+     "status": null,
+     "epic": false,
+     "updated": "2026-12-31T23:10:39Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-bug",
+      "game-ui"
+     ],
+     "body": "**Version** 2.9 · from the 2.8 playtest of the Flooded cave (2026-12-31)\n\n## Decisions\nFrom the dev, 2026-12-31 (2.8 playtest, Flooded cave):\n- I did not finish a level because I accidentally quit on mobile\n- Quit to title and quit game need confirmations\n\n## Found\nBoth buttons come from the hub's shared `ddgd-menu.js`, which is not in this repo. Changing it there gives every DDGD.io game the confirmation; otherwise The Tunnels replaces the buttons in `dressPause()`.\n\n## Open question\nEvery DDGD.io game (in the hub menu), or The Tunnels only?\n\n## Do\n- [ ] Quit game and Return to title ask before acting, in the pause menu\n- [ ] The same for Restart level (assumed, correct if wrong)\n\n## Done when\n- [ ] One stray tap never loses a run\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude …"
+    },
+    {
+     "n": 441,
+     "title": "[Later] Track gameplay stats, such as how close enemies get",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/441",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T01:13:56Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-mechanics",
+      "dev-tool"
+     ],
+     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md) · **Related:** #146, #418, DanDoesGamedev/DDGD.io#37\n\n## Decisions\nFrom the dev, 2027-01-01:\n- How dangerous and how close enemies get is a good stat for enemies to track during gameplay as well\n- Tracking gameplay stats would be good for reporting difficulty analysis, and for the future privacy question about game reporting\n\n## Goal\nThe game tracks stats during play that difficulty analysis can use.\n\n## Today\n- #146 covers sending play data to a server, with a privacy notice first\n\n## Do\n- [ ] Track how close each enemy gets during play, and how dangerous it is\n- [ ] Make the stats usable for difficulty analysis\n\n## Done when\n- [ ] A played level yields these stats for each enemy in it\n- [ ] Nothing is sent off the device except as #146 allows\n- [ ] The decisions above are logged in `specs/decisions.md` in …"
+    },
+    {
+     "n": 442,
+     "title": "Decide: replace batteries with a torch that recharges while off",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/442",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T01:58:16Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-mechanics"
+     ],
+     "body": "## Decisions\nFrom the dev, 2027-01-01:\n- \"Remove batteries and add slowly recharging (when off) torch\"\n- Debate the pros and cons\n\nNot yet settled with the dev: everything under *Open questions* and *Proposed*.\n\n## Today\n| What | Value | Where |\n|---|---|---|\n| Full torch | 100 charge; every level starts full | `batteryMax`, `sim.js` |\n| Drain while on | 2.0/s (50 s). Easy 1.3 (77 s), Hard 2.9 (34 s) | `data/tunables.json`, `data/difficulty.json` |\n| Battery pickup | +35 (Easy 45, Hard 30) | same |\n| Batteries placed | 164 tiles on the upper maps of 62 of 67 levels, plus generated levels (`batteryPerRoom`) | `data/levels.json`, `data/generator.json` |\n| 2-player | finds no batteries already | `tailor()` in `sim.js` |\n| Last pip (under 20) | smaller flickering beam; only slows Weepers and Shades | `batteryWarnAt`, `weakTorch` |\n| Off | you see 1.15 tiles around you; charge holds | …"
     }
    ],
    "status": "Active",
