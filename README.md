@@ -59,7 +59,8 @@ Three small icons under the focused card: **Mobile**, **Playable in browser**, *
 
 ## Carousel and screenshots
 
-- **Carousel:** games with `"status": "live"` (plus `games.static.json`). `wip` games appear in the scrolling **In development** strip at the foot of the page; `hidden` games appear nowhere.
+- **Carousel:** games with `"status": "live"` (plus `games.static.json`). `wip` games appear in the scrolling **Upcoming games** strip at the foot of the page; `hidden` games appear nowhere.
+- **Release stage:** a `version` with three numbers, `1.0.0` or above, is a full release and shows as stored. Any other version is beta or below and shows with `0.` in front (`1.1` as `0.1.1`), on the cards and the in-game tag.
 - **Gameplay frames:** `.github/workflows/capture-shots.yml` opens each live game that has a `shots` block in its `ddgd.json`, starts a level and saves `assets/games/<slug>-1.jpg` … They crossfade on the card and backdrop while the card is focused. A game is re-captured only when its repo has a new commit (`assets/games/shots.json` records the last one). Run it by hand with **force** to re-capture everything. That machine has no graphics card: a game too heavy for it ships its own pictures and lists them as `"shots": { "files": [...] }`.
 - **Missing frames:** `Sync games` logs a warning for any live game without them. Format of the `shots` block: DDGD.io README, *Gameplay screenshots*.
 
@@ -86,7 +87,7 @@ Game ideas not yet started live here as issues: one **Epic** per game plus featu
 
 When a game gets its own repo, move its issues there (recreate + close here with a "Moved to" link; GitHub's transfer is GraphQL-only).
 
-**Board:** https://dandoesgamedev.github.io/board/ shows every open issue, from here and from every game repo, in status columns grouped by game.
+**Board:** https://dandoesgamedev.github.io/board/ shows every open issue, from here and from every game repo, in columns grouped by game. **Full release**, **Beta** and **Alpha** follow each game's settings (not its labels); the rest follow the `Status:` label. Column buttons show or hide columns; Meta starts hidden.
 
 | File | Role |
 |---|---|

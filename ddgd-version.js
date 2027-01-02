@@ -13,7 +13,10 @@
     if (!m.version) return;
     const el = document.createElement('div');
     el.id = 'ddgd-version';
-    el.textContent = `${m.title} v${m.version}`;
+    // Same rule as .github/scripts/stage.mjs: only 1.0.0+ (three numbers) is a full release.
+      const v = String(m.version);
+      const shown = /^[1-9]\d*\.\d+\.\d+$/.test(v) ? v : `0.${v}`;
+      el.textContent = `${m.title} v${shown}`;
     el.style.cssText = [
       'position:fixed',
       'right:calc(6px + env(safe-area-inset-right, 0px))',
