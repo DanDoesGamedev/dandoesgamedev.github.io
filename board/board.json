@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T11:52:21.336Z",
- "total": 674,
+ "updated": "2027-01-02T00:54:44.066Z",
+ "total": 688,
  "games": [
   {
    "name": "3x3 Autobattler",
@@ -6663,7 +6663,7 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/223",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T02:59:21Z",
+     "updated": "2027-01-01T21:46:58Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-await-testing"
@@ -7378,12 +7378,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/276",
      "status": null,
      "epic": false,
-     "updated": "2027-01-01T10:45:26Z",
+     "updated": "2027-01-02T00:48:15Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-roadmap"
      ],
-     "body": "> Work down the versions in order. Nothing labelled `ai-needs-decision` starts until the dev adds `ai-approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Decisions\nFrom the dev, 2026-12-29:\n- 2.9 is the playtest patch, 2.10 the restructure and nothing else, 2.11 the biome layouts, 2.12 the playtest of 2.11, then 2.13 pushes towards 3.0\n\nFrom the dev, 2026-12-31:\n- Every issue has a Decisions section, and code built from an issue logs its decisions in `specs/decisions.md`\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300, #349 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313, #396, #401 |\n| 2.12 | #330 |\n| 2.13 | …"
+     "body": "> Work down the versions in order. Nothing labelled `ai-needs-decision` starts until the dev adds `ai-approved`.\n\nThe plan from 2.9 to 2.12. It follows #102. The order inside each version is Claude's proposal.\n\n```mermaid\nflowchart LR\nA[2.9 Playtest patch] --> B[2.10 Restructure] --> C[2.11 Biome layouts] --> D[2.12 Playtest of 2.11] -.-> E[2.13 on, towards 3.0]\n```\n\n## Decisions\nFrom the dev, 2026-12-29:\n- 2.9 is the playtest patch, 2.10 the restructure and nothing else, 2.11 the biome layouts, 2.12 the playtest of 2.11, then 2.13 pushes towards 3.0\n\nFrom the dev, 2026-12-31:\n- Every issue has a Decisions section, and code built from an issue logs its decisions in `specs/decisions.md`\n\n## Needs the dev first\n| Version | Decisions not yet approved |\n|---|---|\n| 2.9 | #286, #298, #299, #300, #349 |\n| 2.11 | #243, #246, #249, #250, #251, #255, #313, #396, #401 |\n| 2.12 | #330, #462 |\n| …"
     },
     {
      "n": 277,
@@ -8023,11 +8023,11 @@
     },
     {
      "n": 326,
-     "title": "Hard mode: dying loses whatever you were holding",
+     "title": "[2.13] Hard mode: dying loses whatever you were holding",
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/326",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T03:01:54Z",
+     "updated": "2027-01-01T21:12:48Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-mechanics"
@@ -9159,12 +9159,12 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/410",
      "status": null,
      "epic": false,
-     "updated": "2026-12-31T21:23:35Z",
+     "updated": "2027-01-02T00:45:47Z",
      "repo": "thetunnels.io",
      "labels": [
       "dev-docs"
      ],
-     "body": "**Part of** #276 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Put together a pipeline that runs when the version goes up\n- It runs game analysis, and more in-depth tests to ensure playability\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\n## Goal\nA version increase runs the in-depth tests and the analysis by itself.\n\n**Before this was filled in** (the dev):\n> Certain pipeline docs such as the game bible & biome distribution map (see #388) should just generate on version increment workflow (especially with the dev branch approach in #407 )\n\n## Today\n- `.github/workflows/deploy.yml` tags each version, but runs no analysis\n\n## Do\n- [ ] Run the pipeline when the version goes up\n- [ ] #415\n- [ ] #416\n- [ ] #417\n- [ ] #418\n- [ ] #419\n- [ ] #420\n\n## Done …"
+     "body": "**Part of** #276 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2026-12-31:\n- Put together a pipeline that runs when the version goes up\n- It runs game analysis, and more in-depth tests to ensure playability\n- The analysis documents are made only when the version goes up\n- The pipeline may be built with an LLM, but has no LLM checks\n\n## Goal\nA version increase runs the in-depth tests and the analysis by itself.\n\n**Before this was filled in** (the dev):\n> Certain pipeline docs such as the game bible & biome distribution map (see #388) should just generate on version increment workflow (especially with the dev branch approach in #407 )\n\n## Today\n- `.github/workflows/deploy.yml` tags each version, but runs no analysis\n\n## Do\n- [ ] Run the pipeline when the version goes up\n- [ ] #415\n- [ ] #416\n- [ ] #417\n- [ ] #418\n- [ ] #419\n- [ ] #420\n- [ ] #474 …"
     },
     {
      "n": 412,
@@ -9597,14 +9597,14 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/443",
      "status": null,
      "epic": false,
-     "updated": "2027-01-01T10:45:08Z",
+     "updated": "2027-01-01T21:15:08Z",
      "repo": "thetunnels.io",
      "labels": [
       "ai-needs-decision",
       "game-levels",
       "game-mechanics"
      ],
-     "body": "**Version** 2.13 · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Very good, but it needs to happen earlier in the game. Could tie in with the secrets and the camp/lore ideas\n- Perhaps part of 2.13 secrets and lore: optional side biomes like Spelunky, which do not appear in level select, are a couple of levels long, then return to normal progression\n- Such a route needs a reason, or something to collect or gain\n- Or maybe Endless starts with a revamped East Tunnel\n- One connected cave (return to old levels by new routes) is great for story mode, ignore for Endless. Combine it with this\n- Good, but needs some design thought\n\n## Idea\n- **The East Tunnel, again:** you wake in level 1, but something is wrong. Spot what changed or you loop. Dread without a monster, reused levels, suits the purgatory theme\n- **One connected cave:** return to old levels by new …"
+     "body": "**Version** 2.13 · from the 2027-01-01 idea review\n\n**Side-biomes** are now planned in #466 (3.0).\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Very good, but it needs to happen earlier in the game. Could tie in with the secrets and the camp/lore ideas\n- Perhaps part of 2.13 secrets and lore: optional side biomes like Spelunky, which do not appear in level select, are a couple of levels long, then return to normal progression\n- Such a route needs a reason, or something to collect or gain\n- Or maybe Endless starts with a revamped East Tunnel\n- One connected cave (return to old levels by new routes) is great for story mode, ignore for Endless. Combine it with this\n- Good, but needs some design thought\n\n## Idea\n- **The East Tunnel, again:** you wake in level 1, but something is wrong. Spot what changed or you loop. Dread without a monster, reused levels, suits the purgatory theme\n- **One …"
     },
     {
      "n": 444,
@@ -9668,13 +9668,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/448",
      "status": null,
      "epic": false,
-     "updated": "2027-01-01T10:45:13Z",
+     "updated": "2027-01-01T20:42:29Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-ui",
       "game-ux"
      ],
-     "body": "**Version** 2.10 · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Already the plan\n- Good, 2.10\n\n## Idea\nPlay with a gamepad. Helps Steam Deck and sofa play.\n\n## Do\n- [ ] Move, sneak, sprint, interact and use items on a gamepad\n- [ ] Menus can be driven by gamepad\n- [ ] Button prompts match the input in use\n\n## Open questions (nothing here is decided)\n- 2.10 was set as the restructure only (2026-12-29). Is this an exception, or should it move?\n\n## Done when\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+     "body": "**Version** 2.10 · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Already the plan\n- Good, 2.10\n- Asked whether it belongs in the restructure-only 2.10: \"arguably they are code restructure/backend logic\". It stays in 2.10\n\n## Idea\nPlay with a gamepad. Helps Steam Deck and sofa play.\n\n## Do\n- [ ] Move, sneak, sprint, interact and use items on a gamepad\n- [ ] Menus can be driven by gamepad\n- [ ] Button prompts match the input in use\n\n## Done when\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     },
     {
      "n": 449,
@@ -9682,13 +9682,13 @@
      "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/449",
      "status": null,
      "epic": false,
-     "updated": "2027-01-01T10:45:13Z",
+     "updated": "2027-01-01T20:42:30Z",
      "repo": "thetunnels.io",
      "labels": [
       "game-mechanics",
       "game-ux"
      ],
-     "body": "**Version** 2.10 · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Cool, especially if monster sight and hearing is built in\n- Asked: is this a hard sim, needing level state recorded constantly to rebuild it?\n- Good, 2.10\n\n## Idea\nA few seconds from the monster's side, showing what it heard or saw. Teaches the rule you broke, and can be saved as a clip. With two friends, both see what went wrong.\n\n## Do\n- [ ] Record the last few seconds of positions, sounds and monster senses\n- [ ] Play them back after a death, showing what the monster saw or heard\n- [ ] Save as a clip\n- [ ] Both players see it in 2-player\n\n## Open questions (nothing here is decided)\n- 2.10 was set as the restructure only (2026-12-29). Is this an exception, or should it move?\n- On the dev's question (Claude's estimate, not tested): a full re-simulation should not be needed. Keeping a short …"
+     "body": "**Version** 2.10 · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Cool, especially if monster sight and hearing is built in\n- Asked: is this a hard sim, needing level state recorded constantly to rebuild it?\n- Good, 2.10\n- Asked whether it belongs in the restructure-only 2.10: \"arguably they are code restructure/backend logic\". It stays in 2.10\n\n## Idea\nA few seconds from the monster's side, showing what it heard or saw. Teaches the rule you broke, and can be saved as a clip. With two friends, both see what went wrong.\n\n## Do\n- [ ] Record the last few seconds of positions, sounds and monster senses\n- [ ] Play them back after a death, showing what the monster saw or heard\n- [ ] Save as a clip\n- [ ] Both players see it in 2-player\n\n## Open questions (nothing here is decided)\n- On the dev's question (Claude's estimate, not tested): a full re-simulation should not …"
     },
     {
      "n": 450,
@@ -9859,6 +9859,210 @@
       "game-sound"
      ],
      "body": "**Version** none (future idea) · from the 2027-01-01 idea review\n\n## Decisions\nFrom the dev, 2027-01-01:\n- A wonderful accessibility tool, but surely very difficult to implement\n- Out of scope. Not sure how navigation could work, and I have no development experience with this\n- Worth recording for future development\n- Maybe\n\n## Idea\nPlay by sound alone on headphones, which would also help blind players.\n\nCatch: every danger needs a clear sound.\n\n## Done when\n- [ ] The decisions above are logged in `specs/decisions.md` in the same PR\n- [ ] Works by touch at 390×844 and in 2-player\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+     "n": 462,
+     "title": "[2.12] Review the 2.13 issues before they are built",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/462",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:12:47Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-roadmap",
+      "ai-needs-decision"
+     ],
+     "body": "**Version** 2.12 · the playtest and gameplay phase of 2.11\n\n> **The dev:** this one is for you. Review the 2.13 issues while playtesting 2.11, then close it.\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Raise an issue in 2.12 (the 2.11 playtest/gameplay phase) for a human to review 2.13\n\n## Goal\nCheck that the [2.13 milestone](https://github.com/DanDoesGamedev/thetunnels.io/milestone/11) is still what you want before it is built.\n\n## To review\nLabels as of 2027-01-01.\n\n### Waiting on a decision\n- [ ] #264\n- [ ] #266\n- [ ] #268\n- [ ] #269\n- [ ] #270\n- [ ] #271\n- [ ] #273\n- [ ] #443\n\n### Approved\n- [ ] #139\n- [ ] #265\n- [ ] #267\n- [ ] #274\n\n### No approval or blocking label\n- [ ] #259\n- [ ] #260\n- [ ] #261\n- [ ] #262\n- [ ] #263\n- [ ] #326\n- [ ] #444\n- [ ] #445\n- [ ] #458\n- [ ] #459\n\n## Assumed, correct if wrong\n- Nothing in 2.13 starts until this review is closed\n- Issues added to 2.13 after …"
+    },
+    {
+     "n": 463,
+     "title": "[Later] Possible DLC: a slime caves metroidvania expansion",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/463",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:13:25Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-suspended",
+      "game-roadmap",
+      "ai-needs-decision"
+     ],
+     "body": "**Version** Later · future, out of scope for now · possible DLC or expansion\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Take the Slimeworld metroidvania idea and look at converting it to potential DLC or expansion content\n- A future, out of scope task, not 3.0\n\n## Source\nThe dev's own concept \"The Slime\" in their video game ideas file on Drive. No document named \"Slimeworld\" was found. The file has one note, \"See Slimeworld also?\", under a different concept.\n\n## Idea (summarised from the source)\n- Lured down a collapsing pit by a slime, you wake hurt, unarmed and almost in the dark, in an underground slime kingdom, and must find the way out\n- The first light is what looks like glowing plants: a living slime coral that wakes when you come near\n- Slimes are tools as much as threats. You collect them and use them:\n  - to heal or light (a food slime; a glowing coral that works as a short …"
+    },
+    {
+     "n": 464,
+     "title": "[Later] Possible mode or expansion: one linked cave you can revisit, not a level select",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/464",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:45:21Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-suspended",
+      "game-roadmap",
+      "ai-needs-decision"
+     ],
+     "body": "**Version** Later · future, out of scope for now · possible DLC, expansion, or alternate/conversion mode\n\nAlso related: #466 (side-biomes, 3.0).\n\nRelated: #443 (one connected cave, side paths), #444 (secrets open from minute one), #459 (devil doors), #138 (roguelike).\n\n## Decisions\nFrom the dev, 2027-01-01:\n- A potential expansion, DLC, or conversion/alternate mode that is a metroidvania type thing, tied into the recent issues about revisiting older areas\n- Maybe levels link to each other and can be revisited at any time, instead of a level select\n- This would break a lot of things, including secret progression and the torch/HP reset, so it is a big change\n- Progression gear (artefacts or gear found in side-biomes, #466) is noted here; side-biomes give lore, shortcuts and secrets for now\n\n## Idea\nOne connected cave: levels joined by doors and passages, explored in any order your gear …"
+    },
+    {
+     "n": 465,
+     "title": "[2.9] Creature stats and states: wandering, caution and hunting",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/465",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:14:30Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-pending-question",
+      "game-creatures",
+      "game-mechanics"
+     ],
+     "body": "**Version** 2.9\n\n## Decisions\nFrom the dev, 2027-01-01:\n- This ties into the evaluation of the fear and smell systems\n- Creatures that enter a hunting state speed up while hunting, unless explicitly noted otherwise\n- Three states: **wandering** (idle, undisturbed), **caution** (heard or saw something, not confirmed, investigating towards it), **hunting** (confirmed where the source is)\n- Detection separates \"can detect at this radius\" from \"can confirm the player\"\n- A `perception` stat from 0.0 to 1.0. 0.0 can only detect and never confirms. 1.0 always confirms the source of a stimulus\n- Example, a Weeper with 0.5 perception, night vision range x and light vision range y:\n  - confirms from `x*0.0` to `x*0.5` in the dark, `y*0.0` to `y*0.5` in the light\n  - investigates from `x*0.51` to `x*1.0` in the dark, `y*0.51` to `y*1.0` in the light\n- So a creature can have low perception and long …"
+    },
+    {
+     "n": 466,
+     "title": "[3.0] Decide: optional side-biomes, one per biome",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/466",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:45:20Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-roadmap",
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · a big piece of work with a limited payoff\n\nRelated: #443 (first mention of side-biomes), #139 (Obsidian Ruins), #464 (one linked cave you can revisit), #138 (roguelike), #459 (devil doors), #444 (secrets from minute one).\n\n## Decisions\nFrom the dev, 2027-01-01 (on #443):\n- Optional side biomes like Spelunky: not in level select, a couple of levels long, then return to normal progression\n- Such a route needs a reason, or something to collect or gain\n\nFrom the dev, 2027-01-01:\n- Big future work, because it has limited payoff for the amount of work\n- Look at Last Epoch, Path of Exile, other ARPGs, horror and puzzle games, and sidescrollers\n- At least one side-biome per biome\n- Side-biomes need to either drive lore and secrets, or tie into story-mode progression (artefacts or gear, metroidvania style; may be out of scope)\n- Side-biomes give lore, …"
+    },
+    {
+     "n": 467,
+     "title": "[3.0] Side-biome: Flesh, inside a sleeping creature (from the Fungal Creep)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/467",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:15:02Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · side-biome of the Fungal Creep · **Depends on** the shared side-biome rules (#466)\n\n## Decisions\nFrom the dev, 2027-01-01:\n- A flesh biome where you go inside a sleeping living creature, perhaps from the Fungal Creep\n\n## Idea (Claude's suggestions, not confirmed)\n- The way in is something that looked like part of the cave\n- **The sleeper's pulse:** gaps open and close on a heartbeat; noise and light quicken it\n- Lore: what the Creep is feeding on; the last page is inside\n- Finale: get out before it wakes\n\n## Watch out for\n- Tone: unsettling, not gory\n- The pulse must be readable by sight, for players with sound off\n\n## Done when\n- [ ] The shared rules (#466) are decided\n- [ ] It is a couple of levels long and returns to the normal route\n- [ ] Works by touch at 390×844 and in 2-player; nobody can be shut in\n- [ ] The decisions above are logged in …"
+    },
+    {
+     "n": 468,
+     "title": "[3.0] Side-biome: Vulcan, lava and bad air (from the Mines or Blackstone)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/468",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:15:03Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · side-biome of the old mines (or Blackstone caves) · **Depends on** the shared side-biome rules (#466)\n\n## Decisions\nFrom the dev, 2027-01-01:\n- A vulcan biome with lava, dangerous environmental hazards and bad air, from the Blackstone caves or the Mines\n\n## Idea (Claude's suggestions, not confirmed)\n- The way in is a shaft the miners boarded up, warm to the touch\n- **Cooling crust:** bears you once, breaks under heavy things\n- Reuses the bad air; lava is its own light, so the torch matters less and heat matters more\n- Lore: why the mine was abandoned\n\n## Watch out for\n- Lava lighting changes what light-following creatures do\n- A broken crust must never cut off the only way for a partner\n\n## Done when\n- [ ] The shared rules (#466) are decided\n- [ ] It is a couple of levels long and returns to the normal route\n- [ ] Works by touch at 390×844 and in …"
+    },
+    {
+     "n": 469,
+     "title": "[3.0] Side-biome: Sunken city (from the Flooded cave)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/469",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:15:04Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · side-biome of the Flooded cave · **Depends on** the shared side-biome rules (#466)\n\n## Decisions\nFrom the dev, 2027-01-01:\n- A sunken city found from the flooded caves: an easier parallel of the Obsidian Ruins\n\n## Idea (Claude's suggestions, not confirmed)\n- The way in is a dive under a wall with a carved lintel\n- Reuses the tide: water level opens and closes streets\n- Gentler versions of the Ruins pieces (#265 to #271), so it hints at #139\n- Lore: who built the city, and the Ruins after it\n\n## Watch out for\n- Easier than the Ruins, and built after them so pieces are shared (#139 is 2.13)\n- Must not give away the Ruins secret\n\n## Done when\n- [ ] The shared rules (#466) are decided\n- [ ] It is a couple of levels long and returns to the normal route\n- [ ] Works by touch at 390×844 and in 2-player; nobody can be shut in\n- [ ] The decisions above are …"
+    },
+    {
+     "n": 470,
+     "title": "[3.0] Side-biome: Insect nest (a short intro one, from the Tunnels or the Forest)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/470",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:15:05Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · side-biome of the Tunnels (or Underground Forest) · **Depends on** the shared side-biome rules (#466)\n\n## Decisions\nFrom the dev, 2027-01-01:\n- An insect nest, perhaps from the Tunnels as a short intro side-biome, or from the Forest\n\n## Idea (Claude's suggestions, not confirmed)\n- The first side-biome a player meets: one or two short levels that teach how side-biomes work\n- The nest reacts to vibration: walking is safer than running\n- Lore: something has been dragging lost things down here\n\n## Watch out for\n- Respect the Arachnophobia setting, and consider the same for insects\n- From the Tunnels it must be gentle; from the Forest it can bite\n\n## Done when\n- [ ] The shared rules (#466) are decided\n- [ ] It is a couple of levels long and returns to the normal route\n- [ ] Works by touch at 390×844 and in 2-player; nobody can be shut in\n- [ ] The …"
+    },
+    {
+     "n": 471,
+     "title": "[3.0] Side-biome: Frozen caves (from the Crystal cavern)",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/471",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-01T21:15:06Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "ai-needs-decision",
+      "game-biomes",
+      "game-levels"
+     ],
+     "body": "**Version** 3.0 (post web-migration) · side-biome of the Crystal cavern · **Depends on** the shared side-biome rules (#466)\n\n## Decisions\nFrom the dev, 2027-01-01:\n- Frozen caves, perhaps from the crystal biome: crystals mixed with cold air and ice environments\n\n## Idea (Claude's suggestions, not confirmed)\n- The way in is a crystal passage where frost creeps in\n- **Breath fog:** your breath shows, and things that see can follow it\n- Frosted crystal stops bouncing light until the torch clears it\n- Lore: someone who stopped to rest and never got up\n\n## Watch out for\n- Reuses the ice and cold rooms planned in #279: build on them, do not make a second kind\n- Breath fog must be readable on a phone\n\n## Done when\n- [ ] The shared rules (#466) are decided\n- [ ] It is a couple of levels long and returns to the normal route\n- [ ] Works by touch at 390×844 and in 2-player; nobody can be shut in\n- …"
+    },
+    {
+     "n": 472,
+     "title": "[2.9] Try a drawn floor pattern for each biome",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/472",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-02T00:45:39Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-biomes",
+      "game-art"
+     ],
+     "body": "**Part of** #276 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md)\n\n## Decisions\nFrom the dev, 2027-01-02:\n- 2.9 tests option B: a drawn floor pattern per biome\n\n## Goal\nFloors stop looking the same from biome to biome.\n\n## Today\n- Every biome draws one floor image, `assets/iso/floor.webp` (cracked slabs, from 2.0), repeating every 4 tiles and recoloured by the biome's `tint`\n\n## Proposed (from the mock-up the dev saw, not yet confirmed)\n| Biome | Floor |\n|---|---|\n| Tunnels | As now |\n| Old mines | Trodden dirt, loose grit, drag marks |\n| Flooded cave | Rippled silt, shells |\n| Crystal cavern | Large plates, dark seams |\n| Fungal Creep | Thread veins, small caps |\n| Underground forest | Leaf litter, moss |\n| Blackstone caves | Basalt column tops |\n\n## Do\n- [ ] Draw the patterns in the floor shader in `iso.js`\n- [ ] Name each biome's floor in `data/biomes.json`, with …"
+    },
+    {
+     "n": 473,
+     "title": "[2.11] Try a new floor texture for each biome",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/473",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-02T00:45:40Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "game-biomes",
+      "game-art"
+     ],
+     "body": "**Part of** #276 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md) · **Related:** #472\n\n## Decisions\nFrom the dev, 2027-01-02:\n- 2.11 tests option C: a new floor texture per biome\n\n## Goal\nEach biome has a floor with its own stone relief under the torch.\n\n## Today\n- `scripts/art/make-textures.py` makes the one floor texture and its relief map\n- #472 tries drawn patterns first\n\n## Proposed (not yet confirmed)\n- One colour image and one relief image per biome, made by `make-textures.py`, with the same themes as #472\n- About 0.6 MB per biome at today's size, about 4 MB for six\n- Load only the floor of the biome being played\n\n## Do\n- [ ] Make the textures and name each biome's floor in `data/biomes.json`\n- [ ] Compare with #472 in the same places\n- [ ] Check phone and desktop\n\n## Done when\n- [ ] The dev has the comparison in a new playtest issue\n- [ ] The decisions above are …"
+    },
+    {
+     "n": 474,
+     "title": "[2.10] Check performance in the version pipeline, mostly on mobile",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/474",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-02T00:48:15Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "dev-tool"
+     ],
+     "body": "**Part of** #410 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md) · **Related:** #472, #473, #475\n\n## Decisions\nFrom the dev, 2027-01-02:\n- Performance is part of the analysis pipeline in 2.10\n- It covers mobile checks beyond just frames per second\n\n## Goal\nA version increase shows whether the game got slower or heavier, above all on phones.\n\n## Proposed (not yet confirmed)\n| Measure | Why |\n|---|---|\n| Slowest frames, not only the average | Stutter |\n| Time from opening the page to playing | Slow phones and networks |\n| Download size, by kind of file | New art, such as #473 |\n| Memory used, including textures | Phones close heavy tabs |\n| First-draw pause when a level loads | Shaders and textures |\n| Heat and battery over a long run | Phones slow down when hot |\n| Touch-to-response delay | Controls feel |\n\n- The pipeline measures what it can on an emulated phone and …"
+    },
+    {
+     "n": 475,
+     "title": "[2.10] Record performance on a real phone from developer tools",
+     "url": "https://github.com/DanDoesGamedev/thetunnels.io/issues/475",
+     "status": null,
+     "epic": false,
+     "updated": "2027-01-02T00:48:13Z",
+     "repo": "thetunnels.io",
+     "labels": [
+      "dev-tool"
+     ],
+     "body": "**Part of** #276 · **Spec:** [`specs/design.md`](../blob/main/specs/design.md) · **Related:** #474, #146, #441\n\n## Decisions\nFrom the dev, 2027-01-02:\n- The phone performance checks can be captured through a debug mode toggle\n- A dev overlay, like Minecraft's, shows when it is recording\n- On the pause screen or title screens, not in gameplay, a page shows the live and recorded information and can download the current session's data\n- A privacy consent warning comes before it is turned on\n- It is hidden behind debug mode\n\n## Goal\nA real phone can record how the game runs, for the checks an emulated phone cannot do.\n\n## Today\n- Settings > Game > Developer tools already exists, with an FPS counter\n- Nothing records a session\n\n## Proposed (not yet confirmed)\n- \"Debug mode\" is the existing Developer tools\n- Recording stays on the device until the page is closed. Nothing is sent anywhere; the …"
     }
    ],
    "status": "Active",
